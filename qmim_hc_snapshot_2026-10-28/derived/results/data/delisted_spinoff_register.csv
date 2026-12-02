@@ -1,0 +1,276 @@
+id,name,status,retire_date,hc_group,price_source,last_return,source,a2_match_status,a2_days_short,has_prices
+APPX.O^I08,APP Pharmaceuticals Ord Shs,delisted,2008-09-22,services,lseg,2008-09-09,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ABMD.O^L22,ABIOMED Ord Shs,delisted,2022-12-23,medtech,lseg,2022-12-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ABII.O^J10,Abraxis BioScience Ord Shs,delisted,2010-10-18,pharma,lseg,2010-10-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+XLRN.O^K21,Acceleron Pharma Ord Shs,delisted,2021-11-23,biotech,lseg,2021-11-19,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ACCD.O^D25,Accolade Ord Shs,delisted,2025-04-09,services,lseg,2025-04-07,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ARXT.O^B08,Adams Resp Ord Shs,delisted,2008-02-08,pharma,lseg,2008-01-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EYE^B09,Advncd Med Opt Ord Shs,delisted,2009-02-27,medtech,lseg,2009-02-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AERI.O^K22,Aerie Pharmaceuticals Ord Shs,delisted,2022-11-22,pharma,lseg,2022-11-18,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AFFX.O^D16,Affymetrix Ord Shs,delisted,2016-04-01,unclassified,lseg,2016-03-31,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+Aw^K06,Agilent Technologies Ord Shs When Distributed,delisted,2006-11-01,tools,lseg,,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+Aw^K14,Agilent Technologies Ord Shs When Distributed,delisted,2014-11-03,tools,lseg,2014-10-31,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AGTI.K^E24,Agiliti Ord Shs,delisted,2024-05-07,medtech,lseg,2024-05-06,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AIMT.O^J20,Aimmune Therapeutics Ord Shs,delisted,2020-10-14,biotech,lseg,2020-10-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AIRM.O^D17,Air Methods Ord Shs,delisted,2017-04-24,services,lseg,2017-04-20,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AKCA.O^J20,Akcea Therapeutics Ord Shs,delisted,2020-10-13,pharma,lseg,2020-10-09,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AKRO.O^L25,Akero Therapeutics Ord Shs,delisted,2025-12-10,biotech,lseg,2025-12-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AMRI.O^I17,Albany Molecular Research Ord Shs,delisted,2017-09-01,biotech,lseg,2017-08-31,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ALR^J17,Alere Ord Shs,delisted,2017-10-03,medtech,lseg,2017-10-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ALXN.O^G21,Alexion Pharmaceuticals Ord Shs,delisted,2021-07-22,pharma,lseg,2021-07-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AGN^C15,Allergan Ord Shs,delisted,2015-03-17,pharma,lseg,2015-03-16,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ALPN.O^E24,Alpine Immune Sciences Ord Shs,delisted,2024-05-21,biotech,lseg,2024-05-17,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AMED.O^H25,Amedisys Ord Shs,delisted,2025-08-15,services,lseg,2025-08-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AMMD.O^F11,American Medical Systems Holdings Ord Shs,delisted,2011-06-20,services,lseg,2011-06-17,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AGP^L12,AMERIGROUP Ord Shs,delisted,2012-12-24,unclassified,lseg,2012-12-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+FOLD.O^D26,Amicus Therapeutics Ord Shs,delisted,2026-04-28,biotech,lseg,2026-04-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AMSGB.O^G01,Amsurg Corp Common Stock,delisted,2001-07-13,services,none (LSEG backfill pending),,"LSEG search (retired quotes, TRBC Healthcare)",,,False
+AMSG.O^L16,Amsurg Ord Shs,delisted,2016-12-02,services,lseg,2016-12-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AMLN.O^H12,Amylin Pharmaceuticals Ord Shs,delisted,2012-08-09,pharma,lseg,2012-08-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ANAC.O^F16,Anacor Pharmaceuticals Ord Shs,delisted,2016-06-27,biotech,lseg,2016-06-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ADRX.O^K06,Andrx Corp Ord Shs,delisted,2006-11-11,pharma,lseg,2006-11-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+APLS.O^E26,Apellis Pharmaceuticals Ord Shs,delisted,2026-05-15,biotech,lseg,2026-05-13,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+APHA.O^E21,Aphria Ord Shs,delisted,2021-05-03,pharma,lseg,2021-04-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+APGE.O^I26,Apogee Therapeutics Ord Shs,delisted,2026-09-04,biotech,lseg,2026-09-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ACLX.O^D26,Arcellx Ord Shs,delisted,2026-04-29,biotech,lseg,2026-04-27,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ARNA.O^C22,Arena Pharmaceuticals Ord Shs,delisted,2022-03-14,biotech,lseg,2022-03-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ARIA.O^B17,ARIAD Pharmaceuticals Ord Shs,delisted,2017-02-17,biotech,lseg,2017-02-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ARQL.O^A20,ArQule Ord Shs,delisted,2020-01-17,pharma,lseg,2020-01-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ARRY.O^G19,Array BioPharma Ord Shs,delisted,2019-07-31,pharma,lseg,2019-07-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ARRO.O^J07,Arrow International Ord Shs,delisted,2007-10-11,medtech,lseg,2007-10-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ATHN.O^B19,athenahealth Ord Shs,delisted,2019-02-12,unclassified,lseg,2019-02-11,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BOLD.O^A20,Audentes Therapeutics Ord Shs,delisted,2020-01-16,biotech,lseg,2020-01-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ASPX.O^E15,Auspex Pharmaceuticals Ord Shs,delisted,2015-05-06,biotech,lseg,2015-05-04,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AVNR.O^A15,Avanir Pharmaceuticals Ord Shs,delisted,2015-01-14,biotech,lseg,2015-01-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AVNS.K^G26,Avanos Medical Ord Shs,delisted,2026-07-27,medtech,lseg,2026-07-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AVXS.O^E18,AveXis Ord Shs,delisted,2018-05-16,biotech,lseg,2018-05-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RNAM.O^C26,Avidity Biosciences Ord Shs,delisted,2026-03-02,pharma,lseg,2026-02-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AXNX.O^K24,Axonics Ord Shs,delisted,2024-11-18,medtech,lseg,2024-11-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BCR^L17,C R Bard Ord Shs,delisted,2017-12-29,medtech,lseg,2017-12-28,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BRL^L08,Barr Pharmaceuticals Ord Shs,delisted,2008-12-24,pharma,lseg,2008-12-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BOL^J07,Bausch & Lomb Ord Shs,delisted,2007-10-29,medtech,lseg,2007-10-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BXLT.K^F16,Baxalta Ord Shs,delisted,2016-06-03,pharma,lseg,2016-06-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BEC^F11,Beckman Coulter Ord Shs,delisted,2011-06-30,unclassified,lseg,2011-06-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BGEN.O^K03,Biogen Inc Common Stock,delisted,2003-11-13,pharma,lseg,2003-11-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BMET.O^J07,Biomet Ord Shs,delisted,2007-10-05,medtech,lseg,2007-09-25,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BEAT.O^B21,BioTelemetry Ord Shs,delisted,2021-02-10,services,lseg,2021-02-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BIVV.O^C18,Bioverativ Ord Shs,delisted,2018-03-09,biotech,lseg,2018-03-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BPMC.O^G25,Blueprint Medicines Ord Shs,delisted,2025-07-21,biotech,lseg,2025-07-17,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CBM^L19,Cambrex Ord Shs,delisted,2019-12-04,pharma,lseg,2019-12-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CMD^F21,Cantel Medical Ord Shs,delisted,2021-06-02,medtech,lseg,2021-06-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CFN^C15,CareFusion Ord Shs,delisted,2015-03-17,medtech,lseg,2015-03-16,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CTLT.K^L24,Catalent  Ord Shs,delisted,2024-12-18,pharma,lseg,2024-12-17,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CHSI.O^G12,Catalyst Health Solutions Ord Shs,delisted,2012-07-03,unclassified,lseg,2012-07-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CRA.O^E11,Celera Ord Shs,delisted,2011-05-18,services,lseg,2011-05-17,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CELG.O^K19,Celgene Ord Shs,delisted,2019-11-21,biotech,lseg,2019-11-20,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CDEX.O^G05,Celldex Therap Ordinary Shares,delisted,2005-07-20,biotech,lseg,,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CEPH.O^J11,Cephalon Ord Shs,delisted,2011-10-17,biotech,lseg,2011-10-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CPHD.O^K16,CEPHEID Ord Shs,delisted,2016-11-08,unclassified,lseg,2016-11-04,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CERN.O^F22,Cerner Ord Shs,delisted,2022-06-09,unclassified,lseg,2022-06-07,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CERE.O^H24,Cerevel Therapeutics Holdings Ord Shs,delisted,2024-08-02,biotech,lseg,2024-07-31,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CCXI.O^J22,ChemoCentryx Ord Shs,delisted,2022-10-21,biotech,lseg,2022-10-19,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+KDNY.O^H23,Chinook Therapeutics Ord Shs,delisted,2023-08-14,biotech,lseg,2023-08-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CHIR.O^D06,Chiron Corp Ord Shs,delisted,2006-04-20,pharma,lseg,2006-04-19,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CDTX.O^A26,Cidara Therapeutics Ord Shs,delisted,2026-01-08,biotech,lseg,2026-01-06,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+COTV.K^H18,Cotiviti Holdings Ord Shs,delisted,2018-08-27,unclassified,lseg,2018-08-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CVD^B15,Covance Ord Shs,delisted,2015-02-19,pharma,lseg,2015-02-18,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CVET.O^J22,Covetrus Ord Shs,delisted,2022-10-14,services,lseg,2022-10-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CRNX.O^I26,Crinetics Pharmaceuticals Ord Shs,delisted,2026-09-02,biotech,lseg,2026-08-31,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CBST.O^A15,Cubist Pharmaceuticals Ord Shs,delisted,2015-01-22,pharma,lseg,2015-01-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CBAY.O^C24,CymaBay Therapeutics Ord Shs,delisted,2024-03-25,biotech,lseg,2024-03-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CYTC.O^L07,CYTYC Corp Ord Shs,delisted,2007-12-11,unclassified,lseg,2007-10-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+DADE.O^L07,Dade Bhd Holding Ord Shs,delisted,2007-12-14,medtech,lseg,2007-11-06,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+DCPH.O^F24,Deciphera Pharmaceuticals Ord Shs,delisted,2024-06-12,biotech,lseg,2024-06-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+DRNA.O^L21,Dicerna Pharmaceuticals Ord Shs,delisted,2021-12-29,biotech,lseg,2021-12-27,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+DPLO.K^B20,Diplomat Pharmacy Ord Shs,delisted,2020-02-10,pharma,lseg,2020-02-07,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+DYAX.O^A16,Dyax Ord Shs,delisted,2016-01-25,biotech,lseg,2016-01-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EQRX.O^K23,EQRx Ord Shs,delisted,2023-11-10,biotech,lseg,2023-11-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EVVV.O^G10,ev3 Ord Shs,delisted,2010-07-22,unclassified,lseg,2010-07-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EIDX.O^A21,Eidos Therapeutics Ord Shs,delisted,2021-01-27,biotech,lseg,2021-01-25,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ETNB.O^J25,89bio Ord Shs,delisted,2025-10-31,biotech,lseg,2025-10-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EMS^E11,Emergency Medical Services Ord Shs Class A,delisted,2011-05-26,services,lseg,2011-05-25,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ELAB.O^G05,Eon Labs Inc Common Stock,delisted,2005-07-27,pharma,lseg,2005-07-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EVHC.K^L16,Envision Healthcare Holdings Ord Shs,delisted,2016-12-02,services,lseg,2016-12-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EVHC.K^J18,Envision Healthcare Ord Shs,delisted,2018-10-11,services,lseg,2018-10-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EPZM.O^H22,Epizyme Ord Shs,delisted,2022-08-15,biotech,lseg,2022-08-11,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+EXAS.O^C26,Exact Sciences Ord Shs,delisted,2026-03-24,biotech,lseg,2026-03-20,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+FEIC.O^I16,FEI Ord Shs,delisted,2016-09-21,unclassified,lseg,2016-09-19,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+FSH^K06,Fisher Scient Ord Shs,delisted,2006-11-10,medtech,lseg,2006-11-09,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+FRX^G14,Forest Laboratories Ord Shs,delisted,2014-07-01,pharma,lseg,2014-06-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+FTSV.O^D20,Forty Seven Ord Shs,delisted,2020-04-08,biotech,lseg,2020-04-06,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+FMI.O^H18,Foundation Medicine Ord Shs,delisted,2018-08-01,biotech,lseg,2018-07-31,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+GPRO.O^H12,Gen Probe Ord Shs,delisted,2012-08-02,unclassified,lseg,2012-08-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+DNA^C09,Genentech Ord Shs,delisted,2009-03-30,pharma,lseg,2009-03-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+GHDX.O^K19,Genomic Health Ord Shs,delisted,2019-11-11,biotech,lseg,2019-11-07,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+GENZ.O^D11,Genzyme Ord Shs,delisted,2011-04-11,pharma,lseg,2011-04-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+GBT.O^J22,Global Blood Therapeutics Ord Shs,delisted,2022-10-06,biotech,lseg,2022-10-04,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+GDT^D06,Guidant Common Stock,delisted,2006-04-24,medtech,lseg,2006-04-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HCA^K06,HCA Ord Shs,delisted,2006-11-20,services,lseg,2006-11-17,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HMA^A14,Health Management Associates Ord Shs Class A,delisted,2014-01-27,services,lseg,2014-01-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HNT^C16,Health Net Ord Shs,delisted,2016-03-24,unclassified,lseg,2016-03-23,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HRC^L21,Hill Rom Holdings Ord Shs,delisted,2021-12-13,medtech,lseg,2021-12-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HOLX.O^D26,Hologic Ord Shs,delisted,2026-04-08,medtech,lseg,2026-04-06,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HSP^I15,Hospira Ord Shs,delisted,2015-09-03,pharma,lseg,2015-09-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HGSI.O^H12,Human Genome Sciences Ord Shs,delisted,2012-08-06,biotech,lseg,2012-08-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ICOS.O^B07,Icos Corp Ord Shs,delisted,2007-02-07,pharma,lseg,2007-01-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RX^C10,IMS Health Ord Shs,delisted,2010-03-01,biotech,lseg,2010-02-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+IDIX.O^H14,Idenix Pharmaceuticals Ord Shs,delisted,2014-08-06,pharma,lseg,2014-08-05,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+IMCL.O^L08,Imclone Ord Shs,delisted,2008-12-04,biotech,lseg,2008-11-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PHGND.O^L02,IMCOR Pharmaceutical Ord Shs,delisted,2002-12-23,pharma,lseg,,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BLUD.O^H11,Immucor Ord Shs,delisted,2011-08-22,medtech,lseg,2011-08-19,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+IMGN.O^B24,ImmunoGen Ord Shs,delisted,2024-02-13,biotech,lseg,2024-02-09,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+IMMU.O^J20,Immunomedics Ord Shs,delisted,2020-10-26,pharma,lseg,2020-10-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+IMDC.O^C06,Inamed Corp Common Stock,delisted,2006-03-23,medtech,lseg,2006-03-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+NARI.O^B25,Inari Medical Ord Shs,delisted,2025-02-20,medtech,lseg,2025-02-18,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+INHX.O^B12,Inhibitex Ord Shs,delisted,2012-02-14,pharma,lseg,2012-02-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ICPT.O^K23,Intercept Pharmaceuticals Ord Shs,delisted,2023-11-09,biotech,lseg,2023-11-07,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ITMN.O^I14,InterMune Ord Shs,delisted,2014-09-30,biotech,lseg,2014-09-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ITCI.O^D25,Intra Cellular Therapies Ord Shs,delisted,2025-04-03,pharma,lseg,2025-04-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+IVX^B06,Ivax Corp Common Stock,delisted,2006-02-15,pharma,lseg,2006-01-25,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ISEE.O^G23,IVERIC Bio Ord Shs,delisted,2023-07-12,biotech,lseg,2023-07-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+JUNO.O^C18,Juno Therapeutics Ord Shs,delisted,2018-03-07,biotech,lseg,2018-03-06,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+KRTX.O^C24,Karuna Therapeutics Ord Shs,delisted,2024-03-19,biotech,lseg,2024-03-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+KCI^K11,Kinetic Concepts Ord Shs,delisted,2011-11-07,medtech,lseg,2011-11-04,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+KG^C11,King Pharmaceuticals Ord Shs,delisted,2011-03-01,pharma,lseg,2011-02-28,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+KITE.O^J17,Kite Pharma Ord Shs,delisted,2017-10-04,biotech,lseg,2017-10-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+KOSP.O^L06,Kos Pharmaceut Ord Shs,delisted,2006-12-22,pharma,lseg,2006-12-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+KYPH.O^L07,Kyphon Ord Shs,delisted,2007-12-11,medtech,lseg,2007-11-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+LHCG.O^B23,LHC Group Ord Shs,delisted,2023-02-23,services,lseg,2023-02-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+LIFE.O^B14,Life Technologies Ord Shs,delisted,2014-02-04,biotech,lseg,2014-02-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+LPNT.O^K18,Lifepoint Health Ord Shs,delisted,2018-11-19,services,lseg,2018-11-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+LNCR.O^H12,Lincare Holdings Ord Shs,delisted,2012-08-14,services,lseg,2012-08-13,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+LVGO.O^K20,Livongo Health Ord Shs,delisted,2020-11-02,hctech,lseg,2020-10-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+LBPH.O^L24,Longboard Pharmaceuticals Ord Shs,delisted,2024-12-03,biotech,lseg,2024-11-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+LDG^J08,Longs Drug Strs Ord Shs,delisted,2008-10-31,pharma,lseg,2008-10-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+LOXO.O^B19,Loxo Oncology Ord Shs,delisted,2019-02-19,biotech,lseg,2019-02-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MOGN.O^B08,MGI Pharma Ord Shs,delisted,2008-02-07,pharma,lseg,2008-01-28,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MWIV.O^B15,MWI Veterinary Supply Ord Shs,delisted,2015-02-25,pharma,lseg,2015-02-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MGL^J02,Magellan Hlth Common Stock,delisted,2002-10-10,unclassified,lseg,2002-10-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MGLN.O^A22,Magellan Health Ord Shs,delisted,2022-01-05,unclassified,lseg,2022-01-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HCR^L07,Manor Care Ord Shs,delisted,2007-12-24,services,lseg,2007-12-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MEDX.O^I09,Medarex Ord Shs,delisted,2009-09-11,pharma,lseg,2009-09-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MDCO.O^A20,Medicines Ord Shs,delisted,2020-01-07,pharma,lseg,2020-01-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MRX^L12,Medicis Pharmaceutical Ord Shs Class A,delisted,2012-12-11,pharma,lseg,2012-12-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MDVN.O^I16,Medivation Ord Shs,delisted,2016-09-29,unclassified,lseg,2016-09-28,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MNT^A09,Mentor Ord Shs,delisted,2009-01-26,medtech,lseg,2009-01-23,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MTSR.O^K25,Metsera Ord Shs,delisted,2025-11-14,biotech,lseg,2025-11-13,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MME^B04,Mid Atlantic Med Common Stock,delisted,2004-02-11,unclassified,lseg,2004-02-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MLNM.O^E08,Millennium Pharm Ord Shs,delisted,2008-05-27,pharma,lseg,2008-05-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MIL^G10,Millipore Corp Ord Shs,delisted,2010-07-15,pharma,lseg,2010-07-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MRTX.O^A24,Mirati Therapeutics Ord Shs,delisted,2024-01-24,biotech,lseg,2024-01-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MNTA.O^J20,Momenta Pharmaceuticals Ord Shs,delisted,2020-10-02,biotech,lseg,2020-09-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MORF.O^H24,Morphic Holding Ord Shs,delisted,2024-08-19,biotech,lseg,2024-08-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MYOG.O^K06,Myogen Ord Shs,delisted,2006-11-24,pharma,lseg,2006-11-17,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MYOK.O^K20,Myokardia Ord Shs,delisted,2020-11-18,biotech,lseg,2020-11-16,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+NPSP.O^B15,NPS Pharmaceuticals Ord Shs,delisted,2015-02-24,biotech,lseg,2015-02-20,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+NVRO.K^D25,Nevro Ord Shs,delisted,2025-04-03,medtech,lseg,2025-04-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+NRPH.O^D07,New River Pharmaceuticals Ord Shs,delisted,2007-04-27,pharma,lseg,2007-04-19,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+NXGN.O^K23,NextGen Healthcare Ord Shs,delisted,2023-11-10,hctech,lseg,2023-11-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+NDZ^H14,Nordion Ord Shs,delisted,2014-08-07,unclassified,lseg,2014-08-06,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+NUVA.O^I23,NuVasive Ord Shs,delisted,2023-09-05,medtech,lseg,2023-08-31,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+NXTM.O^B19,NxStage Medical Ord Shs,delisted,2019-02-22,medtech,lseg,2019-02-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+OSIP.O^F10,OSI Pharmaceuticals Ord Shs,delisted,2010-06-18,biotech,lseg,2010-06-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+OSH^E23,Oak Street Health Ord Shs,delisted,2023-05-02,services,lseg,2023-05-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ONEM.O^B23,1Life Healthcare Ord Shs,delisted,2023-02-23,services,lseg,2023-02-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ONXX.O^J13,ONYX Pharmaceuticals Ord Shs,delisted,2013-10-02,biotech,lseg,2013-10-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PDLI.O^A21,PDL BioPharma Ord Shs,delisted,2021-01-07,unclassified,lseg,2020-12-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PRAH.O^G21,PRA Health Sciences Ord Shs,delisted,2021-07-02,biotech,lseg,2021-07-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PPD.O^L21,PPD Ord Shs,delisted,2021-12-09,biotech,lseg,2021-12-07,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PRX^J12,Par Pharmaceutical Companies Ord Shs,delisted,2012-10-01,pharma,lseg,2012-09-28,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PRXL.O^J17,PAREXEL International Ord Shs,delisted,2017-10-02,biotech,lseg,2017-09-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PDCO.O^D25,Patterson Companies Ord Shs,delisted,2025-04-21,services,lseg,2025-04-16,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PCYC.O^E15,Pharmacyclics Ord Shs,delisted,2015-05-27,pharma,lseg,2015-05-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PPDI.O^L11,Pharmaceutical Product Development Ord Shs,delisted,2011-12-06,biotech,lseg,2011-12-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MCT^K01,Pharmacia Corp Common Stock,delisted,2001-11-30,pharma,none (LSEG backfill pending),,"LSEG search (retired quotes, TRBC Healthcare)",,,False
+VRUS.O^A12,Pharmasset Ord Shs,delisted,2012-01-18,biotech,lseg,2012-01-13,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PTLA.O^G20,Portola Pharmaceuticals Ord Shs,delisted,2020-07-06,pharma,lseg,2020-07-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PINC.O^K25,Premier Ord Shs Class A,delisted,2025-11-26,unclassified,lseg,2025-11-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PRNB.O^I20,Principia Biopharma Ord Shs,delisted,2020-09-29,biotech,lseg,2020-09-25,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RXDX.O^F23,Prometheus Biosciences Ord Shs,delisted,2023-06-20,biotech,lseg,2023-06-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PRVB.O^D23,Provention Bio Ord Shs,delisted,2023-04-28,pharma,lseg,2023-04-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+QCOR.O^H14,Questcor Pharmaceuticals Ord Shs,delisted,2014-08-15,pharma,lseg,2014-08-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RARX.O^D20,Ra Pharmaceuticals Ord Shs,delisted,2020-04-03,biotech,lseg,2020-04-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RDUS.O^H22,Radius Health Ord Shs,delisted,2022-08-16,biotech,lseg,2022-08-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RYZB.O^B24,RayzeBio Ord Shs,delisted,2024-02-27,biotech,lseg,2024-02-23,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RETA.O^I23,Reata Pharmaceuticals Ord Shs Class A,delisted,2023-09-27,pharma,lseg,2023-09-25,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RCPT.O^H15,Receptos Ord Shs,delisted,2015-08-28,biotech,lseg,2015-08-27,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RCI^C06,Renal Care Gp Common Stock,delisted,2006-03-31,services,lseg,2006-03-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RESP.O^C08,Respironics Ord Shs,delisted,2008-03-24,unclassified,lseg,2008-03-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+RCM.O^K24,R1 RCM Ord Shs,delisted,2024-11-20,services,lseg,2024-11-18,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SAGE.O^H25,SAGE Therapeutics Ord Shs,delisted,2025-08-01,biotech,lseg,2025-07-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+STJ^A17,St Jude Medical Ord Shs,delisted,2017-01-05,medtech,lseg,2017-01-04,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SLXP.O^D15,Salix Pharmaceuticals Ord Shs,delisted,2015-04-02,pharma,lseg,2015-04-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SNYt^I04,SANOFI AVENTIS,delisted,2004-09-30,pharma,lseg,2004-09-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SNTS.O^A14,Santarus Ord Shs,delisted,2014-01-03,pharma,lseg,2014-01-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SGP^K09,Schering-Plough Ord Shs,delisted,2009-11-04,pharma,lseg,2009-11-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SGEN.O^L23,Seagen Ord Shs,delisted,2023-12-15,biotech,lseg,2023-12-13,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SEM^G26,Select Medical Holdings Ord Shs,delisted,2026-07-01,services,lseg,2026-06-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SEPR.O^J09,Sepracor Ord Shs,delisted,2009-10-30,pharma,lseg,2009-10-20,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SWAV.O^F24,Shockwave Medical Ord Shs,delisted,2024-06-03,medtech,lseg,2024-05-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SCRI.O^A04,SICOR Common Stock,delisted,2004-01-22,pharma,lseg,2004-01-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SGFY.K^C23,Signify Health Ord Shs Class A,delisted,2023-03-29,services,lseg,2023-03-28,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SILK.O^I24,Silk Road Medical Ord Shs,delisted,2024-09-18,medtech,lseg,2024-09-16,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SIRO.O^C16,Sirona Dental Systems Ord Shs,delisted,2016-03-01,unclassified,lseg,2016-02-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SLNO.O^E26,Soleno Therapeutics Ord Shs,delisted,2026-05-19,biotech,lseg,2026-05-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SLGC.O^A24,SomaLogic Ord Shs Class A,delisted,2024-01-08,biotech,lseg,2024-01-05,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ONCE.O^L19,Spark Therapeutics Ord Shs,delisted,2019-12-18,biotech,lseg,2019-12-17,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SWTX.O^G25,SpringWorks Therapeutics Ord Shs,delisted,2025-07-02,biotech,lseg,2025-06-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+STE^K15,Steris Ord Shs,delisted,2015-11-03,medtech,lseg,2015-11-02,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SCAI.O^C17,Surgical Care Affiliates Ord Shs,delisted,2017-03-27,services,lseg,2017-03-23,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+GEVA.O^F15,Synageva BioPharma Ord Shs,delisted,2015-06-24,biotech,lseg,2015-06-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+SYNH.O^I23,Syneos Health Ord Shs Class A,delisted,2023-09-29,tools,lseg,2023-09-27,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+THOR.O^A20,Synthorx Ord Shs,delisted,2020-01-24,biotech,lseg,2020-01-22,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+TMH^B17,Team Health Holdings Ord Shs,delisted,2017-02-07,services,lseg,2017-02-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+TERN.O^E26,Terns Pharmaceuticals Ord Shs,delisted,2026-05-06,pharma,lseg,2026-05-04,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+TSRO.O^A19,TESARO Ord Shs,delisted,2019-01-23,biotech,lseg,2019-01-18,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+TVTY.O^F22,Tivity Health Ord Shs,delisted,2022-06-29,services,lseg,2022-06-27,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+TBIO.O^I21,Translate Bio Ord Shs,delisted,2021-09-15,biotech,lseg,2021-09-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+TRI^G07,Triad Hospitals Ord Shs,delisted,2007-07-26,services,lseg,2007-07-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+TPTX.O^H22,Turning Point Therapeutics Ord Shs,delisted,2022-08-18,biotech,lseg,2022-08-16,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+WOOF.O^I17,VCA Ord Shs,delisted,2017-09-13,services,lseg,2017-09-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+VWR.O^K17,VWR Corp Ord Shs,delisted,2017-11-22,medtech,lseg,2017-11-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+VRX^I10,Valeant Pharmaceuticals International Ord Shs,delisted,2010-09-28,pharma,lseg,2010-09-27,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+VAR^D21,Varian Medical Systems Ord Shs,delisted,2021-04-15,unclassified,lseg,2021-04-14,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+VMSI.O^B08,Ventana Med System Ord Shs,delisted,2008-02-29,pharma,lseg,2008-02-19,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+VIE.O^C21,Viela Bio Ord Shs,delisted,2021-03-16,pharma,lseg,2021-03-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+VPHM.O^A14,ViroPharma Ord Shs,delisted,2014-01-27,pharma,lseg,2014-01-24,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+WCG^A20,Wellcare Healthcare Plans Ord Shs,delisted,2020-01-24,unclassified,lseg,2020-01-23,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+WLP^L04,Wellpoint Health Common Stock,delisted,2004-12-01,services,none (LSEG backfill pending),,"LSEG search (retired quotes, TRBC Healthcare)",,,False
+WYE^J09,Wyeth Ord Shs,delisted,2009-10-16,pharma,lseg,2009-10-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+YMAB.O^I25,Y mAbs Therapeutics Ord Shs,delisted,2025-09-17,pharma,lseg,2025-09-15,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ZLTQ.O^E17,Zeltiq Aesthetics Ord Shs,delisted,2017-05-01,unclassified,lseg,2017-04-27,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ZGNX.O^C22,Zogenix Ord Shs,delisted,2022-03-08,biotech,lseg,2022-03-04,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ZSPH.O^L15,ZS Pharma Ord Shs,delisted,2015-12-18,biotech,lseg,2015-12-16,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ZOLL.O^D12,Zoll Medical Ord Shs,delisted,2012-04-30,medtech,lseg,2012-04-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CXRX.OQ^F18,ADVANZ PHARMA Ord Shs,delisted,2018-06-08,pharma,lseg,2018-06-07,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+ACL^D11,Alcon Ord Shs,delisted,2011-04-11,medtech,lseg,2011-04-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AGN^E20,Allergan Ord Shs,delisted,2020-05-11,pharma,lseg,2020-05-08,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+AVDL.O^B26,Avadel Pharmaceuticals Ord Shs,delisted,2026-02-13,pharma,lseg,2026-02-12,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+BHVN.K^J22,Biohaven Pharmaceutical Holding Company Ord Shs,delisted,2022-10-04,biotech,lseg,2022-10-03,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CBPO.O^D21,China Biologic Products Holdings Ord Shs,delisted,2021-04-21,pharma,lseg,2021-04-20,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+COV^A15,Covidien Ord Shs,delisted,2015-01-27,medtech,lseg,2015-01-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CVAC.O^A26,Curevac Ord Shs,delisted,2026-01-07,biotech,lseg,2026-01-05,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+HZNP.O^J23,Horizon Therapeutics Public Ord Shs,delisted,2023-10-09,biotech,lseg,2023-10-05,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MNK.N^H23,Mallinckrodt Ord Shs,delisted,2023-08-29,pharma,lseg,2023-08-25,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MNK.N^J20,Mallinckrodt Pub Ord Shs,delisted,2020-10-13,pharma,lseg,2020-10-09,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MRUS.O^L25,Merus Ord Shs,delisted,2025-12-31,biotech,lseg,2025-12-29,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+MYOV.K^C23,Myovant Sciences Ord Shs,delisted,2023-03-10,biotech,lseg,2023-03-09,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+OCDX.O^E22,Ortho Clinical Diagnostics Holdings Ord Shs,delisted,2022-05-27,medtech,lseg,2022-05-26,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+PTHN.K^I17,Patheon Ord Shs,delisted,2017-09-05,pharma,lseg,2017-09-01,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+TARO.K^F24,Taro Pharmaceutical Industries Ord Shs,delisted,2024-06-24,pharma,lseg,2024-06-21,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+WCRX.O^J13,Warner Chilcott Ord Shs Class A,delisted,2013-10-01,pharma,lseg,2013-09-30,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+WMGI.O^K20,Wright Medical Group Ord Shs,delisted,2020-11-12,medtech,lseg,2020-11-10,"LSEG search (retired quotes, TRBC Healthcare)",,,True
+CELG.O^K19,Celgene,A2: cash+stock+CVR acquisition,2019-11-20,,,,AlphaSense A2 (cited),OK: prices to last trade,0.0,True
+AGN^E20,Allergan plc,A2: cash+stock acquisition via Irish scheme (target),2020-05-08,,,,AlphaSense A2 (cited),OK: prices to last trade,0.0,True
+ALXN.O^G21,Alexion Pharmaceuticals,A2: cash+ADS acquisition (target),2021-07-21,,,,AlphaSense A2 (cited),OK: prices to last trade,0.0,True
+ABMD.O^L22,Abiomed,A2: cash tender + CVR acquisition (target),2022-12-22,,,,AlphaSense A2 (cited),OK: prices to last trade,1.0,True
+GEHC.O,GE HealthCare Technologies,A2: spin-off from GE (~80.1% distributed; GE retained up to 19.9%),2023-01-03,,,,AlphaSense A2 (cited),"OK: listed, prices current",-1394.0,True
+,Kenvue,A2: split-off exchange offer by J&J,2023-08-18,,,,AlphaSense A2 (cited),NOT IN US HC MASTER (non-US or outside GICS 35),,False
+,Sandoz Group,A2: spin-off from Novartis (dividend in kind),2023-10-03,,,,AlphaSense A2 (cited),NOT IN US HC MASTER (non-US: SDZ.SW),,False
+HZNP.O^J23,Horizon Therapeutics plc,A2: cash acquisition (target),2023-10-06,,,,AlphaSense A2 (cited),OK: prices to last trade,1.0,True
+SGEN.O^L23,Seagen,A2: cash acquisition (target),2023-12-14,,,,AlphaSense A2 (cited),OK: prices to last trade,1.0,True
+SOLV.K,Solventum,A2: spin-off from 3M,2024-04-01,,,,AlphaSense A2 (cited),"OK: listed, prices current",-940.0,True
+,Kenvue,"A2: cash+stock acquisition; pending in dated Q2 2026 filing, cutoff status NOT FOUND",,,,,AlphaSense A2 (cited),NOT IN US HC MASTER (non-US or outside GICS 35),,False
+,Roche non-voting securities / participation certificates,A2: Security exchange; not a verified index inclusion/deletion,2026-03-16,,,,AlphaSense A2 (cited),NOT IN US HC MASTER (non-US: ROP.SW),,False
+MDT,MiniMed / Medtronic,A2: IPO followed by separation through exchange offer,2026-03-09,,,,AlphaSense A2 (cited),"OK: listed, prices current",-233.0,True
+BDX,BD Biosciences and Diagnostic Solutions / Waters,A2: Spin-off and Reverse Morris Trust combination,2026-02-09,,,,AlphaSense A2 (cited),"OK: listed, prices current",-261.0,True

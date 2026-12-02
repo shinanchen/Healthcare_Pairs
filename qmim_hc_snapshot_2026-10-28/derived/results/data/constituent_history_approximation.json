@@ -1,0 +1,35 @@
+{
+ "lseg_masked_weights_now": {
+  "n": 114,
+  "top10_pct": 48.39,
+  "max_pct": 11.59
+ },
+ "approx_us_core_plus_intl_now": {
+  "n": 276,
+  "top10_pct": 43.02,
+  "max_pct": 11.52,
+  "us_share_pct": 76.8
+ },
+ "a2_top10_2024_07_31_sum_pct": 44.0,
+ "limits": "US part is point-in-time (LSEG cap + screens); non-US part is today's large caps only (no PIT history, survivorship-biased); LSEG constituent RICs/names are masked, only weights are visible.",
+ "approx_2024_07_31_vs_A10_factsheet": {
+  "n_ours": 238,
+  "n_factsheet": 135,
+  "us_share_ours_pct": 71.8,
+  "us_share_factsheet_pct": 70.99,
+  "top10_abs_diff_pp_median": 0.42,
+  "method": "US: core-eligible PIT names, LSEG cap at the month-end; non-US: today's Yahoo cap x (USD price then / now)",
+  "limits": "full company caps (MSCI uses free-float caps); non-US list is today's large caps only; deletions between then and now are missing for non-US names"
+ },
+ "a9_named_additions": {
+  "US: in our PIT panel": 8,
+  "not in our data (non-US small/mid cap or outside GICS 35)": 4,
+  "non-US: intl line ROP.SW": 1,
+  "non-US: intl line GALD.SW": 1,
+  "QUARANTINED (source conflict; not used)": 1
+ },
+ "delisted_us_backfill": {
+  "names_in_master": 261,
+  "with_lseg_prices": 258
+ }
+}

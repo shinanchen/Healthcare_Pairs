@@ -1,0 +1,16 @@
+{
+ "vendor": "Yahoo Finance via yfinance",
+ "version": "1.7.0",
+ "pulled_at": "2026-10-28T20:12:09+00:00",
+ "start": "2000-01-01",
+ "requested": 512,
+ "returned": 512,
+ "failed": [],
+ "fields": [
+  "Close (split-adj)",
+  "Adj Close (split+div adj)",
+  "Volume (split-adj)",
+  "Dividends",
+  "Stock Splits"
+ ]
+}

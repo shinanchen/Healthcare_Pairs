@@ -1,0 +1,63 @@
+# Research parameters for the QMIM health care pairs overlay data layer and Fama-French module.
+# Code reads these through qmim.config (QMIM_CONFIG=<path> overrides this file). Changing a value changes the
+# build or the analysis; the snapshot manifest records the hash of the config it was produced with.
+
+dates:
+  pull_start: "2000-01-01"         # first date requested from Yahoo / vendors
+  panel_start: "1999-01-01"        # earliest row kept in benchmark / rates panels
+  qa_start: "2001-01-01"           # QA (stale runs) and index-source tables start here
+  analysis_start: "2002-01-01"     # regressions and charts in the FF demo
+  development_period: ["2002-01-01", "2014-12-31"]   # in-sample period for stock loadings (holdout after 2014)
+
+universe:
+  screens:                         # point-in-time month-end screens, USD
+    core: {min_mcap: 2.0e+9, min_price: 5.0, min_adv: 1.0e+7}
+    wide: {min_mcap: 1.0e+9, min_price: 5.0, min_adv: 5.0e+6}
+  adv_window_days: 63              # ADV = trailing median daily dollar volume
+  mcap_max_age_days: 120           # quarter-end market cap is used at most this many days, drifted with price
+  min_valid_return: -1.0           # daily returns below -100 % are data errors and are dropped
+
+benchmark:
+  primary: MSCI_World_HC_NR
+  gs_from: "2013-01-01"            # GS TREOD levels used from this date if they agree with LSEG
+  gs_tolerance_bp: 5.0
+
+factors:
+  source: Ken French Data Library
+  models:
+    CAPM: [Mkt-RF]
+    FF3: [Mkt-RF, SMB, HML]
+    FF5: [Mkt-RF, SMB, HML, RMW, CMA]
+    FF5+MOM: [Mkt-RF, SMB, HML, RMW, CMA, MOM]
+  periods_per_year: {D: 252, M: 12}
+  regions: {us: US research factors (US series, daily and monthly), dev: Developed markets USD (MSCI World HC, monthly)}
+
+regression:
+  newey_west: {rule: "floor(a * (T/100)^b)", a: 4.0, b: 0.2222222222222222}   # Newey-West (1994), b = 2/9
+  monthly_min_days: 15             # a month needs this many daily returns to be compounded
+  rolling: {window: 252, min_periods: 126}
+  residuals: {model: FF5, window: 252, min_periods: 126, shrink: 0.3, subtract_alpha: false}
+  stock_min_obs: 500               # minimum daily returns for a development-period stock regression
+
+overlay:
+  tracking_error_budget: [0.03, 0.04]
+  te_example_target: 0.035
+  pairs_corr: {formation: "2009-12-31", window: ["2010-01-01", "2014-12-31"], top_n_per_group: 25, min_periods: 250}
+
+futures:
+  day_count_basis: 360
+
+costs:                             # assumption grids; no vendor spread or borrow data is used (Ribo, 2026-10-28)
+  spread_source: fixed assumption grid (no GS TREOD bid/ask pull)
+  half_spread_bp: {large_cap: [2, 5, 10], small_mid_cap: [5, 10, 20]}   # one-way, per trade
+  impact_bp: {large_cap: 9, small_mid_cap: 19}                          # Frazzini, Israel and Moskowitz
+  borrow_source: fixed assumption grid (GS SLAS / S3 not entitled; no new entitlements requested)
+  borrow_bp_pa: {general_collateral: 30, warm: 100, hard_to_borrow: 300}
+  factor_set: FF5                  # Ken French only; Barra / Axioma / Wolfe risk-model factors not entitled
+
+qa:
+  stale_min_run: 5
+  outlier_abs: 0.4
+  outlier_z: 12.0
+  outlier_vol_window: 63
+  split_tol: 0.25

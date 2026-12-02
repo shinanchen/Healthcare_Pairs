@@ -1,0 +1,344 @@
+[
+ {
+  "table": "A10_benchmark_factsheets",
+  "part": "A10",
+  "rows": 69,
+  "rows_cited": 69,
+  "not_found_cells": 38,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true
+ },
+ {
+  "table": "A10_supplemental_benchmark_reproductions",
+  "part": "A10",
+  "rows": 68,
+  "rows_cited": 68,
+  "not_found_cells": 7,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": false
+ },
+ {
+  "table": "A11_xdwh_terms",
+  "part": "A11",
+  "rows": 30,
+  "rows_cited": 18,
+  "not_found_cells": 30,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true
+ },
+ {
+  "table": "A12_futures",
+  "part": "A12",
+  "rows": 39,
+  "rows_cited": 36,
+  "not_found_cells": 33,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true
+ },
+ {
+  "table": "A13_patent_exclusivity_register",
+  "part": "A13",
+  "rows": 56,
+  "rows_cited": 56,
+  "not_found_cells": 2,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 46,
+  "ticker_in_us_master": 42,
+  "ticker_not_in_us_master": [
+   "AZN",
+   "NOVN.S",
+   "NVO",
+   "ROP.CH"
+  ]
+ },
+ {
+  "table": "A13_primary_event_calendar",
+  "part": "A13",
+  "rows": 82,
+  "rows_cited": 81,
+  "not_found_cells": 13,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 14,
+  "ticker_in_us_master": 47,
+  "ticker_not_in_us_master": [
+   "AZN",
+   "NOVN.S",
+   "NVO",
+   "ROP.CH"
+  ]
+ },
+ {
+  "table": "A13_primary_events_loe",
+  "part": "A13",
+  "rows": 138,
+  "rows_cited": 137,
+  "not_found_cells": 15,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 60,
+  "ticker_in_us_master": 89,
+  "ticker_not_in_us_master": [
+   "AZN",
+   "NOVN.S",
+   "NVO",
+   "ROP.CH"
+  ]
+ },
+ {
+  "table": "A14_positioning_borrow",
+  "part": "A14",
+  "rows": 12,
+  "rows_cited": 5,
+  "not_found_cells": 28,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0
+ },
+ {
+  "table": "A14_secondary_positioning_reports",
+  "part": "A14",
+  "rows": 12,
+  "rows_cited": 12,
+  "not_found_cells": 0,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": false,
+  "date_unparsed": 0
+ },
+ {
+  "table": "A1_benchmark_instruments",
+  "part": "A1",
+  "rows": 7,
+  "rows_cited": 7,
+  "not_found_cells": 16,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0,
+  "ticker_in_us_master": 0,
+  "ticker_not_in_us_master": [
+   "HLTW",
+   "IXJ",
+   "VHT",
+   "WHCA LN",
+   "XDWH.L",
+   "XLV"
+  ]
+ },
+ {
+  "table": "A1_index_methodology",
+  "part": "A1",
+  "rows": 17,
+  "rows_cited": 14,
+  "not_found_cells": 9,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0
+ },
+ {
+  "table": "A2_corporate_actions",
+  "part": "A2",
+  "rows": 14,
+  "rows_cited": 14,
+  "not_found_cells": 24,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0,
+  "announce_date_unparsed": 6,
+  "effective_or_last_trade_date_unparsed": 1,
+  "ticker_in_us_master": 6,
+  "ticker_not_in_us_master": [
+   "AGN",
+   "KVUE",
+   "ROG.S",
+   "SDZ"
+  ]
+ },
+ {
+  "table": "A2_historical_constituents",
+  "part": "A2",
+  "rows": 11,
+  "rows_cited": 10,
+  "not_found_cells": 37,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0,
+  "ticker_in_us_master": 0,
+  "ticker_not_in_us_master": []
+ },
+ {
+  "table": "A3_additional_peer_evidence",
+  "part": "A3",
+  "rows": 9,
+  "rows_cited": 9,
+  "not_found_cells": 0,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true
+ },
+ {
+  "table": "A3_pair_candidates",
+  "part": "A3",
+  "rows": 31,
+  "rows_cited": 31,
+  "not_found_cells": 47,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0,
+  "break_date_unparsed": 7,
+  "leg_a_in_us_master": 28,
+  "leg_a_not_in_us_master": [
+   "GSK.GB",
+   "ROP.CH"
+  ],
+  "leg_b_in_us_master": 24,
+  "leg_b_not_in_us_master": [
+   "AMWL",
+   "FME.DE",
+   "NOVN.CH",
+   "NOVO B.DK",
+   "ROP.CH",
+   "SHL.DE"
+  ]
+ },
+ {
+  "table": "A4_event_calendar",
+  "part": "A4",
+  "rows": 51,
+  "rows_cited": 50,
+  "not_found_cells": 51,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 15,
+  "ticker_in_us_master": 24,
+  "ticker_not_in_us_master": [
+   "AZN",
+   "NOVN.S",
+   "NOVOb.CO",
+   "NOVOb.CO/NVO",
+   "ROG.S",
+   "ROP.CH"
+  ]
+ },
+ {
+  "table": "A5_liquidity_borrow_costs",
+  "part": "A5",
+  "rows": 11,
+  "rows_cited": 0,
+  "not_found_cells": 88,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0,
+  "ticker_in_us_master": 6,
+  "ticker_not_in_us_master": [
+   "AZN",
+   "NOVN.S",
+   "NVO",
+   "ROG.S"
+  ]
+ },
+ {
+  "table": "A6_factors_positioning",
+  "part": "A6",
+  "rows": 11,
+  "rows_cited": 5,
+  "not_found_cells": 41,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0
+ },
+ {
+  "table": "A7_prior_research",
+  "part": "A7",
+  "rows": 15,
+  "rows_cited": 15,
+  "not_found_cells": 40,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true
+ },
+ {
+  "table": "A8_document_crosschecks",
+  "part": "A8",
+  "rows": 68,
+  "rows_cited": 0,
+  "not_found_cells": 151,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0
+ },
+ {
+  "table": "A8_historical_performance_context",
+  "part": "A8",
+  "rows": 8,
+  "rows_cited": 8,
+  "not_found_cells": 2,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "date_unparsed": 0
+ },
+ {
+  "table": "A8_supplemental_quote_observations",
+  "part": "A8",
+  "rows": 50,
+  "rows_cited": 50,
+  "not_found_cells": 0,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": false,
+  "date_unparsed": 0
+ },
+ {
+  "table": "A9_A14_coverage",
+  "part": "A9_A14",
+  "rows": 6,
+  "rows_cited": 0,
+  "not_found_cells": 0,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true
+ },
+ {
+  "table": "A9_index_review_changes",
+  "part": "A9",
+  "rows": 14,
+  "rows_cited": 14,
+  "not_found_cells": 40,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": true,
+  "ticker_in_us_master": 2,
+  "ticker_not_in_us_master": []
+ },
+ {
+  "table": "A9_unresolved_review_conflict",
+  "part": "A9",
+  "rows": 1,
+  "rows_cited": 1,
+  "not_found_cells": 2,
+  "status": "OK",
+  "missing_columns": [],
+  "verified": false,
+  "ticker_in_us_master": 0,
+  "ticker_not_in_us_master": []
+ }
+]

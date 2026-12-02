@@ -1,0 +1,90 @@
+{
+ "breakeven_oneway_bp_train": 4.846700235134542,
+ "turnover_per_year_train": 48.516954111468955,
+ "breakeven_oneway_bp_test": 17.015274240978904,
+ "turnover_per_year_test": 52.29076940659692,
+ "breakeven_oneway_bp_full": 8.850667017926108,
+ "turnover_per_year_full": 49.69710483097011,
+ "corr_daily_gross": {
+  "MSCI_World_HC_NR": 0.053,
+  "SP500_HC_TR": 0.055,
+  "SPY": 0.082,
+  "XBI": 0.073
+ },
+ "corr_daily_net": {
+  "MSCI_World_HC_NR": 0.054,
+  "SP500_HC_TR": 0.055,
+  "SPY": 0.082,
+  "XBI": 0.073
+ },
+ "corr_monthly_net": {
+  "MSCI_World_HC_NR": 0.17,
+  "SP500_HC_TR": 0.18,
+  "SPY": 0.132,
+  "XBI": 0.138
+ },
+ "net_in_worst10pct_bench_months_avg_pct": -1.6404676223579784,
+ "bench_worst10pct_months_avg_pct": -6.290625068228041,
+ "ff5_betas_gross_full": {
+  "const": 0.0,
+  "Mkt-RF": 0.079,
+  "SMB": 0.056,
+  "HML": -0.047,
+  "RMW": 0.038,
+  "CMA": -0.064
+ },
+ "ff5_t_gross_full": {
+  "const": 1.02,
+  "Mkt-RF": 4.22,
+  "SMB": 1.63,
+  "HML": -1.51,
+  "RMW": 0.88,
+  "CMA": -1.26
+ },
+ "ff5_r2": 0.009631935214932441,
+ "train": {
+  "k_scale_for_3.5pct_TE": 0.234,
+  "scaled_net_active_ret_pct": -1.1,
+  "weekly_hit_rate_net": 0.489,
+  "skew_weekly_net": -1.4,
+  "worst_week_net_pct": -18.4,
+  "best_week_net_pct": 10.7,
+  "gross_hit_rate_weekly": 0.518,
+  "share_weeks_empty_book": 0.027
+ },
+ "test": {
+  "k_scale_for_3.5pct_TE": 0.147,
+  "scaled_net_active_ret_pct": 0.19,
+  "weekly_hit_rate_net": 0.496,
+  "skew_weekly_net": -0.63,
+  "worst_week_net_pct": -22.5,
+  "best_week_net_pct": 14.0,
+  "gross_hit_rate_weekly": 0.521,
+  "share_weeks_empty_book": 0.017
+ },
+ "full": {
+  "k_scale_for_3.5pct_TE": 0.192,
+  "scaled_net_active_ret_pct": -0.54,
+  "weekly_hit_rate_net": 0.491,
+  "skew_weekly_net": -0.96,
+  "worst_week_net_pct": -22.5,
+  "best_week_net_pct": 14.0,
+  "gross_hit_rate_weekly": 0.519,
+  "share_weeks_empty_book": 0.024
+ },
+ "worst_years_net": {
+  "2006": -26.7,
+  "2025": -24.2,
+  "2008": -20.6
+ },
+ "best_years_net": {
+  "2009": 26.5,
+  "2019": 24.1,
+  "2026": 19.7
+ },
+ "avg_abs_z_long_short": {
+  "-1": 1.51,
+  "1": -1.49
+ },
+ "share_positions_abs_z_below_1": 0.313
+}

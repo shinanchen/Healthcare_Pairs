@@ -1,0 +1,7 @@
+{
+ "check": "ROP.SW pre-2026-03-17 history vs RO.SW (bearer)",
+ "days": 6651,
+ "median_ratio_ROP_over_RO": 0.9391923208199237,
+ "share_days_identical": 0.0,
+ "daily_ret_corr": 0.7744034246647485
+}

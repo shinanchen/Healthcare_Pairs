@@ -1,0 +1,59 @@
+{
+ "dataset": "french/dev_ff3_m",
+ "updated": "2026-10-28T19:59:45+00:00",
+ "rows": 435,
+ "series": {
+  "Mkt-RF": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Developed_3_Factors_CSV.zip:Mkt-RF",
+   "fields": [
+    "Mkt-RF"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Developed_3_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  },
+  "SMB": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Developed_3_Factors_CSV.zip:SMB",
+   "fields": [
+    "SMB"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Developed_3_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  },
+  "HML": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Developed_3_Factors_CSV.zip:HML",
+   "fields": [
+    "HML"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Developed_3_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  },
+  "RF": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Developed_3_Factors_CSV.zip:RF",
+   "fields": [
+    "RF"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Developed_3_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  }
+ }
+}

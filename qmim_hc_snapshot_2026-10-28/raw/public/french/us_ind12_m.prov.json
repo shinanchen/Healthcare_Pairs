@@ -1,0 +1,163 @@
+{
+ "dataset": "french/us_ind12_m",
+ "updated": "2026-10-28T19:59:45+00:00",
+ "rows": 1203,
+ "series": {
+  "NoDur": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:NoDur",
+   "fields": [
+    "NoDur"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Durbl": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Durbl",
+   "fields": [
+    "Durbl"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Manuf": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Manuf",
+   "fields": [
+    "Manuf"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Enrgy": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Enrgy",
+   "fields": [
+    "Enrgy"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Chems": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Chems",
+   "fields": [
+    "Chems"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "BusEq": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:BusEq",
+   "fields": [
+    "BusEq"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Telcm": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Telcm",
+   "fields": [
+    "Telcm"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Utils": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Utils",
+   "fields": [
+    "Utils"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Shops": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Shops",
+   "fields": [
+    "Shops"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Hlth": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Hlth",
+   "fields": [
+    "Hlth"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Money": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Money",
+   "fields": [
+    "Money"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  },
+  "Other": {
+   "source": "Kenneth R. French Data Library",
+   "id": "12_Industry_Portfolios_CSV.zip:Other",
+   "fields": [
+    "Other"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1926-07-31",
+   "last": "2026-09-30",
+   "rows": 1203
+  }
+ }
+}

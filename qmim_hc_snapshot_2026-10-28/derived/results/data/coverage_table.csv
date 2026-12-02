@@ -1,0 +1,141 @@
+series,source,start,end,obs,pct_non_missing,note
+benchmark: MSCI_World_HC_NR,GS TREOD (2013+) / LSEG,1999-01-01,2026-10-27,7239,99.7,
+benchmark: MSCI_World_HC_GR,LSEG,1999-01-01,2026-10-27,7231,99.6,
+benchmark: MSCI_World_HC_PR,GS TREOD (2013+) / LSEG,1999-01-01,2026-10-27,7252,99.9,
+benchmark: SP500_HC_TR,LSEG,1999-01-05,2026-10-27,6737,92.8,
+benchmark: SP500_HC_NR,LSEG,1999-01-05,2026-10-27,6715,92.5,
+benchmark: SP500_HC_PR,GS TREOD,2001-01-03,2026-10-27,6273,93.1,
+benchmark: SP500_PR,GS TREOD,2001-01-03,2026-10-27,6276,93.2,
+benchmark: HC_Select_Sector_PR,GS TREOD,2001-01-03,2026-10-27,6258,92.9,
+benchmark: STOXX600_HC_PR_EUR,GS TREOD,2001-01-03,2026-10-27,6560,97.4,
+benchmark: STOXX600_HC_NR_EUR,GS TREOD,2001-01-03,2026-10-27,6521,96.8,
+benchmark: STOXX600_HC_GR_EUR,GS TREOD,2001-01-03,2026-10-27,6551,97.3,
+benchmark: XLV,Yahoo,2000-01-04,2026-10-28,6654,95.1,
+benchmark: IXJ,Yahoo,2001-11-27,2026-10-28,6179,95.0,
+benchmark: IYH,Yahoo,2000-06-19,2026-10-28,6539,95.1,
+benchmark: VHT,Yahoo,2004-02-02,2026-10-28,5631,94.9,
+benchmark: XDWH.L,Yahoo,2010-11-23,2026-10-28,3906,94.0,
+benchmark: HLTW.L,Yahoo,2010-09-27,2026-10-27,3989,95.0,
+benchmark: WHEA.L,Yahoo,2009-02-25,2026-10-28,4241,92.0,
+benchmark: IBB,Yahoo,2001-02-13,2026-10-28,6374,95.0,
+benchmark: XBI,Yahoo,2006-02-07,2026-10-28,5123,94.7,
+benchmark: PPH,Yahoo,2000-02-02,2026-10-28,6634,95.1,
+benchmark: IHI,Yahoo,2006-05-08,2026-10-28,5061,94.7,
+benchmark: IHF,Yahoo,2006-05-08,2026-10-28,5061,94.7,
+benchmark: SPY,Yahoo,2000-01-04,2026-10-28,6654,95.1,
+benchmark: URTH,Yahoo,2012-01-13,2026-10-28,3635,94.2,
+benchmark: FF12_Hlth,Ken French,1999-01-04,2026-09-30,6978,96.4,
+benchmark: FF49_Hlth,Ken French,1999-01-04,2026-09-30,6978,96.4,
+benchmark: FF49_MedEq,Ken French,1999-01-04,2026-09-30,6978,96.4,
+benchmark: FF49_Drugs,Ken French,1999-01-04,2026-09-30,6978,96.4,
+benchmark: HC_US_CW,derived (LSEG mcap x returns),2002-01-02,2026-10-28,6245,96.4,
+rate: router_usd.sofr,router (FRED/ECB/BoE),2018-04-03,2026-10-27,2140,95.7,
+rate: router_eur.estr,router (FRED/ECB/BoE),2019-10-01,2026-10-27,1812,98.2,
+rate: router_gbp.sonia,router (FRED/ECB/BoE),2000-01-04,2026-10-26,6776,96.9,
+rate: dq_usd_gc_repo_on,JPM DataQuery,2000-01-03,2026-10-27,6745,96.4,
+rate: dq_usd_sofr,JPM DataQuery,2018-04-02,2026-10-27,2138,95.6,
+rate: dq_usd_effr,JPM DataQuery,2016-03-01,2026-10-27,2669,96.0,
+rate: rf_ff_daily,Ken French,1999-01-04,2026-09-30,6978,96.4,
+rate: cash_rate_pa,composite (DQ GC repo > SOFR),2000-01-03,2026-10-27,6930,99.0,
+fx: EURUSD,JPM DataQuery,2000-01-03,2026-10-27,6994,100.0,
+fx: USDCHF,JPM DataQuery,2000-01-03,2026-10-27,6989,99.9,
+fx: USDDKK,JPM DataQuery,2000-01-03,2026-10-27,6993,99.9,
+fx: GBPUSD,JPM DataQuery,2000-01-03,2026-10-27,6990,99.9,
+fx: USDJPY,JPM DataQuery,2000-01-03,2026-10-27,6991,99.9,
+fx: AUDUSD,JPM DataQuery,2000-01-03,2026-10-27,6988,99.9,
+futures XAV: F_c1,LSEG futures x GS index x DQ/router rates,2016-11-01,2026-10-27,2512,96.4,
+futures XAV: fin_spread_bp_c1,LSEG futures x GS index x DQ/router rates,2016-11-01,2026-10-27,2313,88.8,
+futures XAV: roll_spread_bp,LSEG futures x GS index x DQ/router rates,2016-11-01,2026-10-27,2508,96.2,
+futures XAV: fut_tr,LSEG futures x GS index x DQ/router rates,2016-11-02,2026-10-27,2510,96.4,
+futures FSTH: F_c1,LSEG futures x GS index x DQ/router rates,2016-11-01,2026-10-27,2544,97.6,
+futures FSTH: fin_spread_bp_c1,LSEG futures x GS index x DQ/router rates,2019-10-01,2026-10-27,1661,90.0,
+futures FSTH: roll_spread_bp,LSEG futures x GS index x DQ/router rates,2019-10-01,2026-10-27,1801,97.6,
+futures FSTH: fut_tr,LSEG futures x GS index x DQ/router rates,2019-10-02,2026-10-27,1801,97.6,
+implied vol 3m ATM: AZN LN,GS EDRVOL_PERCENT_V1_STANDARD,2022-10-31,2026-10-28,1010,96.8,
+implied vol 3m ATM: JNJ UN,GS EDRVOL_PERCENT_V1_STANDARD,2022-10-31,2026-10-27,1001,96.1,
+implied vol 3m ATM: LLY UN,GS EDRVOL_PERCENT_V1_STANDARD,2022-10-31,2026-10-27,1001,96.1,
+implied vol 3m ATM: PFE UN,GS EDRVOL_PERCENT_V1_STANDARD,2022-10-31,2026-10-27,1001,96.1,
+implied vol 3m ATM: TMO UN,GS EDRVOL_PERCENT_V1_STANDARD,2022-10-31,2026-10-27,1001,96.1,
+implied vol 3m ATM: UNH UN,GS EDRVOL_PERCENT_V1_STANDARD,2022-10-31,2026-10-27,1001,96.1,
+stock returns (498 US names),Yahoo,2000-01-04,2026-10-28,1520966,97.7,"median over names, within each name's life"
+stock returns (255 US names),LSEG (delisted),2000-12-29,2026-09-02,599327,99.9,"median over names, within each name's life"
+stock returns: delisted names without prices (3),none (none (LSEG backfill pending)),,,0,0.0,survivorship gap; see outputs/data/delisted_backfill_validation.csv
+GS TREOD delisted-name closes / bid / ask (26 of 261 delisted),GS Marquee TREOD,2006-01-20,2026-05-15,1066,,cross-check of LSEG for the same names; price only (no dividends); see qmim/data/gs_equity.py
+stock borrow fees,GS SLAS,,,0,0.0,NOT ENTITLED (HTTP 403 on query); assumption grid kept
+"long / short interest, S3 shares out",GS S3_PARTNERS_EQ_*,,,0,0.0,NOT ENTITLED (HTTP 403 on query)
+risk-model factor returns / exposures,"GS BARRA_USMEDS, BARRA_GEMLTL, AXIOMA_AXWW4M, WOLFE_QES_US_HC_2",,,0,0.0,factor lists only; data endpoint HTTP 403
+GICS point-in-time history,LSEG (SDate ignored),,,0,0.0,current GICS only; no PIT source
+intl USD return: 4502.T,Yahoo x JPM FX,2000-01-05,2026-10-28,6460,92.3,
+intl USD return: 4503.T,Yahoo x JPM FX,2000-01-05,2026-10-28,6460,92.3,
+intl USD return: 4507.T,Yahoo x JPM FX,2000-01-05,2026-10-28,6460,92.3,
+intl USD return: 4519.T,Yahoo x JPM FX,2000-01-05,2026-10-28,6460,92.3,
+intl USD return: 4523.T,Yahoo x JPM FX,2000-01-05,2026-10-28,6460,92.3,
+intl USD return: 4543.T,Yahoo x JPM FX,2000-01-05,2026-10-28,6460,92.3,
+intl USD return: 4568.T,Yahoo x JPM FX,2000-01-05,2026-10-28,6460,92.3,
+intl USD return: 4578.T,Yahoo x JPM FX,2010-12-16,2026-10-28,3722,89.9,
+intl USD return: 7733.T,Yahoo x JPM FX,2000-01-05,2026-10-28,6460,92.3,
+intl USD return: 7741.T,Yahoo x JPM FX,2001-01-02,2026-10-28,6201,92.0,
+intl USD return: ALC.SW,Yahoo x JPM FX,2019-04-09,2026-10-27,1849,93.8,
+intl USD return: ARGX.BR,Yahoo x JPM FX,2014-07-11,2026-10-27,3113,97.0,
+intl USD return: AZN,Yahoo x JPM FX,2000-01-04,2026-10-28,6511,93.1,
+intl USD return: AZN.L,Yahoo x JPM FX,2000-01-04,2026-10-28,6711,95.9,
+intl USD return: BAYN.DE,Yahoo x JPM FX,2000-01-04,2026-10-27,6767,96.7,
+intl USD return: COH.AX,Yahoo x JPM FX,2000-01-04,2026-10-28,6707,95.9,
+intl USD return: COLO-B.CO,Yahoo x JPM FX,2000-01-04,2026-10-27,6638,94.9,
+intl USD return: CSL.AX,Yahoo x JPM FX,2000-01-04,2026-10-28,6707,95.9,
+intl USD return: DIM.PA,Yahoo x JPM FX,2000-01-04,2026-10-27,6830,97.6,
+intl USD return: EL.PA,Yahoo x JPM FX,2000-01-04,2026-10-27,6830,97.6,
+intl USD return: FME.DE,Yahoo x JPM FX,2000-01-04,2026-10-27,6767,96.7,
+intl USD return: FRE.DE,Yahoo x JPM FX,2000-01-04,2026-10-27,6767,96.7,
+intl USD return: GALD.SW,Yahoo x JPM FX,2024-03-22,2026-10-27,631,93.1,
+intl USD return: GMAB.CO,Yahoo x JPM FX,2000-10-23,2026-10-27,6433,94.8,
+intl USD return: GRF.MC,Yahoo x JPM FX,2006-05-18,2026-10-27,5164,96.8,
+intl USD return: GSK,Yahoo x JPM FX,2000-01-04,2026-10-28,6511,93.1,
+intl USD return: GSK.L,Yahoo x JPM FX,2000-01-04,2026-10-28,6711,95.9,
+intl USD return: LONN.SW,Yahoo x JPM FX,2000-01-04,2026-10-27,6679,95.5,
+intl USD return: MRK.DE,Yahoo x JPM FX,2000-01-04,2026-10-27,6767,96.7,
+intl USD return: NOVN.SW,Yahoo x JPM FX,2000-01-04,2026-10-27,6679,95.5,
+intl USD return: NOVO-B.CO,Yahoo x JPM FX,2001-01-09,2026-10-27,6360,94.5,
+intl USD return: NVO,Yahoo x JPM FX,2000-01-04,2026-10-28,6511,93.1,
+intl USD return: NVS,Yahoo x JPM FX,2000-01-04,2026-10-28,6511,93.1,
+intl USD return: QIA.DE,Yahoo x JPM FX,2000-01-04,2026-10-27,6767,96.7,
+intl USD return: RO.SW,Yahoo x JPM FX,2000-01-04,2026-10-27,6679,95.5,
+intl USD return: ROP.SW,Yahoo x JPM FX,2000-01-04,2026-10-27,6679,95.5,
+intl USD return: SAN.PA,Yahoo x JPM FX,2000-01-04,2026-10-27,6830,97.6,
+intl USD return: SDZ.SW,Yahoo x JPM FX,2023-10-04,2026-10-27,747,93.4,
+intl USD return: SHL.DE,Yahoo x JPM FX,2018-04-13,2026-10-27,2136,95.9,
+intl USD return: SN.L,Yahoo x JPM FX,2000-01-04,2026-10-28,6709,95.9,
+intl USD return: SNY,Yahoo x JPM FX,2002-07-02,2026-10-28,5910,93.1,
+intl USD return: SOON.SW,Yahoo x JPM FX,2001-09-25,2026-10-27,6229,95.2,
+intl USD return: STMN.SW,Yahoo x JPM FX,2000-01-04,2026-10-27,6679,95.5,
+intl USD return: UCB.BR,Yahoo x JPM FX,2000-01-05,2026-10-27,6832,97.7,
+intl USD return: XDWH.DE,Yahoo x JPM FX,2016-04-19,2026-10-27,2629,95.7,
+intl USD return: XDWH.L,Yahoo x JPM FX,2010-11-23,2026-10-28,3887,93.5,
+universe monthly: mcap_usd,"LSEG mcap/GICS, Yahoo/LSEG volume",2001-12-31,2026-10-28,299,100.0,pct = months with any value; see universe_monthly for per-name coverage
+universe monthly: adv_usd,"LSEG mcap/GICS, Yahoo/LSEG volume",2000-03-31,2026-10-28,320,100.0,pct = months with any value; see universe_monthly for per-name coverage
+universe monthly: gics_sub_industry,"LSEG mcap/GICS, Yahoo/LSEG volume",2000-01-31,2026-10-28,322,100.0,pct = months with any value; see universe_monthly for per-name coverage
+AlphaSense A10_benchmark_factsheets,AlphaSense,,,69,100.0,pct = rows with a cited source
+AlphaSense A10_supplemental_benchmark_reproductions,AlphaSense,,,68,100.0,pct = rows with a cited source
+AlphaSense A11_xdwh_terms,AlphaSense,,,30,60.0,pct = rows with a cited source
+AlphaSense A12_futures,AlphaSense,,,39,92.3,pct = rows with a cited source
+AlphaSense A13_patent_exclusivity_register,AlphaSense,,,56,100.0,pct = rows with a cited source
+AlphaSense A13_primary_event_calendar,AlphaSense,,,82,98.8,pct = rows with a cited source
+AlphaSense A13_primary_events_loe,AlphaSense,,,138,99.3,pct = rows with a cited source
+AlphaSense A14_positioning_borrow,AlphaSense,,,12,41.7,pct = rows with a cited source
+AlphaSense A14_secondary_positioning_reports,AlphaSense,,,12,100.0,pct = rows with a cited source
+AlphaSense A1_benchmark_instruments,AlphaSense,,,7,100.0,pct = rows with a cited source
+AlphaSense A1_index_methodology,AlphaSense,,,17,82.4,pct = rows with a cited source
+AlphaSense A2_corporate_actions,AlphaSense,,,14,100.0,pct = rows with a cited source
+AlphaSense A2_historical_constituents,AlphaSense,,,11,90.9,pct = rows with a cited source
+AlphaSense A3_additional_peer_evidence,AlphaSense,,,9,100.0,pct = rows with a cited source
+AlphaSense A3_pair_candidates,AlphaSense,,,31,100.0,pct = rows with a cited source
+AlphaSense A4_event_calendar,AlphaSense,,,51,98.0,pct = rows with a cited source
+AlphaSense A5_liquidity_borrow_costs,AlphaSense,,,11,0.0,pct = rows with a cited source
+AlphaSense A6_factors_positioning,AlphaSense,,,11,45.5,pct = rows with a cited source
+AlphaSense A7_prior_research,AlphaSense,,,15,100.0,pct = rows with a cited source
+AlphaSense A8_document_crosschecks,AlphaSense,,,68,0.0,pct = rows with a cited source
+AlphaSense A8_historical_performance_context,AlphaSense,,,8,100.0,pct = rows with a cited source
+AlphaSense A8_supplemental_quote_observations,AlphaSense,,,50,100.0,pct = rows with a cited source
+AlphaSense A9_A14_coverage,AlphaSense,,,6,0.0,pct = rows with a cited source
+AlphaSense A9_index_review_changes,AlphaSense,,,14,100.0,pct = rows with a cited source
+AlphaSense A9_unresolved_review_conflict,AlphaSense,,,1,100.0,pct = rows with a cited source

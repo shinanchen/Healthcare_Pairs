@@ -1,0 +1,47 @@
+query,suffix,symbol,name,exchange,quote_type,verified_by,searched_at,currency,first,last
+Novo Nordisk,.CO,NOVO-B.CO,Novo Nordisk A/S,CPH,EQUITY,yahoo search,2026-10-28T23:12:01+00:00,DKK,2001-01-08,2026-10-27
+Roche Holding,.SW,ROP.SW,Roche Holding AG,EBS,EQUITY,yahoo search,2026-10-28T23:12:01+00:00,CHF,2000-01-03,2026-10-27
+Roche Holding,.SW,RO.SW,Roche Holding AG,EBS,EQUITY,yahoo search,2026-10-28T23:12:01+00:00,CHF,2000-01-03,2026-10-27
+Novartis,.SW,NOVN.SW,Novartis AG,EBS,EQUITY,yahoo search,2026-10-28T23:12:02+00:00,CHF,2000-01-03,2026-10-27
+AstraZeneca,.L,AZN.L,AstraZeneca PLC,LSE,EQUITY,yahoo search,2026-10-28T23:12:02+00:00,GBp,2000-01-03,2026-10-28
+Sanofi,.PA,SAN.PA,Sanofi,PAR,EQUITY,yahoo search,2026-10-28T23:12:03+00:00,EUR,2000-01-03,2026-10-27
+GSK,.L,GSK.L,GSK plc,LSE,EQUITY,yahoo search,2026-10-28T23:12:03+00:00,GBp,2000-01-03,2026-10-28
+Siemens Healthineers,.DE,SHL.DE,Siemens Healthineers AG,GER,EQUITY,yahoo search,2026-10-28T23:12:04+00:00,EUR,2018-04-12,2026-10-27
+Fresenius Medical Care,.DE,FME.DE,Fresenius Medical Care AG,GER,EQUITY,yahoo search,2026-10-28T23:12:05+00:00,EUR,2000-01-03,2026-10-27
+Fresenius SE,.DE,FRE.DE,Fresenius SE & Co. KGaA,GER,EQUITY,yahoo search,2026-10-28T23:12:05+00:00,EUR,2000-01-03,2026-10-27
+Sandoz,.SW,SDZ.SW,Sandoz Group AG,EBS,EQUITY,yahoo search,2026-10-28T23:12:06+00:00,CHF,2023-10-03,2026-10-27
+Lonza,.SW,LONN.SW,Lonza Group AG,XSWX,EQUITY,yahoo search,2026-10-28T23:12:06+00:00,CHF,2000-01-03,2026-10-27
+Alcon,.SW,ALC.SW,Alcon Inc.,EBS,EQUITY,yahoo search,2026-10-28T23:12:06+00:00,CHF,2019-04-08,2026-10-27
+EssilorLuxottica,.PA,EL.PA,EssilorLuxottica Société anonyme,PAR,EQUITY,yahoo search,2026-10-28T23:12:07+00:00,EUR,2000-01-03,2026-10-27
+Bayer AG,.DE,BAYN.DE,Bayer Aktiengesellschaft,GER,EQUITY,yahoo search,2026-10-28T23:12:07+00:00,EUR,2000-01-03,2026-10-27
+Merck KGaA,.DE,MRK.DE,Merck KGaA,GER,EQUITY,yahoo search,2026-10-28T23:12:08+00:00,EUR,2000-01-03,2026-10-27
+argenx,.BR,ARGX.BR,argenx SE,BRU,EQUITY,yahoo search,2026-10-28T23:12:08+00:00,EUR,2014-07-10,2026-10-27
+UCB SA,.BR,UCB.BR,UCB SA,BRU,EQUITY,yahoo search,2026-10-28T23:12:08+00:00,EUR,2000-01-04,2026-10-27
+Smith & Nephew,.L,SN.L,Smith & Nephew plc,LSE,EQUITY,yahoo search,2026-10-28T23:12:09+00:00,GBp,2000-01-03,2026-10-28
+Coloplast,.CO,COLO-B.CO,Coloplast A/S,OCSE,EQUITY,yahoo search,2026-10-28T23:12:09+00:00,DKK,2000-01-03,2026-10-27
+Sonova,.SW,SOON.SW,Sonova Holding AG,EBS,EQUITY,yahoo search,2026-10-28T23:12:10+00:00,CHF,2001-09-24,2026-10-27
+Straumann,.SW,STMN.SW,Straumann Holding AG,EBS,EQUITY,yahoo search,2026-10-28T23:12:10+00:00,CHF,2000-01-03,2026-10-27
+Grifols,.MC,GRF.MC,"Grifols, S.A.",MCE,EQUITY,yahoo search,2026-10-28T23:12:10+00:00,EUR,2006-05-17,2026-10-27
+Genmab,.CO,GMAB.CO,Genmab A/S,CPH,EQUITY,yahoo search,2026-10-28T23:12:11+00:00,DKK,2000-10-20,2026-10-27
+Sartorius Stedim,.PA,DIM.PA,Sartorius Stedim Biotech S.A.,PAR,EQUITY,yahoo search,2026-10-28T23:12:11+00:00,EUR,2000-01-03,2026-10-27
+Qiagen,.DE,QIA.DE,Qiagen N.V.,GER,EQUITY,yahoo search,2026-10-28T23:12:11+00:00,EUR,2000-01-03,2026-10-27
+Galderma,.SW,GALD.SW,Galderma Group AG,EBS,EQUITY,yahoo search,2026-10-28T23:12:12+00:00,CHF,2024-03-21,2026-10-27
+CSL Limited,.AX,CSL.AX,CSL Limited,ASX,EQUITY,yahoo search,2026-10-28T23:12:12+00:00,AUD,2000-01-03,2026-10-28
+Cochlear,.AX,COH.AX,Cochlear Limited,ASX,EQUITY,yahoo search,2026-10-28T23:12:13+00:00,AUD,2000-01-03,2026-10-28
+Chugai Pharmaceutical,.T,4519.T,"Chugai Pharmaceutical Co., Ltd.",JPX,EQUITY,yahoo search,2026-10-28T23:12:13+00:00,JPY,2000-01-04,2026-10-28
+Daiichi Sankyo,.T,4568.T,"Daiichi Sankyo Company, Limited",JPX,EQUITY,yahoo search,2026-10-28T23:12:13+00:00,JPY,2000-01-04,2026-10-28
+Takeda Pharmaceutical,.T,4502.T,Takeda Pharmaceutical Company Limited,JPX,EQUITY,yahoo search,2026-10-28T23:12:14+00:00,JPY,2000-01-04,2026-10-28
+Hoya Corporation,.T,7741.T,HOYA Corporation,JPX,EQUITY,yahoo search,2026-10-28T23:12:14+00:00,JPY,2001-01-01,2026-10-28
+Terumo,.T,4543.T,Terumo Corporation,JPX,EQUITY,yahoo search,2026-10-28T23:12:15+00:00,JPY,2000-01-04,2026-10-28
+Astellas Pharma,.T,4503.T,Astellas Pharma Inc.,JPX,EQUITY,yahoo search,2026-10-28T23:12:15+00:00,JPY,2000-01-04,2026-10-28
+Otsuka Holdings,.T,4578.T,"Otsuka Holdings Co., Ltd.",JPX,EQUITY,yahoo search,2026-10-28T23:12:15+00:00,JPY,2010-12-15,2026-10-28
+Olympus Corporation,.T,7733.T,Olympus Corporation,JPX,EQUITY,yahoo search,2026-10-28T23:12:16+00:00,JPY,2000-01-04,2026-10-28
+Eisai,.T,4523.T,"Eisai Co., Ltd.",JPX,EQUITY,yahoo search,2026-10-28T23:12:16+00:00,JPY,2000-01-04,2026-10-28
+Shionogi,.T,4507.T,"Shionogi & Co., Ltd.",JPX,EQUITY,yahoo search,2026-10-28T23:12:17+00:00,JPY,2000-01-04,2026-10-28
+Xtrackers MSCI World Health Care,.L,XDWH.L,Xtrackers MSCI World Health Care UCITS ETF 1C,LSE,ETF,yahoo search,2026-10-28T23:12:17+00:00,USD,2010-11-22,2026-10-28
+Xtrackers MSCI World Health Care,.DE,XDWH.DE,Xtrackers MSCI World Health Care UCITS ETF 1C,GER,ETF,yahoo search,2026-10-28T23:12:17+00:00,EUR,2016-04-18,2026-10-27
+Novo Nordisk,,NVO,Novo Nordisk A/S,NYQ,EQUITY,yahoo search,2026-10-28T23:12:18+00:00,USD,2000-01-03,2026-10-28
+AstraZeneca,,AZN,AstraZeneca PLC,NYQ,EQUITY,yahoo search,2026-10-28T23:12:18+00:00,USD,2000-01-03,2026-10-28
+Novartis,,NVS,Novartis AG,NYQ,EQUITY,yahoo search,2026-10-28T23:12:18+00:00,USD,2000-01-03,2026-10-28
+Sanofi,,SNY,Sanofi,NMS,EQUITY,yahoo search,2026-10-28T23:12:19+00:00,USD,2002-07-01,2026-10-28
+GSK,,GSK,GSK plc,NYQ,EQUITY,yahoo search,2026-10-28T23:12:19+00:00,USD,2000-01-03,2026-10-28

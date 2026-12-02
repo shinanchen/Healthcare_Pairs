@@ -1,0 +1,757 @@
+id,first,last,n_obs,pct_missing_in_life,longest_gap_days,name,status,price_source
+MRNA.O,2018-12-10,2026-10-28,1935,2.37,1.0,"Moderna, Inc.",active,yahoo
+LLY,2000-01-04,2026-10-28,6654,1.35,1.0,Eli Lilly and Company,active,yahoo
+TMO,2000-01-04,2026-10-28,6654,1.35,1.0,Thermo Fisher Scientific Inc.,active,yahoo
+JNJ,2000-01-04,2026-10-28,6654,1.35,1.0,Johnson & Johnson,active,yahoo
+UNH,2000-01-04,2026-10-28,6654,1.35,1.0,UnitedHealth Group Incorporated,active,yahoo
+MRK,2000-01-04,2026-10-28,6654,1.35,1.0,Merck & Co Inc,active,yahoo
+ISRG.O,2000-06-19,2026-10-28,6539,1.37,1.0,"Intuitive Surgical, Inc.",active,yahoo
+ABBV.K,2013-01-03,2026-10-28,3398,2.24,1.0,AbbVie Inc.,active,yahoo
+ABT,2000-01-04,2026-10-28,6654,1.35,1.0,Abbott Laboratories,active,yahoo
+DHR,2000-01-04,2026-10-28,6654,1.35,1.0,Danaher Corporation,active,yahoo
+AMGN.O,2000-01-04,2026-10-28,6654,1.35,1.0,Amgen Inc,active,yahoo
+GILD.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Gilead Sciences, Inc.",active,yahoo
+PFE,2000-01-04,2026-10-28,6654,1.35,1.0,Pfizer Inc.,active,yahoo
+MDT,2000-01-04,2026-10-28,6654,1.35,1.0,Medtronic PLC,active,yahoo
+QGEN.K,2000-01-04,2026-10-28,6654,1.35,1.0,QIAGEN N.V.,active,yahoo
+SYK,2000-01-04,2026-10-28,6654,1.35,1.0,Stryker Corporation,active,yahoo
+ELV,2001-10-31,2026-10-28,6197,1.45,1.0,Elevance Health Inc,active,yahoo
+HCA,2011-03-11,2026-10-28,3845,2.21,1.0,"HCA Healthcare, Inc.",active,yahoo
+VRTX.O,2000-01-04,2026-10-28,6654,1.35,1.0,Vertex Pharmaceuticals Incorporated,active,yahoo
+CRL,2000-06-26,2026-10-28,6534,1.37,1.0,"Charles River Laboratories International, Inc.",active,yahoo
+BMY,2000-01-04,2026-10-28,6654,1.35,1.0,Bristol-Myers Squibb Company,active,yahoo
+BSX,2000-01-04,2026-10-28,6654,1.35,1.0,Boston Scientific Corporation,active,yahoo
+MCK,2000-01-04,2026-10-28,6654,1.35,1.0,McKesson Corp,active,yahoo
+NTRA.O,2015-07-02,2026-10-28,2782,2.32,1.0,"Natera, Inc.",active,yahoo
+DXCM.O,2005-04-15,2026-10-28,5328,1.68,1.0,Dexcom Inc,active,yahoo
+HUM,2000-01-04,2026-10-28,6654,1.35,1.0,Humana Inc.,active,yahoo
+REGN.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Regeneron Pharmaceuticals, Inc.",active,yahoo
+ILMN.O,2000-07-31,2026-10-28,6510,1.38,1.0,Illumina Inc,active,yahoo
+CVS,2000-01-04,2026-10-28,6654,1.35,1.0,CVS Health Corporation,active,yahoo
+CI,2000-01-04,2026-10-28,6654,1.35,1.0,The Cigna Group,active,yahoo
+WAT,2000-01-04,2026-10-28,6654,1.35,1.0,Waters Corp,active,yahoo
+IQV,2013-05-10,2026-10-28,3312,2.24,1.0,IQVIA Holdings Inc,active,yahoo
+VEEV.K,2013-10-17,2026-10-28,3203,2.26,1.0,Veeva Systems Inc.,active,yahoo
+CNC,2001-12-14,2026-10-28,6166,1.45,1.0,Centene Corp,active,yahoo
+ROIV.O,2020-12-09,2026-10-28,1441,2.5,1.0,Roivant Sciences Ltd,active,yahoo
+CAH,2000-01-04,2026-10-28,6654,1.35,1.0,"Cardinal Health, Inc.",active,yahoo
+COR,2000-01-04,2026-10-28,6654,1.35,1.0,"Cencora, Inc.",active,yahoo
+A,2000-01-04,2026-10-28,6654,1.35,1.0,Agilent Technologies Inc,active,yahoo
+MEDP.O,2016-08-12,2026-10-28,2507,2.34,1.0,"Medpace Holdings, Inc.",active,yahoo
+SGRY.O,2015-10-01,2026-10-28,2721,2.3,1.0,"Surgery Partners, Inc.",active,yahoo
+UTHR.O,2000-01-04,2026-10-28,6654,1.35,1.0,United Therapeutics Corporation,active,yahoo
+ALNY.O,2004-06-02,2026-10-28,5547,1.61,1.0,"Alnylam Pharmaceuticals, Inc.",active,yahoo
+GH.O,2018-10-05,2026-10-28,1977,2.42,1.0,"Guardant Health, Inc.",active,yahoo
+TEM.O,2024-06-17,2026-10-28,578,2.69,1.0,"Tempus AI, Inc.",active,yahoo
+BIIB.O,2000-01-04,2026-10-28,6654,1.35,1.0,Biogen Inc.,active,yahoo
+TWST.O,2018-11-01,2026-10-28,1958,2.44,1.0,Twist Bioscience Corporation,active,yahoo
+MDLN.O,2025-12-18,2026-10-28,211,2.31,1.0,Medline Inc.,active,yahoo
+INSM.O,2000-06-02,2026-10-28,6550,1.37,1.0,Insmed Incorporated,active,yahoo
+RVMD.O,2020-02-14,2026-10-28,1644,2.43,1.0,"Revolution Medicines, Inc.",active,yahoo
+HALO.O,2004-03-17,2026-10-28,5600,1.6,1.0,"Halozyme Therapeutics, Inc.",active,yahoo
+RMD,2000-01-04,2026-10-28,6654,1.35,1.0,ResMed Inc.,active,yahoo
+MTD,2000-01-04,2026-10-28,6654,1.35,1.0,Mettler-Toledo International Inc.,active,yahoo
+DGX,2000-01-04,2026-10-28,6654,1.35,1.0,Quest Diagnostics Inc,active,yahoo
+EW,2000-03-28,2026-10-28,6596,1.36,1.0,Edwards Lifesciences Corporation,active,yahoo
+WST,2000-01-04,2026-10-28,6654,1.35,1.0,"West Pharmaceutical Services, Inc.",active,yahoo
+ZTS,2013-02-04,2026-10-28,3378,2.23,1.0,Zoetis Inc,active,yahoo
+BDX,2000-01-04,2026-10-28,6654,1.35,1.0,Becton Dickinson and Co,active,yahoo
+IDXX.O,2000-01-04,2026-10-28,6654,1.35,1.0,"IDEXX Laboratories, Inc.",active,yahoo
+RVTY.K,2000-01-04,2026-10-28,6654,1.35,1.0,"Revvity, Inc.",active,yahoo
+LH,2000-01-04,2026-10-28,6654,1.35,1.0,Labcorp Holdings Inc.,active,yahoo
+MOH,2003-07-03,2026-10-28,5777,1.55,1.0,Molina Healthcare Inc,active,yahoo
+GEHC.O,2022-12-16,2026-10-28,945,2.48,1.0,GE HealthCare Technologies Inc.,active,yahoo
+RGEN.O,2000-01-04,2026-10-28,6654,1.35,1.0,Repligen Corporation,active,yahoo
+HNGE.K,2025-05-23,2026-10-28,351,2.5,1.0,"Hinge Health, Inc.",active,yahoo
+INCY.O,2000-01-04,2026-10-28,6654,1.35,1.0,Incyte Corp,active,yahoo
+ASST.O,2023-02-06,2026-10-28,913,2.46,1.0,Strive Inc,active,yahoo
+TECH.O,2000-01-04,2026-10-28,6654,1.35,1.0,Bio-Techne Corporation,active,yahoo
+RPRX.O,2020-06-17,2026-10-28,1560,2.5,1.0,Royalty Pharma PLC,active,yahoo
+STE,2000-01-04,2026-10-28,6654,1.35,1.0,STERIS plc,active,yahoo
+HIMS.K,2019-09-16,2026-10-28,1747,2.4,1.0,"Hims & Hers Health, Inc.",active,yahoo
+TXG.O,2019-09-13,2026-10-28,1748,2.4,1.0,"10x Genomics, Inc.",active,yahoo
+GKOS.K,2015-06-26,2026-10-28,2786,2.31,1.0,Glaukos Corporation,active,yahoo
+ZBH,2001-07-26,2026-10-28,6261,1.43,1.0,"Zimmer Biomet Holdings, Inc.",active,yahoo
+ICLR.O,2000-01-04,2026-10-28,6654,1.35,1.0,ICON PLC,active,yahoo
+THC,2000-01-04,2026-10-28,6654,1.35,1.0,Tenet Healthcare Corp,active,yahoo
+IRON.O,2020-08-13,2026-10-28,1521,2.5,1.0,"Disc Medicine, Inc.",active,yahoo
+BBIO.O,2019-06-28,2026-10-28,1799,2.44,1.0,"BridgeBio Pharma, Inc.",active,yahoo
+AVTR.K,2019-05-20,2026-10-28,1827,2.4,1.0,"Avantor, Inc.",active,yahoo
+LQDA.O,2018-07-27,2026-10-28,2025,2.41,1.0,Liquidia Corporation,active,yahoo
+PODD.O,2007-05-16,2026-10-28,4804,1.86,1.0,Insulet Corporation,active,yahoo
+TNGX.O,2020-09-04,2026-10-28,1505,2.53,1.0,"Tango Therapeutics, Inc.",active,yahoo
+NBIX.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Neurocrine Biosciences, Inc.",active,yahoo
+JAZZ.O,2007-06-04,2026-10-28,4792,1.86,1.0,Jazz Pharmaceuticals PLC,active,yahoo
+PCVX.O,2020-06-15,2026-10-28,1562,2.5,1.0,"Vaxcyte, Inc.",active,yahoo
+MMED.O,2026-03-09,2026-10-28,160,1.84,1.0,MiniMed Group Inc,active,yahoo
+BRKR.O,2000-08-07,2026-10-28,6505,1.38,1.0,Bruker Corporation,active,yahoo
+ASND.O,2015-01-29,2026-10-28,2888,2.27,1.0,Ascendis Pharma A/S,active,yahoo
+AXSM.O,2015-11-20,2026-10-28,2685,2.33,1.0,"Axsome Therapeutics, Inc.",active,yahoo
+GRAL.O,2024-06-13,2026-10-28,580,2.68,1.0,Grail Inc,active,yahoo
+ALGN.O,2001-01-31,2026-10-28,6383,1.41,1.0,"Align Technology, Inc.",active,yahoo
+IONS.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Ionis Pharmaceuticals, Inc.",active,yahoo
+DVA,2000-01-04,2026-10-28,6654,1.35,1.0,DaVita Inc,active,yahoo
+COO.O,2000-01-04,2026-10-28,6654,1.35,1.0,"The Cooper Companies, Inc.",active,yahoo
+IOVA.O,2010-10-18,2026-10-28,3941,2.26,1.0,Iovance Biotherapeutics Inc,active,yahoo
+PEN,2015-09-21,2026-10-28,2729,2.29,1.0,"Penumbra, Inc.",active,yahoo
+TVTX.O,2012-11-09,2026-10-28,3433,2.25,1.0,"Travere Therapeutics, Inc.",active,yahoo
+VTRS.O,2000-01-04,2026-10-28,6654,1.35,1.0,Viatris Inc.,active,yahoo
+BHVN.K,2022-09-26,2026-10-28,1002,2.43,1.0,Biohaven Ltd.,active,yahoo
+CORT.O,2004-04-15,2026-10-28,5580,1.6,1.0,Corcept Therapeutics Incorporated,active,yahoo
+BMRN.O,2000-01-04,2026-10-28,6654,1.35,1.0,BioMarin Pharmaceutical Inc.,active,yahoo
+BAX,2000-01-04,2026-10-28,6654,1.35,1.0,Baxter International Inc.,active,yahoo
+EHC,2000-01-04,2026-10-28,6654,1.35,1.0,Encompass Health Corporation,active,yahoo
+UHS,2000-01-04,2026-10-28,6654,1.35,1.0,"Universal Health Services, Inc.",active,yahoo
+BTSG.O,2024-01-29,2026-10-28,674,2.46,1.0,Brightspring Health Services Inc,active,yahoo
+ITGR.K,2000-10-02,2026-10-28,6466,1.39,1.0,Integer Holdings Corp,active,yahoo
+MDGL.O,2007-02-07,2026-10-28,4872,1.83,1.0,"Madrigal Pharmaceuticals, Inc.",active,yahoo
+PURR.O,2025-12-04,2026-10-28,221,2.21,1.0,Hyperliquid Strategies Inc,active,yahoo
+EXEL.O,2000-04-18,2026-10-28,6581,1.36,1.0,Exelixis Inc,active,yahoo
+ELVN.O,2020-03-13,2026-10-28,1626,2.4,1.0,"Enliven Therapeutics, Inc.",active,yahoo
+PRAX.O,2020-10-19,2026-10-28,1476,2.51,1.0,"Praxis Precision Medicines, Inc.",active,yahoo
+CELC.O,2017-09-21,2026-10-28,2234,2.36,1.0,Celcuity Inc.,active,yahoo
+ELAN.K,2018-09-21,2026-10-28,1987,2.41,1.0,Elanco Animal Health Incorporated,active,yahoo
+AMRX.O,2018-05-08,2026-10-28,2080,2.39,1.0,"Amneal Pharmaceuticals, Inc",active,yahoo
+KNSA.O,2018-05-29,2026-10-28,2066,2.41,1.0,"Kiniksa Pharmaceuticals International, PLC",active,yahoo
+ORKA.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Oruka Therapeutics, Inc.",active,yahoo
+PTGX.O,2016-08-12,2026-10-28,2507,2.34,1.0,"Protagonist Therapeutics, Inc.",active,yahoo
+HSIC.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Henry Schein, Inc.",active,yahoo
+BNTX.O,2019-10-11,2026-10-28,1728,2.43,1.0,Biontech SE,active,yahoo
+LNTH.O,2015-06-26,2026-10-28,2786,2.31,1.0,"Lantheus Holdings, Inc.",active,yahoo
+HQY.O,2014-08-01,2026-10-28,3009,2.27,1.0,"HealthEquity, Inc.",active,yahoo
+SOLV.K,2024-03-27,2026-10-28,634,2.46,1.0,Solventum Corporation,active,yahoo
+VKTX.O,2015-04-29,2026-10-28,2827,2.28,1.0,"Viking Therapeutics, Inc.",active,yahoo
+KRYS.O,2017-09-21,2026-10-28,2234,2.36,1.0,"Krystal Biotech, Inc.",active,yahoo
+IBRX.O,2015-07-29,2026-10-28,2765,2.3,1.0,"ImmunityBio, Inc.",active,yahoo
+XNCR.O,2013-12-04,2026-10-28,3171,2.25,1.0,"Xencor, Inc.",active,yahoo
+TFX,2000-01-04,2026-10-28,6654,1.35,1.0,Teleflex Incorporated,active,yahoo
+KYMR.O,2020-08-24,2026-10-28,1514,2.51,1.0,"Kymera Therapeutics, Inc.",active,yahoo
+RCUS.K,2018-03-16,2026-10-28,2116,2.35,1.0,"Arcus Biosciences, Inc.",active,yahoo
+HTFL.O,2025-08-12,2026-10-28,299,2.29,1.0,"Heartflow, Inc",active,yahoo
+BIO,2000-01-04,2026-10-28,6654,1.35,1.0,"Bio-Rad Laboratories, Inc.",active,yahoo
+CAI.O,2025-06-23,2026-10-28,333,2.35,1.0,"Caris Life Sciences, Inc.",active,yahoo
+SRRK.O,2018-05-29,2026-10-28,2066,2.41,1.0,Scholar Rock Holding Corporation,active,yahoo
+HAE,2000-01-04,2026-10-28,6654,1.35,1.0,Haemonetics Corp,active,yahoo
+TGTX.O,2010-05-04,2026-10-28,4057,2.19,1.0,"TG Therapeutics, Inc.",active,yahoo
+SYRE.O,2016-04-08,2026-10-28,2594,2.3,1.0,Spyre Therapeutics Inc,active,yahoo
+NVST.K,2019-09-19,2026-10-28,1744,2.41,1.0,Envista Holdings Corporation,active,yahoo
+MANE.K,2026-02-05,2026-10-28,180,2.17,1.0,"Veradermics, Incorporated",active,yahoo
+LGND.O,2000-01-04,2026-10-28,6654,1.35,1.0,Ligand Pharmaceuticals Incorporated,active,yahoo
+DOCS.K,2021-06-25,2026-10-28,1307,2.61,1.0,"Doximity, Inc.",active,yahoo
+GMED.K,2012-08-06,2026-10-28,3497,2.26,1.0,"Globus Medical, Inc.",active,yahoo
+RXRX.O,2021-04-19,2026-10-28,1355,2.52,1.0,"Recursion Pharmaceuticals, Inc.",active,yahoo
+ARWR.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Arrowhead Pharmaceuticals, Inc.",active,yahoo
+CHE,2000-01-04,2026-10-28,6654,1.35,1.0,Chemed Corporation,active,yahoo
+CYTK.O,2004-05-03,2026-10-28,5568,1.61,1.0,"Cytokinetics, Incorporated",active,yahoo
+WGS.O,2020-11-05,2026-10-28,1463,2.53,1.0,GeneDx Holdings Corp.,active,yahoo
+KOD.O,2018-10-05,2026-10-28,1977,2.42,1.0,Kodiak Sciences Inc.,active,yahoo
+CDNA.O,2014-07-18,2026-10-28,3019,2.27,1.0,"CareDx, Inc.",active,yahoo
+OPCH.O,2000-01-04,2026-10-28,6654,1.35,1.0,Option Care Health Inc,active,yahoo
+MMSI.O,2000-01-04,2026-10-28,6654,1.35,1.0,Merit Medical Systems Inc,active,yahoo
+DNTH.O,2018-06-22,2026-10-28,2048,2.43,1.0,"Dianthus Therapeutics, Inc.",active,yahoo
+SMMT.O,2015-03-06,2026-10-28,2864,2.25,1.0,Summit Therapeutics Inc.,active,yahoo
+ENSG.O,2007-11-12,2026-10-28,4679,1.91,1.0,"The Ensign Group, Inc.",active,yahoo
+NVAX.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Novavax, Inc.",active,yahoo
+DFTX.O,2016-11-16,2026-10-28,2441,2.36,1.0,Definium Therapeutics Inc,active,yahoo
+ERAS.O,2021-07-19,2026-10-28,1293,2.56,1.0,"Erasca, Inc.",active,yahoo
+CRSP.O,2016-10-20,2026-10-28,2460,2.34,1.0,CRISPR Therapeutics AG,active,yahoo
+INDV.O,2014-12-30,2026-10-28,2907,2.29,1.0,Indivior Pharmaceuticals Inc,active,yahoo
+NRIX.O,2020-07-27,2026-10-28,1534,2.48,1.0,"Nurix Therapeutics, Inc.",active,yahoo
+ALKS.O,2000-01-04,2026-10-28,6654,1.35,1.0,Alkermes Plc,active,yahoo
+SLS.O,2008-03-13,2026-10-28,4596,1.94,1.0,Sellas Life Sciences Group Inc,active,yahoo
+ARQT.O,2020-02-03,2026-10-28,1653,2.42,1.0,"Arcutis Biotherapeutics, Inc.",active,yahoo
+HRMY.O,2020-08-20,2026-10-28,1516,2.51,1.0,"Harmony Biosciences Holdings, Inc.",active,yahoo
+COGT.O,2018-04-02,2026-10-28,2106,2.36,1.0,"Cogent Biosciences, Inc.",active,yahoo
+AXGN.O,2000-01-04,2026-10-28,6654,1.35,1.0,"AxoGen, Inc.",active,yahoo
+AMN,2001-11-14,2026-10-28,6187,1.45,1.0,"AMN Healthcare Services, Inc.",active,yahoo
+VCYT.O,2013-10-31,2026-10-28,3193,2.27,1.0,"Veracyte, Inc.",active,yahoo
+IRTC.O,2016-10-21,2026-10-28,2459,2.34,1.0,"iRhythm Holdings, Inc",active,yahoo
+TARS.O,2020-10-19,2026-10-28,1476,2.51,1.0,"Tarsus Pharmaceuticals, Inc.",active,yahoo
+VERA.O,2021-05-17,2026-10-28,1335,2.55,1.0,"Vera Therapeutics, Inc.",active,yahoo
+CON,2024-07-26,2026-10-28,553,2.47,1.0,Concentra Group Holdings Parent Inc,active,yahoo
+TMDX.O,2019-05-03,2026-10-28,1838,2.39,1.0,"TransMedics Group, Inc.",active,yahoo
+PTCT.O,2013-06-21,2026-10-28,3283,2.26,1.0,"PTC Therapeutics, Inc.",active,yahoo
+RARE.O,2014-02-03,2026-10-28,3132,2.25,1.0,Ultragenyx Pharmaceutical Inc.,active,yahoo
+BKD,2005-11-23,2026-10-28,5173,1.73,1.0,Brookdale Senior Living Inc,active,yahoo
+AVTX.O,2015-10-15,2026-10-28,2711,2.31,1.0,"Avalo Therapeutics, Inc.",active,yahoo
+MIRM.O,2019-07-19,2026-10-28,1786,2.4,1.0,"Mirum Pharmaceuticals, Inc.",active,yahoo
+STOK.O,2019-06-20,2026-10-28,1805,2.43,1.0,"Stoke Therapeutics, Inc.",active,yahoo
+EWTX.O,2021-03-29,2026-10-28,1369,2.49,1.0,"Edgewise Therapeutics, Inc.",active,yahoo
+CGON.O,2024-01-26,2026-10-28,675,2.46,1.0,"CG Oncology, Inc.",active,yahoo
+BLLN.O,2025-11-07,2026-10-28,238,2.46,1.0,"BillionToOne, Inc.",active,yahoo
+LFST.O,2021-06-11,2026-10-28,1317,2.59,1.0,"LifeStance Health Group, Inc.",active,yahoo
+ACHC.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Acadia Healthcare Company, Inc.",active,yahoo
+TNDM.O,2013-11-15,2026-10-28,3182,2.27,1.0,"Tandem Diabetes Care, Inc.",active,yahoo
+PACS.K,2024-04-12,2026-10-28,623,2.5,1.0,"PACS Group, Inc.",active,yahoo
+VSTM.O,2012-01-30,2026-10-28,3626,2.24,1.0,Verastem Inc,active,yahoo
+WAY.O,2024-06-10,2026-10-28,583,2.67,1.0,Waystar Holding Corp.,active,yahoo
+ABCL.O,2020-12-14,2026-10-28,1438,2.51,1.0,AbCellera Biologics Inc.,active,yahoo
+VRDN.O,2014-06-19,2026-10-28,3038,2.28,1.0,"Viridian Therapeutics, Inc.",active,yahoo
+INSP.K,2018-05-04,2026-10-28,2082,2.39,1.0,"Inspire Medical Systems, Inc.",active,yahoo
+CYPH.O,2017-01-26,2026-10-28,2396,2.32,1.0,Cypherpunk Technologies Inc,active,yahoo
+ABSI.O,2021-07-23,2026-10-28,1289,2.57,1.0,Absci Corp,active,yahoo
+ADPT.O,2019-06-28,2026-10-28,1799,2.44,1.0,Adaptive Biotechnologies Corporation,active,yahoo
+SUPN.O,2012-05-02,2026-10-28,3562,2.25,1.0,"Supernus Pharmaceuticals, Inc.",active,yahoo
+BCRX.O,2000-01-04,2026-10-28,6654,1.35,1.0,"BioCryst Pharmaceuticals, Inc.",active,yahoo
+RYTM.O,2017-10-10,2026-10-28,2221,2.37,1.0,"Rhythm Pharmaceuticals, Inc.",active,yahoo
+FTRE.O,2023-06-21,2026-10-28,822,2.49,1.0,Fortrea Holdings Inc,active,yahoo
+BEAM.O,2020-02-07,2026-10-28,1649,2.43,1.0,Beam Therapeutics Inc.,active,yahoo
+RDNT.O,2000-01-04,2026-10-28,6654,1.35,1.0,"RadNet, Inc.",active,yahoo
+SHC.O,2020-11-23,2026-10-28,1451,2.55,1.0,Sotera Health Company,active,yahoo
+NHC,2000-01-04,2026-10-28,6654,1.35,1.0,National Healthcare Corp,active,yahoo
+AVBP.O,2024-01-29,2026-10-28,674,2.46,1.0,"ArriVent BioPharma, Inc.",active,yahoo
+ICUI.O,2000-01-04,2026-10-28,6654,1.35,1.0,"ICU Medical, Inc.",active,yahoo
+NTLA.O,2016-05-09,2026-10-28,2573,2.32,1.0,"Intellia Therapeutics, Inc.",active,yahoo
+ATRC.O,2005-08-08,2026-10-28,5249,1.7,1.0,"AtriCure, Inc.",active,yahoo
+XRAY.O,2000-01-04,2026-10-28,6654,1.35,1.0,DENTSPLY SIRONA Inc.,active,yahoo
+LIVN.O,2015-10-20,2026-10-28,2708,2.31,1.0,LivaNova PLC,active,yahoo
+NAUT.O,2020-08-10,2026-10-28,1524,2.5,1.0,"Nautilus Biotechnology, Inc.",active,yahoo
+SNDX.O,2016-03-03,2026-10-28,2619,2.28,1.0,"Syndax Pharmaceuticals, Inc.",active,yahoo
+PBLS.O,2026-06-11,2026-10-28,94,3.09,1.0,Parabilis Medicines Inc,active,yahoo
+AMLX.O,2022-01-10,2026-10-28,1174,2.57,1.0,"Amylyx Pharmaceuticals, Inc.",active,yahoo
+DYN.O,2020-09-18,2026-10-28,1497,2.48,1.0,"Dyne Therapeutics, Inc.",active,yahoo
+RAPP.O,2024-06-10,2026-10-28,583,2.67,1.0,"Rapport Therapeutics, Inc.",active,yahoo
+NAMS.O,2021-02-10,2026-10-28,1400,2.51,1.0,NewAmsterdam Pharma Company N.V.,active,yahoo
+ESTA.O,2018-07-20,2026-10-28,2030,2.4,1.0,Establishment Labs Holdings Inc.,active,yahoo
+LEGN.O,2020-06-08,2026-10-28,1567,2.49,1.0,Legend Biotech Corporation,active,yahoo
+SDGR.O,2020-02-07,2026-10-28,1649,2.43,1.0,Schrodinger Inc,active,yahoo
+XENE.O,2014-11-06,2026-10-28,2942,2.29,1.0,Xenon Pharmaceuticals Inc.,active,yahoo
+ALHC.O,2021-03-29,2026-10-28,1369,2.49,1.0,"Alignment Healthcare, Inc.",active,yahoo
+RLAY.O,2020-07-17,2026-10-28,1540,2.47,1.0,"Relay Therapeutics, Inc.",active,yahoo
+BFLY.K,2020-07-14,2026-10-28,1543,2.47,1.0,"Butterfly Network, Inc.",active,yahoo
+AZTA.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Azenta, Inc.",active,yahoo
+ATEC.O,2006-06-13,2026-10-28,5036,1.77,1.0,"Alphatec Holdings, Inc.",active,yahoo
+TRAX.O,2026-04-07,2026-10-28,140,2.1,1.0,First Tracks Biotherapeutics Inc,active,yahoo
+NEO.O,2004-03-17,2026-10-28,5600,1.6,1.0,"NeoGenomics, Inc.",active,yahoo
+AGIO.O,2013-07-25,2026-10-28,3261,2.25,1.0,"Agios Pharmaceuticals, Inc.",active,yahoo
+IMVT.O,2019-06-24,2026-10-28,1803,2.44,1.0,"Immunovant, Inc.",active,yahoo
+REPL.O,2018-07-23,2026-10-28,2029,2.41,1.0,"Replimune Group, Inc.",active,yahoo
+NEOG.O,2000-01-04,2026-10-28,6654,1.35,1.0,Neogen Corporation,active,yahoo
+SRPT.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Sarepta Therapeutics, Inc.",active,yahoo
+IDYA.O,2019-05-24,2026-10-28,1823,2.41,1.0,"IDEAYA Biosciences, Inc.",active,yahoo
+PSNL.O,2019-06-21,2026-10-28,1804,2.43,1.0,"Personalis, Inc.",active,yahoo
+PCRX.O,2011-02-04,2026-10-28,3868,2.22,1.0,"Pacira BioSciences, Inc.",active,yahoo
+PRGO.K,2000-01-04,2026-10-28,6654,1.35,1.0,Perrigo Company PLC,active,yahoo
+ZYME.O,2017-05-01,2026-10-28,2332,2.35,1.0,Zymeworks Inc.,active,yahoo
+QURE.O,2014-02-06,2026-10-28,3129,2.25,1.0,uniQure N.V.,active,yahoo
+MBX.O,2024-09-16,2026-10-28,519,2.44,1.0,"MBX Biosciences, Inc.",active,yahoo
+ENOV.K,2008-05-09,2026-10-28,4556,1.96,1.0,Enovis Corporation,active,yahoo
+QDEL.O,2000-01-04,2026-10-28,6654,1.35,1.0,QuidelOrtho Corp,active,yahoo
+ORIC.O,2020-04-27,2026-10-28,1596,2.44,1.0,"ORIC Pharmaceuticals, Inc.",active,yahoo
+MLYS.O,2023-02-13,2026-10-28,908,2.47,1.0,"Mineralys Therapeutics, Inc.",active,yahoo
+PGEN.O,2013-08-09,2026-10-28,3250,2.26,1.0,"Precigen, Inc.",active,yahoo
+MLTX.O,2020-10-21,2026-10-28,1474,2.51,1.0,MoonLake Immunotherapeutics,active,yahoo
+PACB.O,2010-10-28,2026-10-28,3933,2.26,1.0,"Pacific Biosciences of California, Inc.",active,yahoo
+NUTX.O,2022-04-05,2026-10-28,1117,2.53,1.0,Nutex Health Inc,active,yahoo
+URGN.O,2017-05-05,2026-10-28,2328,2.35,1.0,UroGen Pharma Ltd.,active,yahoo
+PBH,2005-02-11,2026-10-28,5371,1.67,1.0,Prestige Consumer Healthcare Inc.,active,yahoo
+OGN,2021-05-17,2026-10-28,1335,2.55,1.0,Organon & Co.,active,yahoo
+UFPT.O,2000-01-04,2026-10-28,6654,1.35,1.0,UFP Technologies Inc,active,yahoo
+ADMA.O,2013-10-18,2026-10-28,3202,2.26,1.0,"ADMA Biologics, Inc.",active,yahoo
+BBNX.O,2025-01-31,2026-10-28,428,2.28,1.0,"Beta Bionics, Inc.",active,yahoo
+IMNM.O,2020-10-05,2026-10-28,1486,2.49,1.0,"Immunome, Inc.",active,yahoo
+CLDX.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Celldex Therapeutics, Inc.",active,yahoo
+ACAD.O,2004-05-28,2026-10-28,5549,1.61,1.0,Acadia Pharmaceuticals Inc.,active,yahoo
+AVAH.O,2021-04-29,2026-10-28,1347,2.53,1.0,Aveanna Healthcare Holdings Inc,active,yahoo
+INBX.O,2024-05-30,2026-10-28,590,2.64,1.0,Inhibrx Biosciences Inc,active,yahoo
+NVCR.O,2015-10-02,2026-10-28,2720,2.3,1.0,NovoCure Limited,active,yahoo
+NKTR.O,2000-01-04,2026-10-28,6654,1.35,1.0,Nektar Therapeutics,active,yahoo
+ZURA.O,2023-03-22,2026-10-28,883,2.43,1.0,Zura Bio Ltd,active,yahoo
+CERT.O,2020-12-14,2026-10-28,1438,2.51,1.0,"Certara, Inc.",active,yahoo
+ALMR.O,2026-04-20,2026-10-28,131,2.24,1.0,Alamar Biosciences Inc,active,yahoo
+VCEL.O,2000-01-04,2026-10-28,6654,1.35,1.0,Vericel Corporation,active,yahoo
+ANIP.O,2000-05-08,2026-10-28,6568,1.37,1.0,"ANI Pharmaceuticals, Inc.",active,yahoo
+ADUS.O,2009-10-29,2026-10-28,4184,2.13,1.0,Addus Homecare Corp,active,yahoo
+MAZE.O,2025-02-03,2026-10-28,427,2.29,1.0,"Maze Therapeutics, Inc.",active,yahoo
+TRVI.O,2019-05-08,2026-10-28,1835,2.39,1.0,"Trevi Therapeutics, Inc.",active,yahoo
+PVLA.O,2015-01-05,2026-10-28,2904,2.29,1.0,Palvella Therapeutics Inc,active,yahoo
+ANAB.O,2017-01-27,2026-10-28,2395,2.32,1.0,"AnaptysBio, Inc.",active,yahoo
+DNLI.O,2017-12-11,2026-10-28,2179,2.37,1.0,Denali Therapeutics Inc.,active,yahoo
+DNA,2021-04-20,2026-10-28,1354,2.52,1.0,"Ginkgo Bioworks Holdings, Inc.",active,yahoo
+OMCL.O,2001-08-10,2026-10-28,6250,1.44,1.0,Omnicell Inc,active,yahoo
+NUVB.K,2020-08-27,2026-10-28,1511,2.52,1.0,Nuvation Bio Inc.,active,yahoo
+PRME.O,2022-10-21,2026-10-28,983,2.48,1.0,"Prime Medicine, Inc.",active,yahoo
+MD,2000-01-04,2026-10-28,6654,1.35,1.0,Pediatrix Medical Group Inc,active,yahoo
+PGNY.O,2019-10-28,2026-10-28,1717,2.44,1.0,"Progyny, Inc.",active,yahoo
+TDOC.K,2015-07-01,2026-10-28,2783,2.32,1.0,Teladoc Health Inc,active,yahoo
+CNMD.K,2000-01-04,2026-10-28,6654,1.35,1.0,Conmed Corp,active,yahoo
+PRVA.O,2021-04-29,2026-10-28,1347,2.53,1.0,Privia Health Group Inc,active,yahoo
+PLSE.O,2016-05-19,2026-10-28,2565,2.32,1.0,"Pulse Biosciences, Inc.",active,yahoo
+CMPS.O,2020-09-21,2026-10-28,1496,2.48,1.0,Compass Pathways PLC,active,yahoo
+MYGN.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Myriad Genetics, Inc.",active,yahoo
+ETON.O,2018-11-14,2026-10-28,1949,2.45,1.0,Eton Pharmaceuticals Inc,active,yahoo
+MRVI.O,2020-11-23,2026-10-28,1451,2.55,1.0,"Maravai Lifesciences Holdings, Inc.",active,yahoo
+XERS.O,2018-06-22,2026-10-28,2048,2.43,1.0,"Xeris Biopharma Holdings, Inc.",active,yahoo
+LMAT.O,2006-10-20,2026-10-28,4945,1.81,1.0,"LeMaitre Vascular, Inc.",active,yahoo
+CLYM.O,2021-08-11,2026-10-28,1276,2.6,1.0,Climb Bio Inc,active,yahoo
+HROW.O,2007-10-01,2026-10-28,4709,1.9,1.0,"Harrow, Inc.",active,yahoo
+VIR.O,2019-10-14,2026-10-28,1727,2.43,1.0,"Vir Biotechnology, Inc.",active,yahoo
+IART.O,2000-01-04,2026-10-28,6654,1.35,1.0,Integra LifeSciences Holdings Corporation,active,yahoo
+BLTE.O,2022-05-02,2026-10-28,1099,2.57,1.0,"Belite Bio, Inc",active,yahoo
+PRCT.O,2021-09-16,2026-10-28,1252,2.57,1.0,PROCEPT BioRobotics Corporation,active,yahoo
+SRZN.O,2021-01-12,2026-10-28,1419,2.54,1.0,"Surrozen, Inc.",active,yahoo
+GPCR.O,2023-02-06,2026-10-28,913,2.46,1.0,Structure Therapeutics Inc.,active,yahoo
+AGL,2021-04-16,2026-10-28,1356,2.52,1.0,"agilon health, inc.",active,yahoo
+OMDA.O,2025-06-09,2026-10-28,341,2.57,1.0,"Omada Health, Inc.",active,yahoo
+FDMT.O,2020-12-14,2026-10-28,1438,2.51,1.0,4D Molecular Therapeutics Inc,active,yahoo
+KMTS.O,2025-03-07,2026-10-28,405,2.17,1.0,"Kestra Medical Technologies, Ltd.",active,yahoo
+CAPR.O,2007-02-14,2026-10-28,4867,1.84,1.0,"Capricor Therapeutics, Inc.",active,yahoo
+CBLL.O,2024-10-14,2026-10-28,499,2.54,1.0,"CeriBell, Inc.",active,yahoo
+QSI.O,2020-11-16,2026-10-28,1456,2.54,1.0,Quantum-Si Inc,active,yahoo
+TYRA.O,2021-09-16,2026-10-28,1252,2.57,1.0,"Tyra Biosciences, Inc.",active,yahoo
+SVRA.O,2017-05-01,2026-10-28,2332,2.35,1.0,Savara Inc.,active,yahoo
+CLOV.O,2020-06-15,2026-10-28,1562,2.5,1.0,"Clover Health Investments, Corp.",active,yahoo
+OCUL.O,2014-07-28,2026-10-28,3013,2.27,1.0,"Ocular Therapeutix, Inc.",active,yahoo
+VOR.O,2021-02-08,2026-10-28,1402,2.5,1.0,Vor Biopharma Inc.,active,yahoo
+IMCR.O,2021-02-08,2026-10-28,1402,2.5,1.0,Immunocore Holdings PLC,active,yahoo
+SNDA.K,2000-01-04,2026-10-28,6654,1.35,1.0,"Sonida Senior Living, Inc.",active,yahoo
+BCAX.O,2024-09-16,2026-10-28,519,2.44,1.0,Bicara Therapeutics Inc,active,yahoo
+KLRA.O,2026-04-20,2026-10-28,131,2.24,1.0,Kailera Therapeutics Inc,active,yahoo
+COLL.O,2015-05-08,2026-10-28,2820,2.29,1.0,"Collegium Pharmaceutical, Inc.",active,yahoo
+OMER.O,2009-10-09,2026-10-28,4198,2.12,1.0,Omeros Corporation,active,yahoo
+ACRS.O,2015-10-07,2026-10-28,2717,2.3,1.0,"Aclaris Therapeutics, Inc.",active,yahoo
+TKNO.O,2021-06-28,2026-10-28,1306,2.61,1.0,"Alpha Teknova, Inc.",active,yahoo
+COAG.O,2026-05-04,2026-10-28,121,2.42,1.0,Hemab Therapeutics Holdings Inc,active,yahoo
+TRLV.K,2018-09-28,2026-10-28,1982,2.41,1.0,Trulieve Cannabis Corp ( Delaware ),active,yahoo
+VREX.O,2017-01-24,2026-10-28,2398,2.32,1.0,Varex Imaging Corporation,active,yahoo
+PHAT.O,2019-10-28,2026-10-28,1717,2.44,1.0,"Phathom Pharmaceuticals, Inc.",active,yahoo
+INVA.O,2004-10-06,2026-10-28,5460,1.64,1.0,"Innoviva, Inc.",active,yahoo
+ANNX.O,2020-07-27,2026-10-28,1534,2.48,1.0,"Annexon, Inc.",active,yahoo
+KURA.O,2015-09-17,2026-10-28,2731,2.29,1.0,"Kura Oncology, Inc.",active,yahoo
+GLUE.O,2021-06-25,2026-10-28,1307,2.61,1.0,"Monte Rosa Therapeutics, Inc.",active,yahoo
+PHVS.O,2021-02-08,2026-10-28,1402,2.5,1.0,Pharvaris N.V.,active,yahoo
+ARDX.O,2014-06-20,2026-10-28,3037,2.28,1.0,"Ardelyx, Inc.",active,yahoo
+PNTG.O,2019-10-02,2026-10-28,1735,2.42,1.0,"The Pennant Group, Inc.",active,yahoo
+ZBIO.O,2024-09-16,2026-10-28,519,2.44,1.0,"Zenas BioPharma, Inc.",active,yahoo
+AUPH.O,2014-09-04,2026-10-28,2987,2.26,1.0,Aurinia Pharmaceuticals Inc.,active,yahoo
+ANRO.K,2024-02-05,2026-10-28,669,2.48,1.0,"Alto Neuroscience, Inc.",active,yahoo
+OLMA.O,2020-11-20,2026-10-28,1452,2.55,1.0,"Olema Pharmaceuticals, Inc.",active,yahoo
+STAA.O,2000-01-04,2026-10-28,6654,1.35,1.0,STAAR Surgical Company,active,yahoo
+ALLO.O,2018-10-12,2026-10-28,1972,2.42,1.0,"Allogene Therapeutics, Inc.",active,yahoo
+CYRX.O,2005-08-23,2026-10-28,5238,1.71,1.0,"Cryoport, Inc.",active,yahoo
+GRDN.K,2024-09-27,2026-10-28,510,2.49,1.0,"Guardian Pharmacy Services, Inc.",active,yahoo
+TSHA.O,2020-09-25,2026-10-28,1492,2.48,1.0,"Taysha Gene Therapies, Inc.",active,yahoo
+CRVL.O,2000-01-04,2026-10-28,6654,1.35,1.0,CorVel Corporation,active,yahoo
+SIBN.O,2018-10-18,2026-10-28,1968,2.43,1.0,"SI-BONE, Inc.",active,yahoo
+TLRY.O,2018-07-20,2026-10-28,2030,2.4,1.0,Tilray Brands Inc,active,yahoo
+AVLN.O,2026-05-01,2026-10-28,122,2.4,1.0,Avalyn Pharma Inc,active,yahoo
+SEPN.O,2024-10-28,2026-10-28,489,2.59,1.0,"Septerna, Inc.",active,yahoo
+AHCO.O,2018-06-01,2026-10-28,2063,2.41,1.0,AdaptHealth Corp.,active,yahoo
+ALMS.O,2024-07-01,2026-10-28,570,2.56,1.0,Alumis Inc.,active,yahoo
+SGMT.O,2023-07-17,2026-10-28,806,2.42,1.0,Sagimet Biosciences Inc.,active,yahoo
+USPH.K,2000-01-04,2026-10-28,6654,1.35,1.0,US Physical Therapy Inc,active,yahoo
+CRVS.O,2016-03-24,2026-10-28,2604,2.29,1.0,"Corvus Pharmaceuticals, Inc.",active,yahoo
+DMRA.O,2020-10-30,2026-10-28,1467,2.52,1.0,Damora Therapeutics Inc,active,yahoo
+GERN.O,2000-01-04,2026-10-28,6654,1.35,1.0,Geron Corporation,active,yahoo
+CCCC.O,2020-10-05,2026-10-28,1486,2.49,1.0,"C4 Therapeutics, Inc.",active,yahoo
+MLAB.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Mesa Laboratories, Inc.",active,yahoo
+AORT.K,2000-01-04,2026-10-28,6654,1.35,1.0,"Artivion, Inc.",active,yahoo
+WVE.O,2015-11-12,2026-10-28,2691,2.32,1.0,"Wave Life Sciences, Inc.",active,yahoo
+CSTL.O,2019-07-26,2026-10-28,1781,2.41,1.0,"Castle Biosciences, Inc.",active,yahoo
+IRMD.O,2014-07-17,2026-10-28,3020,2.27,1.0,IRADIMED CORPORATION,active,yahoo
+JBIO.O,2021-07-01,2026-10-28,1303,2.62,1.0,"Jade Biosciences, Inc.",active,yahoo
+IMMX.O,2021-12-17,2026-10-28,1188,2.62,1.0,"Immix Biopharma, Inc.",active,yahoo
+LBRX.O,2025-09-12,2026-10-28,278,2.11,1.0,LB Pharmaceuticals Inc,active,yahoo
+SCTX.O,2026-07-28,2026-10-28,65,1.52,1.0,Scribe Therapeutics Inc,active,yahoo
+ABUS.O,2007-07-27,2026-10-28,4754,1.88,1.0,Arbutus Biopharma Corp,active,yahoo
+KIDS.O,2017-10-16,2026-10-28,2217,2.38,1.0,OrthoPediatrics Corp,active,yahoo
+MNKD.O,2004-07-29,2026-10-28,5508,1.63,1.0,MannKind Corporation,active,yahoo
+RCEL.O,2012-05-15,2026-10-28,3553,2.26,1.0,AVITA Medical Inc,active,yahoo
+AMPH.O,2014-06-26,2026-10-28,3033,2.29,1.0,"Amphastar Pharmaceuticals, Inc.",active,yahoo
+ASTH.O,2009-03-12,2026-10-28,4345,2.05,1.0,"Astrana Health, Inc.",active,yahoo
+JANX.O,2021-06-14,2026-10-28,1316,2.59,1.0,"Janux Therapeutics, Inc.",active,yahoo
+PHR,2019-07-19,2026-10-28,1786,2.4,1.0,"Phreesia, Inc.",active,yahoo
+CTMX.O,2015-10-09,2026-10-28,2715,2.3,1.0,"CytomX Therapeutics, Inc.",active,yahoo
+STVN.K,2021-07-19,2026-10-28,1293,2.56,1.0,Stevanato Group SpA,active,yahoo
+STLN.O,2020-06-05,2026-10-28,1568,2.49,1.0,"Starling Oncology, Inc.",active,yahoo
+ACHV.O,2000-01-04,2026-10-28,6654,1.35,1.0,"Achieve Life Sciences, Inc.",active,yahoo
+NGNE.O,2014-03-10,2026-10-28,3109,2.23,1.0,Neurogene Inc.,active,yahoo
+CRMD.O,2010-05-14,2026-10-28,4049,2.2,1.0,CorMedix Inc.,active,yahoo
+GHRS.O,2021-06-28,2026-10-28,1306,2.61,1.0,GH Research PLC,active,yahoo
+RIGL.O,2000-11-30,2026-10-28,6424,1.4,1.0,"Rigel Pharmaceuticals, Inc.",active,yahoo
+CADL.O,2021-07-28,2026-10-28,1286,2.58,1.0,Candel Therapeutics Inc,active,yahoo
+AVR.O,2024-12-16,2026-10-28,456,2.56,1.0,Anteris Technologies Global Corp,active,yahoo
+BLCO.K,2022-05-09,2026-10-28,1094,2.58,1.0,Bausch + Lomb Corp,active,yahoo
+OABI.O,2021-10-01,2026-10-28,1241,2.59,1.0,OmniAb Inc,active,yahoo
+RGNX.O,2015-09-18,2026-10-28,2730,2.29,1.0,REGENXBIO Inc.,active,yahoo
+ZVRA.O,2015-04-17,2026-10-28,2835,2.28,1.0,"Zevra Therapeutics, Inc.",active,yahoo
+CTEV.K,2020-04-06,2026-10-28,1610,2.42,1.0,Claritev Corp,active,yahoo
+IMTX.O,2018-12-13,2026-10-28,1932,2.37,1.0,Immatics N.V.,active,yahoo
+ALT.O,2017-05-30,2026-10-28,2312,2.36,1.0,"Altimmune, Inc.",active,yahoo
+MNPR.O,2019-12-20,2026-10-28,1680,2.44,1.0,Monopar Therapeutics Inc.,active,yahoo
+INMD.O,2019-08-09,2026-10-28,1771,2.42,1.0,InMode Ltd.,active,yahoo
+ANGO.O,2004-06-02,2026-10-28,5547,1.61,1.0,"AngioDynamics, Inc.",active,yahoo
+RLMD.O,2014-06-23,2026-10-28,3036,2.29,1.0,Relmada Therapeutics Inc,active,yahoo
+CGEM.O,2021-01-11,2026-10-28,1420,2.54,1.0,"Cullinan Therapeutics, Inc.",active,yahoo
+FTH.O,2021-02-05,2026-10-28,1403,2.5,1.0,"Faeth Therapeutics, Inc",active,yahoo
+SLDB.O,2018-01-29,2026-10-28,2148,2.36,1.0,Solid Biosciences Inc,active,yahoo
+BVS.O,2021-02-12,2026-10-28,1398,2.51,1.0,Bioventus Inc.,active,yahoo
+MDXG.O,2008-02-13,2026-10-28,4616,1.93,1.0,"MiMedx Group, Inc.",active,yahoo
+FRNM.O,2024-06-13,2026-10-28,580,2.68,1.0,"Freenome, Inc.",active,yahoo
+EVH,2015-06-08,2026-10-28,2800,2.3,1.0,"Evolent Health, Inc.",active,yahoo
+KRSA.O,2019-03-19,2026-10-28,1870,2.35,1.0,"Korsana Biosciences, Inc.",active,yahoo
+AQST.O,2018-07-26,2026-10-28,2026,2.41,1.0,"Aquestive Therapeutics, Inc.",active,yahoo
+ARCT.O,2013-05-23,2026-10-28,3303,2.25,1.0,Arcturus Therapeutics Holdings Inc,active,yahoo
+GENB.O,2026-03-02,2026-10-28,165,1.79,1.0,Generate Biomedicines Inc,active,yahoo
+HSTM.O,2000-04-12,2026-10-28,6585,1.36,1.0,"HealthStream, Inc.",active,yahoo
+IAM.O,2026-10-16,2026-10-28,9,0.0,0.0,"Iambic Therapeutics, Inc.",active,yahoo
+PAHC.O,2014-04-14,2026-10-28,3084,2.25,1.0,Phibro Animal Health Corp,active,yahoo
+KARD.O,2026-06-23,2026-10-28,88,2.22,1.0,Kardigan Inc,active,yahoo
+CTKB.O,2021-07-26,2026-10-28,1288,2.57,1.0,"Cytek Biosciences, Inc.",active,yahoo
+EBS,2006-11-16,2026-10-28,4926,1.81,1.0,Emergent BioSolutions Inc.,active,yahoo
+MGTX.O,2018-06-11,2026-10-28,2057,2.42,1.0,MeiraGTx Holdings PLC,active,yahoo
+EMBC.O,2022-03-23,2026-10-28,1126,2.51,1.0,Embecta Corp.,active,yahoo
+CTNM.O,2024-04-08,2026-10-28,627,2.49,1.0,"Contineum Therapeutics, Inc.",active,yahoo
+SPRY.O,2020-12-07,2026-10-28,1443,2.5,1.0,"ARS Pharmaceuticals, Inc.",active,yahoo
+AURA.O,2021-11-01,2026-10-28,1220,2.63,1.0,"Aura Biosciences, Inc.",active,yahoo
+RZLT.O,2013-01-15,2026-10-28,3390,2.25,1.0,"Rezolute, Inc.",active,yahoo
+SANA.O,2021-02-05,2026-10-28,1403,2.5,1.0,"Sana Biotechnology, Inc.",active,yahoo
+STTK.O,2020-10-12,2026-10-28,1481,2.5,1.0,Shattuck Labs Inc,active,yahoo
+FLGT.O,2016-09-30,2026-10-28,2474,2.33,1.0,"Fulgent Genetics, Inc.",active,yahoo
+ARVN.O,2018-09-28,2026-10-28,1982,2.41,1.0,"Arvinas, Inc.",active,yahoo
+APMD.O,2026-08-03,2026-10-28,61,1.61,1.0,Apnimed Inc,active,yahoo
+ALEC.O,2019-02-08,2026-10-28,1895,2.37,1.0,"Alector, Inc.",active,yahoo
+CERS.O,2000-01-04,2026-10-28,6654,1.35,1.0,Cerus Corp,active,yahoo
+OVID.O,2017-05-08,2026-10-28,2327,2.35,1.0,Ovid Therapeutics Inc.,active,yahoo
+INNV.O,2021-03-05,2026-10-28,1385,2.46,1.0,InnovAge Holding Corp,active,yahoo
+SENS.O,2015-12-23,2026-10-28,2664,2.31,1.0,Senseonics Holdings Inc,active,yahoo
+EOLS.O,2018-02-09,2026-10-28,2139,2.37,1.0,Evolus Inc,active,yahoo
+IRWD.O,2010-02-04,2026-10-28,4118,2.16,1.0,"Ironwood Pharmaceuticals, Inc.",active,yahoo
+CTY.O,2026-10-19,2026-10-28,8,0.0,0.0,"City Therapeutics, Inc.",active,yahoo
+GMRS.K,2026-05-14,2026-10-28,113,2.59,1.0,GMR Solutions Inc,active,yahoo
+LMRI.O,2025-12-12,2026-10-28,215,2.27,1.0,"Lumexa Imaging Holdings, Inc.",active,yahoo
+ATTO.O,2026-08-06,2026-10-28,58,1.69,1.0,Attovia Therapeutics Inc,active,yahoo
+KYTX.O,2024-02-12,2026-10-28,664,2.5,1.0,"Kyverna Therapeutics, Inc.",active,yahoo
+DCTH.O,2018-05-04,2026-10-28,2082,2.39,1.0,Delcath Systems Inc,active,yahoo
+PRTA.O,2012-12-24,2026-10-28,3404,2.24,1.0,Prothena Corporation PLC,active,yahoo
+ADRX.O,2026-09-28,2026-10-28,23,0.0,0.0,"ADARx Pharmaceuticals, Inc.",active,yahoo
+AKTS.O,2026-01-12,2026-10-28,196,2.49,1.0,Aktis Oncology Inc,active,yahoo
+IRLA.O,2019-05-10,2026-10-28,1833,2.4,1.0,IRulya Therapeutics Inc,active,yahoo
+PBYI.O,2012-04-25,2026-10-28,3567,2.25,1.0,Puma Biotechnology Inc,active,yahoo
+EDIT.O,2016-02-04,2026-10-28,2637,2.3,1.0,"Editas Medicine, Inc.",active,yahoo
+PRE.O,2021-07-19,2026-10-28,1293,2.56,1.0,Prenetics Global Ltd,active,yahoo
+OPK.O,2000-01-04,2026-10-28,6654,1.35,1.0,"OPKO Health, Inc.",active,yahoo
+OBX.O,2026-07-28,2026-10-28,65,1.52,1.0,"Obsidian Therapeutics, Inc",active,yahoo
+ODTX.O,2026-05-11,2026-10-28,116,2.52,1.0,Odyssey Therapeutics Inc,active,yahoo
+ARDT.K,2024-07-19,2026-10-28,558,2.45,1.0,Ardent Health Inc,active,yahoo
+TECX.O,2018-06-22,2026-10-28,2048,2.43,1.0,"Tectonic Therapeutic, Inc.",active,yahoo
+CYH,2000-06-12,2026-10-28,6544,1.37,1.0,Community Health Systems Inc,active,yahoo
+ASMB.O,2010-12-20,2026-10-28,3898,2.26,1.0,Assembly Biosciences Inc,active,yahoo
+GDRX.O,2020-09-24,2026-10-28,1493,2.48,1.0,"GoodRx Holdings, Inc.",active,yahoo
+TCMD.O,2016-07-29,2026-10-28,2517,2.33,1.0,"Tactile Systems Technology, Inc.",active,yahoo
+CBIO.O,2014-01-13,2026-10-28,3144,2.3,1.0,"Crescent Biopharma, Inc.",active,yahoo
+BRVE.O,2026-08-07,2026-10-28,57,1.72,1.0,"Braveheart Bio, Inc.",active,yahoo
+ENTA.O,2013-03-22,2026-10-28,3346,2.22,1.0,Enanta Pharmaceuticals Inc,active,yahoo
+SPTX.O,2026-05-04,2026-10-28,121,2.42,1.0,Seaport Therapeutics Inc,active,yahoo
+OFIX.O,2000-01-04,2026-10-28,6654,1.35,1.0,Orthofix Medical Inc.,active,yahoo
+NVCT.O,2022-02-07,2026-10-28,1156,2.53,1.0,Nuvectis Pharma Inc,active,yahoo
+ALVO.O,2022-06-17,2026-10-28,1067,2.56,1.0,Alvotech SA,active,yahoo
+DSGN.O,2021-03-30,2026-10-28,1368,2.49,1.0,"Design Therapeutics, Inc.",active,yahoo
+SRTA.O,2019-11-06,2026-10-28,1710,2.45,1.0,"Strata Critical Medical, Inc.",active,yahoo
+SOPH.O,2021-07-26,2026-10-28,1288,2.57,1.0,SOPHiA GENETICS SA,active,yahoo
+EIKN.O,2026-02-06,2026-10-28,179,2.19,1.0,"Eikon Therapeutics, Inc.",active,yahoo
+LXRX.O,2000-04-10,2026-10-28,6587,1.36,1.0,"Lexicon Pharmaceuticals, Inc.",active,yahoo
+MPLT.O,2025-10-28,2026-10-28,246,2.38,1.0,"MapLight Therapeutics, Inc.",active,yahoo
+AUTL.O,2018-06-25,2026-10-28,2047,2.43,1.0,Autolus Therapeutics PLC,active,yahoo
+RGC.O,2021-07-19,2026-10-28,1293,2.56,1.0,Regencell Bioscience Holdings Ltd,active,yahoo
+SGP.O,2026-02-09,2026-10-28,178,2.2,1.0,"SpyGlass Pharma, Inc.",active,yahoo
+XFOR.O,2017-11-17,2026-10-28,2193,2.4,1.0,"X4 Pharmaceuticals, Inc.",active,yahoo
+LTGO.O,2026-08-10,2026-10-28,56,1.75,1.0,"Latigo Biotherapeutics, Inc.",active,yahoo
+MOBI.O,2026-05-11,2026-10-28,116,2.52,1.0,Mobia Medical Inc,active,yahoo
+SGHT.O,2021-07-16,2026-10-28,1294,2.56,1.0,"Sight Sciences, Inc.",active,yahoo
+OCS.O,2021-05-19,2026-10-28,1333,2.56,1.0,Oculis Holding AG,active,yahoo
+ANL.O,2023-10-02,2026-10-28,753,2.46,1.0,Adlai Nortye Group Ltd,active,yahoo
+SMTI.O,2000-01-04,2026-10-28,6654,1.35,1.0,Sanara MedTech Inc.,active,yahoo
+OBIO.O,2020-08-05,2026-10-28,1527,2.49,1.0,Orchestra Biomed Holdings Inc,active,yahoo
+SI,2025-08-01,2026-10-28,306,2.24,1.0,"Shoulder Innovations, Inc.",active,yahoo
+NRC.O,2013-05-24,2026-10-28,3302,2.25,1.0,NRC Health,active,yahoo
+BLSM.O,2026-08-10,2026-10-28,56,1.75,1.0,BlossomHill Therapeutics Inc,active,yahoo
+SNDL.O,2019-08-02,2026-10-28,1776,2.42,1.0,SNDL Inc,active,yahoo
+CARL.O,2025-07-24,2026-10-28,312,2.19,1.0,"Carlsmed, Inc.",active,yahoo
+AUNA.K,2024-03-25,2026-10-28,636,2.45,1.0,Auna SA,active,yahoo
+VMD.O,2019-08-12,2026-10-28,1770,2.43,1.0,Viemed Healthcare Inc,active,yahoo
+ETRA.O,2026-09-21,2026-10-28,28,0.0,0.0,"Electra Therapeutics, Inc.",active,yahoo
+PRLD.O,2020-09-28,2026-10-28,1491,2.49,1.0,Prelude Therapeutics Incorporated,active,yahoo
+DMAC.O,2012-08-06,2026-10-28,3497,2.26,1.0,DiaMedica Therapeutics Inc,active,yahoo
+ENTX.O,2018-06-29,2026-10-28,2043,2.44,1.0,Entera Bio Ltd,active,yahoo
+BNTC.O,2014-06-25,2026-10-28,3034,2.29,1.0,Benitec Biopharma Inc,active,yahoo
+AVIR.O,2020-11-02,2026-10-28,1466,2.53,1.0,"Atea Pharmaceuticals, Inc.",active,yahoo
+PROK.O,2021-07-01,2026-10-28,1303,2.62,1.0,Prokidney Corp,active,yahoo
+INDP.O,2015-08-05,2026-10-28,2760,2.3,1.0,Indaptus Therapeutics Inc,active,yahoo
+CV.O,2025-07-03,2026-10-28,325,2.4,1.0,CapsoVision Inc,active,yahoo
+SBC.O,2022-09-27,2026-10-28,1001,2.44,1.0,SBC Medical Group Holdings Inc,active,yahoo
+FENC.O,2017-09-18,2026-10-28,2237,2.36,1.0,Fennec Pharmaceuticals Inc.,active,yahoo
+TTRX.O,2025-10-09,2026-10-28,259,2.26,1.0,Turn Therapeutics Inc,active,yahoo
+NPCE.O,2021-04-23,2026-10-28,1351,2.53,1.0,"NeuroPace, Inc.",active,yahoo
+TRXB.O,2026-10-12,2026-10-28,13,0.0,0.0,"TRex Bio, Inc.",active,yahoo
+GYRE.O,2006-04-13,2026-10-28,5077,1.76,1.0,"Gyre Therapeutics, Inc.",active,yahoo
+GALT.O,2002-09-05,2026-10-28,5985,1.5,1.0,Galectin Therapeutics Inc,active,yahoo
+YDES.O,2025-08-27,2026-10-28,288,2.37,1.0,YD Bio Ltd,active,yahoo
+AGMB.O,2026-02-09,2026-10-28,178,2.2,1.0,Agomab Therapeutics NV,active,yahoo
+KMDA.O,2013-06-03,2026-10-28,3297,2.25,1.0,Kamada Ltd.,active,yahoo
+SSII.O,2024-08-08,2026-10-28,544,2.51,1.0,"SS Innovations International, Inc.",active,yahoo
+SLBT.O,2025-02-06,2026-10-28,424,2.3,1.0,SL Science Holding Ltd,active,yahoo
+AHG.O,2017-11-06,2026-10-28,2202,2.39,1.0,Akso Health Group,active,yahoo
+MDRX.PK,2000-01-04,2026-10-27,6653,1.35,1.0,Veradigm Inc.,active,yahoo
+CYDY.PK,2006-12-14,2026-10-28,4907,1.82,1.0,Cytodyn Inc,active,yahoo
+AONC.PK,2024-07-10,2026-10-27,564,2.42,1.0,American Oncology Network Inc,active,yahoo
+SLNCF.PK,2012-09-26,2026-10-27,3461,2.26,1.0,Silence Therapeutics PLC,active,yahoo
+NIKA.PK,2024-03-15,2026-10-28,642,2.43,1.0,"Nika Pharmaceuticals, Inc.",active,yahoo
+ABII.O^J10,2007-11-15,2010-10-15,735,0.0,0.0,Abraxis BioScience Ord Shs,delisted,lseg
+ABMD.O^L22,2000-12-29,2022-12-21,5524,0.11,1.0,ABIOMED Ord Shs,delisted,lseg
+ACCD.O^D25,2020-07-06,2025-04-07,1196,0.0,0.0,Accolade Ord Shs,delisted,lseg
+ACLX.O^D26,2022-02-07,2026-04-27,1058,0.0,0.0,Arcellx Ord Shs,delisted,lseg
+ACL^D11,2002-03-22,2011-04-08,2276,0.18,1.0,Alcon Ord Shs,delisted,lseg
+ADRX.O^K06,2000-12-29,2006-11-03,1469,0.07,1.0,Andrx Corp Ord Shs,delisted,lseg
+AERI.O^K22,2013-10-28,2022-11-18,2283,0.0,0.0,Aerie Pharmaceuticals Ord Shs,delisted,lseg
+AFFX.O^D16,2000-12-29,2016-03-31,3831,0.1,1.0,Affymetrix Ord Shs,delisted,lseg
+AGN^C15,2000-12-29,2015-03-16,3568,0.11,1.0,Allergan Ord Shs,delisted,lseg
+AGN^E20,2000-12-29,2020-05-08,4865,0.08,1.0,Allergan Ord Shs,delisted,lseg
+AGP^L12,2001-11-07,2012-12-24,2798,0.14,1.0,AMERIGROUP Ord Shs,delisted,lseg
+AGTI.K^E24,2021-04-26,2024-05-06,763,0.0,0.0,Agiliti Ord Shs,delisted,lseg
+AIMT.O^J20,2015-08-07,2020-10-12,1305,0.0,0.0,Aimmune Therapeutics Ord Shs,delisted,lseg
+AIRM.O^D17,2000-12-29,2017-04-20,4095,0.15,1.0,Air Methods Ord Shs,delisted,lseg
+AKCA.O^J20,2017-07-17,2020-10-09,816,0.0,0.0,Akcea Therapeutics Ord Shs,delisted,lseg
+AKRO.O^L25,2019-06-21,2025-12-08,1626,0.0,0.0,Akero Therapeutics Ord Shs,delisted,lseg
+ALPN.O^E24,2015-06-18,2024-05-17,2245,0.0,0.0,Alpine Immune Sciences Ord Shs,delisted,lseg
+ALR^J17,2002-12-11,2017-10-02,3724,0.11,1.0,Alere Ord Shs,delisted,lseg
+ALXN.O^G21,2000-12-29,2021-07-21,5167,0.08,1.0,Alexion Pharmaceuticals Ord Shs,delisted,lseg
+AMED.O^H25,2000-12-29,2025-08-14,6186,0.1,1.0,Amedisys Ord Shs,delisted,lseg
+AMLN.O^H12,2000-12-29,2012-08-08,2915,0.17,1.0,Amylin Pharmaceuticals Ord Shs,delisted,lseg
+AMMD.O^F11,2000-12-29,2011-06-17,2627,0.19,1.0,American Medical Systems Holdings Ord Shs,delisted,lseg
+AMRI.O^I17,2000-12-29,2017-08-31,4190,0.1,1.0,Albany Molecular Research Ord Shs,delisted,lseg
+AMSG.O^L16,2000-12-29,2016-12-01,4002,0.1,1.0,Amsurg Ord Shs,delisted,lseg
+ANAC.O^F16,2010-11-26,2016-06-24,1404,0.0,0.0,Anacor Pharmaceuticals Ord Shs,delisted,lseg
+APGE.O^I26,2023-07-14,2026-09-02,788,0.0,0.0,Apogee Therapeutics Ord Shs,delisted,lseg
+APHA.O^E21,2015-03-20,2021-04-30,1351,12.27,55.0,Aphria Ord Shs,delisted,lseg
+APLS.O^E26,2017-11-10,2026-05-13,2136,0.0,0.0,Apellis Pharmaceuticals Ord Shs,delisted,lseg
+APPX.O^I08,2001-12-17,2008-09-09,1690,0.24,1.0,APP Pharmaceuticals Ord Shs,delisted,lseg
+ARIA.O^B17,2000-12-29,2017-02-15,4053,0.1,1.0,ARIAD Pharmaceuticals Ord Shs,delisted,lseg
+ARNA.O^C22,2000-12-29,2022-03-10,5328,0.08,1.0,Arena Pharmaceuticals Ord Shs,delisted,lseg
+ARQL.O^A20,2000-12-29,2020-01-15,4786,0.08,1.0,ArQule Ord Shs,delisted,lseg
+ARRO.O^J07,2000-12-29,2007-10-01,1694,0.12,1.0,Arrow International Ord Shs,delisted,lseg
+ARRY.O^G19,2000-12-29,2019-07-30,4669,0.09,1.0,Array BioPharma Ord Shs,delisted,lseg
+ARXT.O^B08,2005-07-22,2008-01-29,630,0.63,1.0,Adams Resp Ord Shs,delisted,lseg
+ASPX.O^E15,2014-02-06,2015-05-04,312,0.0,0.0,Auspex Pharmaceuticals Ord Shs,delisted,lseg
+ATHN.O^B19,2007-09-20,2019-02-11,2866,0.07,1.0,athenahealth Ord Shs,delisted,lseg
+AVDL.O^B26,2000-12-29,2026-02-12,6313,0.06,1.0,Avadel Pharmaceuticals Ord Shs,delisted,lseg
+AVNR.O^A15,2000-12-29,2015-01-12,3525,0.11,1.0,Avanir Pharmaceuticals Ord Shs,delisted,lseg
+AVNS.K^G26,2014-10-21,2026-07-24,2956,0.0,0.0,Avanos Medical Ord Shs,delisted,lseg
+AVXS.O^E18,2016-02-12,2018-05-15,568,0.0,0.0,AveXis Ord Shs,delisted,lseg
+AXNX.O^K24,2018-11-01,2024-11-14,1519,0.0,0.0,Axonics Ord Shs,delisted,lseg
+Aw^K06,,,0,,,Agilent Technologies Ord Shs When Distributed,delisted,lseg
+Aw^K14,2014-10-20,2014-10-31,10,0.0,0.0,Agilent Technologies Ord Shs When Distributed,delisted,lseg
+BCR^L17,2000-12-29,2017-12-28,4272,0.09,1.0,C R Bard Ord Shs,delisted,lseg
+BEAT.O^B21,2008-03-20,2021-02-08,3245,0.0,0.0,BioTelemetry Ord Shs,delisted,lseg
+BEC^F11,2000-12-29,2011-06-29,2636,0.15,1.0,Beckman Coulter Ord Shs,delisted,lseg
+BGEN.O^K03,2001-02-21,2003-11-12,685,0.0,0.0,Biogen Inc Common Stock,delisted,lseg
+BHVN.K^J22,2017-05-05,2022-10-03,1363,0.0,0.0,Biohaven Pharmaceutical Holding Company Ord Shs,delisted,lseg
+BIVV.O^C18,2017-01-12,2018-03-08,290,0.0,0.0,Bioverativ Ord Shs,delisted,lseg
+BLUD.O^H11,2000-12-29,2011-08-19,2671,0.19,1.0,Immucor Ord Shs,delisted,lseg
+BMET.O^J07,2000-12-29,2007-09-25,1690,0.12,1.0,Biomet Ord Shs,delisted,lseg
+BOLD.O^A20,2016-07-21,2020-01-14,877,0.0,0.0,Audentes Therapeutics Ord Shs,delisted,lseg
+BOL^J07,2000-12-29,2007-10-26,1712,0.17,1.0,Bausch & Lomb Ord Shs,delisted,lseg
+BPMC.O^G25,2015-05-01,2025-07-17,2568,0.0,0.0,Blueprint Medicines Ord Shs,delisted,lseg
+BRL^L08,2000-12-29,2008-12-22,2002,0.2,1.0,Barr Pharmaceuticals Ord Shs,delisted,lseg
+BXLT.K^F16,2015-06-15,2016-06-02,245,0.0,0.0,Baxalta Ord Shs,delisted,lseg
+CBAY.O^C24,2014-02-03,2024-03-21,2477,2.9,12.0,CymaBay Therapeutics Ord Shs,delisted,lseg
+CBM^L19,2000-12-29,2019-12-03,4757,0.08,1.0,Cambrex Ord Shs,delisted,lseg
+CBPO.O^D21,2006-11-14,2021-04-20,3251,10.47,52.0,China Biologic Products Holdings Ord Shs,delisted,lseg
+CBST.O^A15,2000-12-29,2015-01-21,3530,0.14,1.0,Cubist Pharmaceuticals Ord Shs,delisted,lseg
+CCXI.O^J22,2012-02-08,2022-10-19,2693,0.0,0.0,ChemoCentryx Ord Shs,delisted,lseg
+CDEX.O^G05,,,0,,,Celldex Therap Ordinary Shares,delisted,lseg
+CDTX.O^A26,2015-04-16,2026-01-06,2698,0.0,0.0,Cidara Therapeutics Ord Shs,delisted,lseg
+CELG.O^K19,2000-12-29,2019-11-20,4749,0.08,1.0,Celgene Ord Shs,delisted,lseg
+CEPH.O^J11,2000-12-29,2011-10-14,2710,0.18,1.0,Cephalon Ord Shs,delisted,lseg
+CERE.O^H24,2020-07-30,2024-07-31,1007,0.0,0.0,Cerevel Therapeutics Holdings Ord Shs,delisted,lseg
+CERN.O^F22,2000-12-29,2022-06-07,5389,0.07,1.0,Cerner Ord Shs,delisted,lseg
+CFN^C15,2009-08-21,2015-03-16,1400,0.0,0.0,CareFusion Ord Shs,delisted,lseg
+CHIR.O^D06,2000-12-29,2006-04-19,1331,0.0,0.0,Chiron Corp Ord Shs,delisted,lseg
+CHSI.O^G12,2000-12-29,2012-07-02,2890,0.14,1.0,Catalyst Health Solutions Ord Shs,delisted,lseg
+CMD^F21,2000-12-29,2021-06-01,5132,0.08,1.0,Cantel Medical Ord Shs,delisted,lseg
+COTV.K^H18,2016-05-27,2018-08-24,566,0.0,0.0,Cotiviti Holdings Ord Shs,delisted,lseg
+COV^A15,2007-06-15,2015-01-26,1915,0.1,1.0,Covidien Ord Shs,delisted,lseg
+CPHD.O^K16,2000-12-29,2016-11-04,3984,0.1,1.0,CEPHEID Ord Shs,delisted,lseg
+CRA.O^E11,2000-12-29,2011-05-17,2606,0.15,1.0,Celera Ord Shs,delisted,lseg
+CRNX.O^I26,2018-07-19,2026-08-31,2040,0.0,0.0,Crinetics Pharmaceuticals Ord Shs,delisted,lseg
+CTLT.K^L24,2014-08-01,2024-12-17,2613,0.0,0.0,Catalent  Ord Shs,delisted,lseg
+CVAC.O^A26,2020-08-17,2026-01-05,1353,0.0,0.0,Curevac Ord Shs,delisted,lseg
+CVD^B15,2000-12-29,2015-02-18,3550,0.11,1.0,Covance Ord Shs,delisted,lseg
+CVET.O^J22,2019-02-06,2022-10-12,929,0.0,0.0,Covetrus Ord Shs,delisted,lseg
+CXRX.OQ^F18,2015-06-29,2018-06-07,730,1.62,1.0,ADVANZ PHARMA Ord Shs,delisted,lseg
+CYTC.O^L07,2000-12-29,2007-10-22,1708,0.18,1.0,CYTYC Corp Ord Shs,delisted,lseg
+DADE.O^L07,2002-09-19,2007-11-06,1284,0.7,2.0,Dade Bhd Holding Ord Shs,delisted,lseg
+DCPH.O^F24,2017-09-29,2024-06-10,1684,0.0,0.0,Deciphera Pharmaceuticals Ord Shs,delisted,lseg
+DNA^C09,2000-12-29,2009-03-26,2066,0.19,1.0,Genentech Ord Shs,delisted,lseg
+DPLO.K^B20,2014-10-13,2020-02-07,1340,0.0,0.0,Diplomat Pharmacy Ord Shs,delisted,lseg
+DRNA.O^L21,2014-01-31,2021-12-27,1991,0.0,0.0,Dicerna Pharmaceuticals Ord Shs,delisted,lseg
+DYAX.O^A16,2000-12-29,2016-01-22,3782,0.16,1.0,Dyax Ord Shs,delisted,lseg
+EIDX.O^A21,2018-06-21,2021-01-25,653,0.0,0.0,Eidos Therapeutics Ord Shs,delisted,lseg
+ELAB.O^G05,2002-05-24,2005-07-26,799,0.0,0.0,Eon Labs Inc Common Stock,delisted,lseg
+EMS^E11,2005-12-16,2011-05-25,1350,1.39,1.0,Emergency Medical Services Ord Shs Class A,delisted,lseg
+EPZM.O^H22,2013-06-03,2022-08-11,2316,0.0,0.0,Epizyme Ord Shs,delisted,lseg
+EQRX.O^K23,2021-06-03,2023-11-08,614,0.0,0.0,EQRx Ord Shs,delisted,lseg
+ETNB.O^J25,2019-11-12,2025-10-29,1499,0.0,0.0,89bio Ord Shs,delisted,lseg
+EVHC.K^J18,2015-11-27,2018-10-10,723,0.0,0.0,Envision Healthcare Ord Shs,delisted,lseg
+EVHC.K^L16,2013-08-15,2016-12-01,832,0.0,0.0,Envision Healthcare Holdings Ord Shs,delisted,lseg
+EVVV.O^G10,2005-06-17,2010-07-12,1271,0.31,1.0,ev3 Ord Shs,delisted,lseg
+EXAS.O^C26,2001-01-31,2026-03-20,6317,0.06,1.0,Exact Sciences Ord Shs,delisted,lseg
+EYE^B09,2004-05-26,2009-02-26,1193,0.33,1.0,Advncd Med Opt Ord Shs,delisted,lseg
+FEIC.O^I16,2000-12-29,2016-09-19,3950,0.1,1.0,FEI Ord Shs,delisted,lseg
+FMI.O^H18,2013-09-26,2018-07-31,1220,0.0,0.0,Foundation Medicine Ord Shs,delisted,lseg
+FOLD.O^D26,2007-05-31,2026-04-24,4754,0.04,1.0,Amicus Therapeutics Ord Shs,delisted,lseg
+FRX^G14,2000-12-29,2014-06-30,3390,0.12,1.0,Forest Laboratories Ord Shs,delisted,lseg
+FSH^K06,2000-12-29,2006-11-09,1473,0.07,1.0,Fisher Scient Ord Shs,delisted,lseg
+FTSV.O^D20,2018-06-29,2020-04-06,445,0.0,0.0,Forty Seven Ord Shs,delisted,lseg
+GBT.O^J22,2015-08-13,2022-10-04,1799,0.0,0.0,Global Blood Therapeutics Ord Shs,delisted,lseg
+GDT^D06,2000-12-29,2006-04-21,1333,0.0,0.0,Guidant Common Stock,delisted,lseg
+GENZ.O^D11,2000-12-29,2011-04-08,2579,0.19,1.0,Genzyme Ord Shs,delisted,lseg
+GEVA.O^F15,2000-12-29,2015-06-22,3635,0.14,1.0,Synageva BioPharma Ord Shs,delisted,lseg
+GHDX.O^K19,2005-09-30,2019-11-07,3547,0.11,1.0,Genomic Health Ord Shs,delisted,lseg
+GPRO.O^H12,2002-09-09,2012-08-01,2490,0.16,1.0,Gen Probe Ord Shs,delisted,lseg
+HCA^K06,2000-12-29,2006-11-17,1478,0.14,1.0,HCA Ord Shs,delisted,lseg
+HCR^L07,2000-12-29,2007-12-21,1750,0.23,1.0,Manor Care Ord Shs,delisted,lseg
+HGSI.O^H12,2000-12-29,2012-08-03,2913,0.14,1.0,Human Genome Sciences Ord Shs,delisted,lseg
+HMA^A14,2000-12-29,2014-01-24,3282,0.12,1.0,Health Management Associates Ord Shs Class A,delisted,lseg
+HNT^C16,2000-12-29,2016-03-23,3826,0.1,1.0,Health Net Ord Shs,delisted,lseg
+HOLX.O^D26,2000-12-29,2026-04-06,6348,0.06,1.0,Hologic Ord Shs,delisted,lseg
+HRC^L21,2000-12-29,2021-12-10,5267,0.08,1.0,Hill Rom Holdings Ord Shs,delisted,lseg
+HSP^I15,2004-04-21,2015-09-02,2859,0.14,1.0,Hospira Ord Shs,delisted,lseg
+HZNP.O^J23,2011-07-29,2023-10-05,3067,0.0,0.0,Horizon Therapeutics Public Ord Shs,delisted,lseg
+ICOS.O^B07,2000-12-29,2007-01-29,1524,0.13,1.0,Icos Corp Ord Shs,delisted,lseg
+ICPT.O^K23,2012-10-12,2023-11-07,2785,0.0,0.0,Intercept Pharmaceuticals Ord Shs,delisted,lseg
+IDIX.O^H14,2004-07-22,2014-08-05,2524,0.16,1.0,Idenix Pharmaceuticals Ord Shs,delisted,lseg
+IMCL.O^L08,2000-12-29,2008-11-24,1983,0.2,1.0,Imclone Ord Shs,delisted,lseg
+IMDC.O^C06,2000-12-29,2006-03-22,1310,0.15,2.0,Inamed Corp Common Stock,delisted,lseg
+IMGN.O^B24,2000-12-29,2024-02-09,5810,0.07,1.0,ImmunoGen Ord Shs,delisted,lseg
+IMMU.O^J20,2000-12-29,2020-10-22,4981,0.08,1.0,Immunomedics Ord Shs,delisted,lseg
+INHX.O^B12,2004-06-07,2012-02-10,1928,0.41,1.0,Inhibitex Ord Shs,delisted,lseg
+ISEE.O^G23,2013-09-26,2023-07-10,2462,0.0,0.0,IVERIC Bio Ord Shs,delisted,lseg
+ITCI.O^D25,2013-12-31,2025-04-01,2830,0.0,0.0,Intra Cellular Therapies Ord Shs,delisted,lseg
+ITMN.O^I14,2000-12-29,2014-09-29,3453,0.12,1.0,InterMune Ord Shs,delisted,lseg
+IVX^B06,2001-01-02,2006-01-25,1272,0.0,0.0,Ivax Corp Common Stock,delisted,lseg
+JUNO.O^C18,2014-12-22,2018-03-06,806,0.0,0.0,Juno Therapeutics Ord Shs,delisted,lseg
+KCI^K11,2004-02-25,2011-11-04,1937,0.21,1.0,Kinetic Concepts Ord Shs,delisted,lseg
+KDNY.O^H23,2015-04-16,2023-08-10,2095,0.0,0.0,Chinook Therapeutics Ord Shs,delisted,lseg
+KG^C11,2000-12-29,2011-02-28,2551,0.16,1.0,King Pharmaceuticals Ord Shs,delisted,lseg
+KITE.O^J17,2014-06-23,2017-10-03,828,0.0,0.0,Kite Pharma Ord Shs,delisted,lseg
+KOSP.O^L06,2000-12-29,2006-12-14,1496,0.13,1.0,Kos Pharmaceut Ord Shs,delisted,lseg
+KRTX.O^C24,2019-07-01,2024-03-15,1186,0.0,0.0,Karuna Therapeutics Ord Shs,delisted,lseg
+KYPH.O^L07,2002-05-17,2007-11-02,1374,0.22,1.0,Kyphon Ord Shs,delisted,lseg
+LBPH.O^L24,2021-03-15,2024-11-29,936,0.0,0.0,Longboard Pharmaceuticals Ord Shs,delisted,lseg
+LDG^J08,2000-12-29,2008-10-30,1966,0.2,1.0,Longs Drug Strs Ord Shs,delisted,lseg
+LHCG.O^B23,2005-06-10,2023-02-21,4451,0.09,1.0,LHC Group Ord Shs,delisted,lseg
+LIFE.O^B14,2000-12-29,2014-02-03,3288,0.12,1.0,Life Technologies Ord Shs,delisted,lseg
+LNCR.O^H12,2000-12-29,2012-08-13,2919,0.14,1.0,Lincare Holdings Ord Shs,delisted,lseg
+LOXO.O^B19,2014-08-04,2019-02-15,1143,0.0,0.0,Loxo Oncology Ord Shs,delisted,lseg
+LPNT.O^K18,2000-12-29,2018-11-15,4495,0.09,1.0,Lifepoint Health Ord Shs,delisted,lseg
+LVGO.O^K20,2019-07-26,2020-10-29,320,0.0,0.0,Livongo Health Ord Shs,delisted,lseg
+MDCO.O^A20,2000-12-29,2020-01-03,4778,0.08,1.0,Medicines Ord Shs,delisted,lseg
+MDVN.O^I16,2000-12-29,2016-09-28,2966,25.12,87.0,Medivation Ord Shs,delisted,lseg
+MEDX.O^I09,2000-12-29,2009-09-01,2176,0.18,1.0,Medarex Ord Shs,delisted,lseg
+MGLN.O^A22,2004-01-06,2022-01-03,4527,0.09,1.0,Magellan Health Ord Shs,delisted,lseg
+MGL^J02,2002-02-25,2002-10-08,158,0.0,0.0,Magellan Hlth Common Stock,delisted,lseg
+MIL^G10,2000-12-29,2010-07-14,2393,0.17,1.0,Millipore Corp Ord Shs,delisted,lseg
+MLNM.O^E08,2000-12-29,2008-05-14,1848,0.22,1.0,Millennium Pharm Ord Shs,delisted,lseg
+MME^B04,2000-12-29,2004-02-10,780,0.0,0.0,Mid Atlantic Med Common Stock,delisted,lseg
+MNK.N^H23,2022-10-27,2023-08-25,143,31.25,5.0,Mallinckrodt Ord Shs,delisted,lseg
+MNK.N^J20,2013-06-17,2020-10-09,1844,0.0,0.0,Mallinckrodt Pub Ord Shs,delisted,lseg
+MNTA.O^J20,2004-06-23,2020-09-30,4094,0.1,1.0,Momenta Pharmaceuticals Ord Shs,delisted,lseg
+MNT^A09,2001-08-27,2009-01-23,1858,0.21,1.0,Mentor Ord Shs,delisted,lseg
+MOGN.O^B08,2000-12-29,2008-01-28,1773,0.23,1.0,MGI Pharma Ord Shs,delisted,lseg
+MORF.O^H24,2019-06-28,2024-08-15,1292,0.0,0.0,Morphic Holding Ord Shs,delisted,lseg
+MRTX.O^A24,2013-07-15,2024-01-22,2648,0.04,1.0,Mirati Therapeutics Ord Shs,delisted,lseg
+MRUS.O^L25,2016-05-20,2025-12-29,2416,0.0,0.0,Merus Ord Shs,delisted,lseg
+MRX^L12,2000-12-29,2012-12-10,2999,0.17,1.0,Medicis Pharmaceutical Ord Shs Class A,delisted,lseg
+MTSR.O^K25,2025-01-31,2025-11-13,199,0.0,0.0,Metsera Ord Shs,delisted,lseg
+MWIV.O^B15,2005-08-04,2015-02-24,2401,0.17,1.0,MWI Veterinary Supply Ord Shs,delisted,lseg
+MYOG.O^K06,2003-10-30,2006-11-17,768,0.26,1.0,Myogen Ord Shs,delisted,lseg
+MYOK.O^K20,2015-10-30,2020-11-16,1271,0.0,0.0,Myokardia Ord Shs,delisted,lseg
+MYOV.K^C23,2016-10-28,2023-03-09,1600,0.0,0.0,Myovant Sciences Ord Shs,delisted,lseg
+NARI.O^B25,2020-05-26,2025-02-18,1190,0.0,0.0,Inari Medical Ord Shs,delisted,lseg
+NDZ^H14,2000-12-29,2014-08-06,3346,2.16,1.0,Nordion Ord Shs,delisted,lseg
+NPSP.O^B15,2000-12-29,2015-02-20,3552,0.11,1.0,NPS Pharmaceuticals Ord Shs,delisted,lseg
+NRPH.O^D07,2004-08-06,2007-04-19,678,0.29,1.0,New River Pharmaceuticals Ord Shs,delisted,lseg
+NUVA.O^I23,2004-05-13,2023-08-31,4855,0.08,1.0,NuVasive Ord Shs,delisted,lseg
+NVRO.K^D25,2014-11-07,2025-04-02,2615,0.0,0.0,Nevro Ord Shs,delisted,lseg
+NXGN.O^K23,2000-12-29,2023-11-08,5736,0.26,1.0,NextGen Healthcare Ord Shs,delisted,lseg
+NXTM.O^B19,2005-10-28,2019-02-21,3346,0.12,1.0,NxStage Medical Ord Shs,delisted,lseg
+OCDX.O^E22,2021-01-29,2022-05-26,335,0.0,0.0,Ortho Clinical Diagnostics Holdings Ord Shs,delisted,lseg
+ONCE.O^L19,2015-02-02,2019-12-17,1229,0.0,0.0,Spark Therapeutics Ord Shs,delisted,lseg
+ONEM.O^B23,2020-02-03,2023-02-22,770,0.0,0.0,1Life Healthcare Ord Shs,delisted,lseg
+ONXX.O^J13,2000-12-29,2013-10-01,3203,0.12,1.0,ONYX Pharmaceuticals Ord Shs,delisted,lseg
+OSH^E23,2020-08-07,2023-05-01,687,0.0,0.0,Oak Street Health Ord Shs,delisted,lseg
+OSIP.O^F10,2000-12-29,2010-06-08,2368,0.17,1.0,OSI Pharmaceuticals Ord Shs,delisted,lseg
+PCYC.O^E15,2000-12-29,2015-05-22,3614,0.17,1.0,Pharmacyclics Ord Shs,delisted,lseg
+PDCO.O^D25,2000-12-29,2025-04-16,6106,0.07,1.0,Patterson Companies Ord Shs,delisted,lseg
+PDLI.O^A21,2000-12-29,2020-12-30,5028,0.08,1.0,PDL BioPharma Ord Shs,delisted,lseg
+PHGND.O^L02,,,0,,,IMCOR Pharmaceutical Ord Shs,delisted,lseg
+PINC.O^K25,2013-09-27,2025-11-24,3059,0.0,0.0,Premier Ord Shs Class A,delisted,lseg
+PPD.O^L21,2020-02-07,2021-12-07,463,0.0,0.0,PPD Ord Shs,delisted,lseg
+PPDI.O^L11,2000-12-29,2011-12-02,2745,0.15,1.0,Pharmaceutical Product Development Ord Shs,delisted,lseg
+PRAH.O^G21,2014-11-14,2021-07-01,1668,0.0,0.0,PRA Health Sciences Ord Shs,delisted,lseg
+PRNB.O^I20,2018-09-17,2020-09-25,511,0.0,0.0,Principia Biopharma Ord Shs,delisted,lseg
+PRVB.O^D23,2018-07-25,2023-04-26,1197,0.0,0.0,Provention Bio Ord Shs,delisted,lseg
+PRXL.O^J17,2000-12-29,2017-09-29,4210,0.09,1.0,PAREXEL International Ord Shs,delisted,lseg
+PRX^J12,2000-12-29,2012-09-28,2952,0.14,1.0,Par Pharmaceutical Companies Ord Shs,delisted,lseg
+PTHN.K^I17,2016-07-22,2017-09-01,282,0.0,0.0,Patheon Ord Shs,delisted,lseg
+PTLA.O^G20,2013-05-23,2020-07-01,1790,0.0,0.0,Portola Pharmaceuticals Ord Shs,delisted,lseg
+QCOR.O^H14,2000-12-29,2014-08-14,3420,0.18,1.0,Questcor Pharmaceuticals Ord Shs,delisted,lseg
+RARX.O^D20,2016-10-26,2020-04-01,863,0.0,0.0,Ra Pharmaceuticals Ord Shs,delisted,lseg
+RCI^C06,2000-12-29,2006-03-30,1318,0.0,0.0,Renal Care Gp Common Stock,delisted,lseg
+RCM.O^K24,2010-05-21,2024-11-18,3649,0.0,0.0,R1 RCM Ord Shs,delisted,lseg
+RCPT.O^H15,2013-05-10,2015-08-27,580,0.0,0.0,Receptos Ord Shs,delisted,lseg
+RDUS.O^H22,2014-06-09,2022-08-12,2061,0.0,0.0,Radius Health Ord Shs,delisted,lseg
+RESP.O^C08,2000-12-29,2008-03-14,1806,0.22,1.0,Respironics Ord Shs,delisted,lseg
+RETA.O^I23,2016-05-27,2023-09-25,1844,0.0,0.0,Reata Pharmaceuticals Ord Shs Class A,delisted,lseg
+RNAM.O^C26,2020-06-15,2026-02-26,1433,0.0,0.0,Avidity Biosciences Ord Shs,delisted,lseg
+RXDX.O^F23,2021-03-15,2023-06-15,569,0.0,0.0,Prometheus Biosciences Ord Shs,delisted,lseg
+RX^C10,2000-12-29,2010-02-26,2298,0.17,1.0,IMS Health Ord Shs,delisted,lseg
+RYZB.O^B24,2023-09-15,2024-02-23,111,0.0,0.0,RayzeBio Ord Shs,delisted,lseg
+SAGE.O^H25,2014-07-21,2025-07-30,2774,0.0,0.0,SAGE Therapeutics Ord Shs,delisted,lseg
+SCAI.O^C17,2013-10-31,2017-03-23,854,0.0,0.0,Surgical Care Affiliates Ord Shs,delisted,lseg
+SCRI.O^A04,2001-08-27,2004-01-21,601,0.0,0.0,SICOR Common Stock,delisted,lseg
+SEM^G26,2009-09-28,2026-06-30,4214,0.0,0.0,Select Medical Holdings Ord Shs,delisted,lseg
+SEPR.O^J09,2003-01-27,2009-10-20,1693,0.24,1.0,Sepracor Ord Shs,delisted,lseg
+SGEN.O^L23,2003-01-27,2023-12-13,5254,0.08,1.0,Seagen Ord Shs,delisted,lseg
+SGFY.K^C23,2021-02-12,2023-03-28,534,0.0,0.0,Signify Health Ord Shs Class A,delisted,lseg
+SGP^K09,2000-12-29,2009-11-02,2219,0.18,1.0,Schering-Plough Ord Shs,delisted,lseg
+SILK.O^I24,2019-04-05,2024-09-16,1371,0.0,0.0,Silk Road Medical Ord Shs,delisted,lseg
+SIRO.O^C16,2002-01-23,2016-02-26,3500,1.38,15.0,Sirona Dental Systems Ord Shs,delisted,lseg
+SLGC.O^A24,2021-04-23,2024-01-05,681,0.0,0.0,SomaLogic Ord Shs Class A,delisted,lseg
+SLNO.O^E26,2014-11-14,2026-05-15,2890,0.03,1.0,Soleno Therapeutics Ord Shs,delisted,lseg
+SLXP.O^D15,2003-01-27,2015-04-01,3063,0.13,1.0,Salix Pharmaceuticals Ord Shs,delisted,lseg
+SNTS.O^A14,2004-04-02,2014-01-02,2451,0.16,1.0,Santarus Ord Shs,delisted,lseg
+SNYt^I04,2004-08-27,2004-09-29,23,0.0,0.0,SANOFI AVENTIS,delisted,lseg
+STE^K15,2000-12-29,2015-11-02,3729,0.11,1.0,Steris Ord Shs,delisted,lseg
+STJ^A17,2000-12-29,2017-01-04,4024,0.1,1.0,St Jude Medical Ord Shs,delisted,lseg
+SWAV.O^F24,2019-03-08,2024-05-30,1317,0.0,0.0,Shockwave Medical Ord Shs,delisted,lseg
+SWTX.O^G25,2019-09-16,2025-06-30,1455,0.0,0.0,SpringWorks Therapeutics Ord Shs,delisted,lseg
+SYNH.O^I23,2014-11-10,2023-09-27,2235,0.0,0.0,Syneos Health Ord Shs Class A,delisted,lseg
+TARO.K^F24,2000-12-29,2024-06-21,5862,0.73,2.0,Taro Pharmaceutical Industries Ord Shs,delisted,lseg
+TBIO.O^I21,2018-06-29,2021-09-14,808,0.0,0.0,Translate Bio Ord Shs,delisted,lseg
+TERN.O^E26,2021-02-08,2026-05-04,1315,0.0,0.0,Terns Pharmaceuticals Ord Shs,delisted,lseg
+THOR.O^A20,2018-12-07,2020-01-22,282,0.0,0.0,Synthorx Ord Shs,delisted,lseg
+TMH^B17,2009-12-17,2017-02-03,1795,0.0,0.0,Team Health Holdings Ord Shs,delisted,lseg
+TPTX.O^H22,2019-04-18,2022-08-16,839,0.0,0.0,Turning Point Therapeutics Ord Shs,delisted,lseg
+TRI^G07,2000-12-29,2007-07-24,1645,0.18,1.0,Triad Hospitals Ord Shs,delisted,lseg
+TSRO.O^A19,2012-06-29,2019-01-18,1649,0.0,0.0,TESARO Ord Shs,delisted,lseg
+TVTY.O^F22,2000-12-29,2022-06-27,5402,0.07,1.0,Tivity Health Ord Shs,delisted,lseg
+VAR^D21,2000-12-29,2021-04-14,5099,0.08,1.0,Varian Medical Systems Ord Shs,delisted,lseg
+VIE.O^C21,2019-10-04,2021-03-12,362,0.0,0.0,Viela Bio Ord Shs,delisted,lseg
+VMSI.O^B08,2000-12-29,2008-02-19,1788,0.22,1.0,Ventana Med System Ord Shs,delisted,lseg
+VPHM.O^A14,2000-12-29,2014-01-24,3282,0.12,1.0,ViroPharma Ord Shs,delisted,lseg
+VRUS.O^A12,2007-04-30,2012-01-13,1186,0.25,1.0,Pharmasset Ord Shs,delisted,lseg
+VRX^I10,2000-12-29,2010-09-27,2445,0.16,1.0,Valeant Pharmaceuticals International Ord Shs,delisted,lseg
+VWR.O^K17,2014-10-03,2017-11-21,791,0.0,0.0,VWR Corp Ord Shs,delisted,lseg
+WCG^A20,2004-07-01,2020-01-23,3914,0.1,1.0,Wellcare Healthcare Plans Ord Shs,delisted,lseg
+WCRX.O^J13,2006-09-21,2013-09-30,1764,0.23,1.0,Warner Chilcott Ord Shs Class A,delisted,lseg
+WMGI.O^K20,2011-02-03,2020-11-10,2460,0.0,0.0,Wright Medical Group Ord Shs,delisted,lseg
+WOOF.O^I17,2001-11-23,2017-09-12,3974,0.1,1.0,VCA Ord Shs,delisted,lseg
+WYE^J09,2000-12-29,2009-10-15,2207,0.18,1.0,Wyeth Ord Shs,delisted,lseg
+XLRN.O^K21,2013-09-20,2021-11-19,2058,0.0,0.0,Acceleron Pharma Ord Shs,delisted,lseg
+YMAB.O^I25,2018-09-24,2025-09-15,1753,0.0,0.0,Y mAbs Therapeutics Ord Shs,delisted,lseg
+ZGNX.O^C22,2010-11-24,2022-03-04,2838,0.0,0.0,Zogenix Ord Shs,delisted,lseg
+ZLTQ.O^E17,2011-10-20,2017-04-27,1388,0.0,0.0,Zeltiq Aesthetics Ord Shs,delisted,lseg
+ZOLL.O^D12,2000-12-29,2012-04-26,2844,0.14,1.0,Zoll Medical Ord Shs,delisted,lseg
+ZSPH.O^L15,2014-06-19,2015-12-16,378,0.0,0.0,ZS Pharma Ord Shs,delisted,lseg

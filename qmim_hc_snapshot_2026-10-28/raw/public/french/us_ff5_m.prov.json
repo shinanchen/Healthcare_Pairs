@@ -1,0 +1,85 @@
+{
+ "dataset": "french/us_ff5_m",
+ "updated": "2026-10-28T19:59:44+00:00",
+ "rows": 759,
+ "series": {
+  "Mkt-RF": {
+   "source": "Kenneth R. French Data Library",
+   "id": "F-F_Research_Data_5_Factors_2x3_CSV.zip:Mkt-RF",
+   "fields": [
+    "Mkt-RF"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:44+00:00",
+   "first": "1963-07-31",
+   "last": "2026-09-30",
+   "rows": 759
+  },
+  "SMB": {
+   "source": "Kenneth R. French Data Library",
+   "id": "F-F_Research_Data_5_Factors_2x3_CSV.zip:SMB",
+   "fields": [
+    "SMB"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:44+00:00",
+   "first": "1963-07-31",
+   "last": "2026-09-30",
+   "rows": 759
+  },
+  "HML": {
+   "source": "Kenneth R. French Data Library",
+   "id": "F-F_Research_Data_5_Factors_2x3_CSV.zip:HML",
+   "fields": [
+    "HML"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:44+00:00",
+   "first": "1963-07-31",
+   "last": "2026-09-30",
+   "rows": 759
+  },
+  "RMW": {
+   "source": "Kenneth R. French Data Library",
+   "id": "F-F_Research_Data_5_Factors_2x3_CSV.zip:RMW",
+   "fields": [
+    "RMW"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:44+00:00",
+   "first": "1963-07-31",
+   "last": "2026-09-30",
+   "rows": 759
+  },
+  "CMA": {
+   "source": "Kenneth R. French Data Library",
+   "id": "F-F_Research_Data_5_Factors_2x3_CSV.zip:CMA",
+   "fields": [
+    "CMA"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:44+00:00",
+   "first": "1963-07-31",
+   "last": "2026-09-30",
+   "rows": 759
+  },
+  "RF": {
+   "source": "Kenneth R. French Data Library",
+   "id": "F-F_Research_Data_5_Factors_2x3_CSV.zip:RF",
+   "fields": [
+    "RF"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:44+00:00",
+   "first": "1963-07-31",
+   "last": "2026-09-30",
+   "rows": 759
+  }
+ }
+}

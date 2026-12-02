@@ -1,0 +1,85 @@
+{
+ "dataset": "french/na_ff5",
+ "updated": "2026-10-28T19:59:40+00:00",
+ "rows": 9458,
+ "series": {
+  "Mkt-RF": {
+   "source": "Kenneth R. French Data Library",
+   "id": "North_America_5_Factors_Daily_CSV.zip:Mkt-RF",
+   "fields": [
+    "Mkt-RF"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_5_Factors_Daily_CSV.zip",
+   "units": "decimal daily return",
+   "pulled_at": "2026-10-28T19:59:40+00:00",
+   "first": "1990-07-02",
+   "last": "2026-09-30",
+   "rows": 9458
+  },
+  "SMB": {
+   "source": "Kenneth R. French Data Library",
+   "id": "North_America_5_Factors_Daily_CSV.zip:SMB",
+   "fields": [
+    "SMB"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_5_Factors_Daily_CSV.zip",
+   "units": "decimal daily return",
+   "pulled_at": "2026-10-28T19:59:40+00:00",
+   "first": "1990-07-02",
+   "last": "2026-09-30",
+   "rows": 9458
+  },
+  "HML": {
+   "source": "Kenneth R. French Data Library",
+   "id": "North_America_5_Factors_Daily_CSV.zip:HML",
+   "fields": [
+    "HML"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_5_Factors_Daily_CSV.zip",
+   "units": "decimal daily return",
+   "pulled_at": "2026-10-28T19:59:40+00:00",
+   "first": "1990-07-02",
+   "last": "2026-09-30",
+   "rows": 9458
+  },
+  "RMW": {
+   "source": "Kenneth R. French Data Library",
+   "id": "North_America_5_Factors_Daily_CSV.zip:RMW",
+   "fields": [
+    "RMW"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_5_Factors_Daily_CSV.zip",
+   "units": "decimal daily return",
+   "pulled_at": "2026-10-28T19:59:40+00:00",
+   "first": "1990-07-02",
+   "last": "2026-09-30",
+   "rows": 9458
+  },
+  "CMA": {
+   "source": "Kenneth R. French Data Library",
+   "id": "North_America_5_Factors_Daily_CSV.zip:CMA",
+   "fields": [
+    "CMA"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_5_Factors_Daily_CSV.zip",
+   "units": "decimal daily return",
+   "pulled_at": "2026-10-28T19:59:40+00:00",
+   "first": "1990-07-02",
+   "last": "2026-09-30",
+   "rows": 9458
+  },
+  "RF": {
+   "source": "Kenneth R. French Data Library",
+   "id": "North_America_5_Factors_Daily_CSV.zip:RF",
+   "fields": [
+    "RF"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_5_Factors_Daily_CSV.zip",
+   "units": "decimal daily return",
+   "pulled_at": "2026-10-28T19:59:40+00:00",
+   "first": "1990-07-02",
+   "last": "2026-09-30",
+   "rows": 9458
+  }
+ }
+}

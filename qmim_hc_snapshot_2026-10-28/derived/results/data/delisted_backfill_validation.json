@@ -1,0 +1,15 @@
+{
+ "queue": 259,
+ "pulled": 255,
+ "not_pulled": 0,
+ "no_data": 3,
+ "ok": 242,
+ "check": 13,
+ "check_reasons": {
+  "market-cap glitch": 7,
+  "last trade vs retire outside 0-30d": 3,
+  "price jump not in TR (splice?)": 3
+ },
+ "median_days_last_vs_retire": 2.0,
+ "a2_matched": 6
+}

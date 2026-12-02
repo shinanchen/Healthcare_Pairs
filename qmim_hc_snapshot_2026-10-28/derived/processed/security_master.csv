@@ -1,0 +1,760 @@
+id,name,status,gics8,class_source,retire_date,cusip,yahoo,exchange,trbc_industry,gics_industry,gics_sub_industry,hc_group,gics8_2008,gics8_2016,price_source
+MRNA.O,"Moderna, Inc.",active,35201010,LSEG GICS (current),,60770K107,MRNA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+LLY,Eli Lilly and Company,active,35202010,LSEG GICS (current),,532457108,LLY,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+TMO,Thermo Fisher Scientific Inc.,active,35203010,LSEG GICS (current),,883556102,TMO,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+JNJ,Johnson & Johnson,active,35202010,LSEG GICS (current),,478160104,JNJ,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+UNH,UnitedHealth Group Incorporated,active,35102030,LSEG GICS (current),,91324P102,UNH,NYSE Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+MRK,Merck & Co Inc,active,35202010,LSEG GICS (current),,58933Y105,MRK,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ISRG.O,"Intuitive Surgical, Inc.",active,35101010,LSEG GICS (current),,46120E602,ISRG,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+ABBV.K,AbbVie Inc.,active,35201010,LSEG GICS (current),,00287Y109,ABBV,NYSE Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ABT,Abbott Laboratories,active,35101010,LSEG GICS (current),,002824100,ABT,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+DHR,Danaher Corporation,active,35203010,LSEG GICS (current),,235851102,DHR,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+AMGN.O,Amgen Inc,active,35201010,LSEG GICS (current),,031162100,AMGN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GILD.O,"Gilead Sciences, Inc.",active,35201010,LSEG GICS (current),,375558103,GILD,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PFE,Pfizer Inc.,active,35202010,LSEG GICS (current),,717081103,PFE,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+MDT,Medtronic PLC,active,35101010,LSEG GICS (current),,,MDT,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+QGEN.K,QIAGEN N.V.,active,35203010,LSEG GICS (current),,,QGEN,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+SYK,Stryker Corporation,active,35101010,LSEG GICS (current),,863667101,SYK,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+ELV,Elevance Health Inc,active,35102030,LSEG GICS (current),,036752103,ELV,NYSE Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+HCA,"HCA Healthcare, Inc.",active,35102020,LSEG GICS (current),,40412C101,HCA,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+VRTX.O,Vertex Pharmaceuticals Incorporated,active,35201010,LSEG GICS (current),,92532F100,VRTX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CRL,"Charles River Laboratories International, Inc.",active,35203010,LSEG GICS (current),,159864107,CRL,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+BMY,Bristol-Myers Squibb Company,active,35202010,LSEG GICS (current),,110122108,BMY,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+BSX,Boston Scientific Corporation,active,35101010,LSEG GICS (current),,101137107,BSX,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+MCK,McKesson Corp,active,35102010,LSEG GICS (current),,58155Q103,MCK,NYSE Consolidated,,Health Care Providers & Services,Health Care Distributors,services,35102010,35102010,yahoo
+NTRA.O,"Natera, Inc.",active,35201010,LSEG GICS (current),,632307104,NTRA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DXCM.O,Dexcom Inc,active,35101010,LSEG GICS (current),,252131107,DXCM,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+HUM,Humana Inc.,active,35102030,LSEG GICS (current),,444859102,HUM,NYSE Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+REGN.O,"Regeneron Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,75886F107,REGN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ILMN.O,Illumina Inc,active,35203010,LSEG GICS (current),,452327109,ILMN,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+CVS,CVS Health Corporation,active,35102015,LSEG GICS (current),,126650100,CVS,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+CI,The Cigna Group,active,35102015,LSEG GICS (current),,125523100,CI,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+WAT,Waters Corp,active,35203010,LSEG GICS (current),,941848103,WAT,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+IQV,IQVIA Holdings Inc,active,35203010,LSEG GICS (current),,46266C105,IQV,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+VEEV.K,Veeva Systems Inc.,active,35103010,LSEG GICS (current),,922475108,VEEV,NYSE Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+CNC,Centene Corp,active,35102030,LSEG GICS (current),,15135B101,CNC,NYSE Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+ROIV.O,Roivant Sciences Ltd,active,35201010,LSEG GICS (current),,,ROIV,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CAH,"Cardinal Health, Inc.",active,35102010,LSEG GICS (current),,14149Y108,CAH,NYSE Consolidated,,Health Care Providers & Services,Health Care Distributors,services,35102010,35102010,yahoo
+COR,"Cencora, Inc.",active,35102010,LSEG GICS (current),,03073E105,COR,NYSE Consolidated,,Health Care Providers & Services,Health Care Distributors,services,35102010,35102010,yahoo
+A,Agilent Technologies Inc,active,35203010,LSEG GICS (current),,00846U101,A,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+MEDP.O,"Medpace Holdings, Inc.",active,35203010,LSEG GICS (current),,58506Q109,MEDP,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+SGRY.O,"Surgery Partners, Inc.",active,35102020,LSEG GICS (current),,86881A100,SGRY,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+UTHR.O,United Therapeutics Corporation,active,35201010,LSEG GICS (current),,91307C102,UTHR,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ALNY.O,"Alnylam Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,02043Q107,ALNY,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GH.O,"Guardant Health, Inc.",active,35102015,LSEG GICS (current),,40131M109,GH,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+TEM.O,"Tempus AI, Inc.",active,35203010,LSEG GICS (current),,88023B103,TEM,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+BIIB.O,Biogen Inc.,active,35201010,LSEG GICS (current),,09062X103,BIIB,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+TWST.O,Twist Bioscience Corporation,active,35201010,LSEG GICS (current),,90184D100,TWST,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MDLN.O,Medline Inc.,active,35101020,LSEG GICS (current),,58507V107,MDLN,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+INSM.O,Insmed Incorporated,active,35201010,LSEG GICS (current),,457669307,INSM,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RVMD.O,"Revolution Medicines, Inc.",active,35201010,LSEG GICS (current),,76155X100,RVMD,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+HALO.O,"Halozyme Therapeutics, Inc.",active,35201010,LSEG GICS (current),,40637H109,HALO,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RMD,ResMed Inc.,active,35101010,LSEG GICS (current),,761152107,RMD,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+MTD,Mettler-Toledo International Inc.,active,35203010,LSEG GICS (current),,592688105,MTD,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+DGX,Quest Diagnostics Inc,active,35102015,LSEG GICS (current),,74834L100,DGX,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+EW,Edwards Lifesciences Corporation,active,35101010,LSEG GICS (current),,28176E108,EW,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+WST,"West Pharmaceutical Services, Inc.",active,35203010,LSEG GICS (current),,955306105,WST,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+ZTS,Zoetis Inc,active,35202010,LSEG GICS (current),,98978V103,ZTS,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+BDX,Becton Dickinson and Co,active,35101010,LSEG GICS (current),,075887109,BDX,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+IDXX.O,"IDEXX Laboratories, Inc.",active,35101010,LSEG GICS (current),,45168D104,IDXX,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+RVTY.K,"Revvity, Inc.",active,35203010,LSEG GICS (current),,714046109,RVTY,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+LH,Labcorp Holdings Inc.,active,35102015,LSEG GICS (current),,504922105,LH,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+MOH,Molina Healthcare Inc,active,35102030,LSEG GICS (current),,60855R100,MOH,NYSE Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+GEHC.O,GE HealthCare Technologies Inc.,active,35101010,LSEG GICS (current),,36266G107,GEHC,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+RGEN.O,Repligen Corporation,active,35203010,LSEG GICS (current),,759916109,RGEN,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+HNGE.K,"Hinge Health, Inc.",active,35102015,LSEG GICS (current),,433313103,HNGE,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+INCY.O,Incyte Corp,active,35201010,LSEG GICS (current),,45337C102,INCY,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ASST.O,Strive Inc,active,35101010,LSEG GICS (current),,862945300,ASST,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+TECH.O,Bio-Techne Corporation,active,35203010,LSEG GICS (current),,09073M104,TECH,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+RPRX.O,Royalty Pharma PLC,active,35202010,LSEG GICS (current),,,RPRX,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+STE,STERIS plc,active,35101010,LSEG GICS (current),,,STE,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+HIMS.K,"Hims & Hers Health, Inc.",active,35102015,LSEG GICS (current),,433000106,HIMS,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+TXG.O,"10x Genomics, Inc.",active,35203010,LSEG GICS (current),,88025U109,TXG,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+GKOS.K,Glaukos Corporation,active,35101010,LSEG GICS (current),,377322102,GKOS,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+ZBH,"Zimmer Biomet Holdings, Inc.",active,35101010,LSEG GICS (current),,98956P102,ZBH,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+ICLR.O,ICON PLC,active,35203010,LSEG GICS (current),,,ICLR,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+THC,Tenet Healthcare Corp,active,35102020,LSEG GICS (current),,88033G407,THC,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+IRON.O,"Disc Medicine, Inc.",active,35201010,LSEG GICS (current),,254604101,IRON,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BBIO.O,"BridgeBio Pharma, Inc.",active,35201010,LSEG GICS (current),,10806X102,BBIO,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AVTR.K,"Avantor, Inc.",active,35203010,LSEG GICS (current),,05352A100,AVTR,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+LQDA.O,Liquidia Corporation,active,35202010,LSEG GICS (current),,53635D202,LQDA,NASDAQ Capital Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+PODD.O,Insulet Corporation,active,35101010,LSEG GICS (current),,45784P101,PODD,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+TNGX.O,"Tango Therapeutics, Inc.",active,35201010,LSEG GICS (current),,87583X109,TNGX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+NBIX.O,"Neurocrine Biosciences, Inc.",active,35201010,LSEG GICS (current),,64125C109,NBIX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+JAZZ.O,Jazz Pharmaceuticals PLC,active,35202010,LSEG GICS (current),,,JAZZ,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+PCVX.O,"Vaxcyte, Inc.",active,35201010,LSEG GICS (current),,92243G108,PCVX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MMED.O,MiniMed Group Inc,active,35101020,LSEG GICS (current),,60365F109,MMED,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+BRKR.O,Bruker Corporation,active,35203010,LSEG GICS (current),,116794108,BRKR,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+ASND.O,Ascendis Pharma A/S,active,35201010,LSEG GICS (current),,,ASND,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AXSM.O,"Axsome Therapeutics, Inc.",active,35202010,LSEG GICS (current),,05464T104,AXSM,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+GRAL.O,Grail Inc,active,35201010,LSEG GICS (current),,384747101,GRAL,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ALGN.O,"Align Technology, Inc.",active,35101020,LSEG GICS (current),,016255101,ALGN,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+IONS.O,"Ionis Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,462222100,IONS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DVA,DaVita Inc,active,35102015,LSEG GICS (current),,23918K108,DVA,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+COO.O,"The Cooper Companies, Inc.",active,35101020,LSEG GICS (current),,216648501,COO,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+IOVA.O,Iovance Biotherapeutics Inc,active,35201010,LSEG GICS (current),,462260100,IOVA,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PEN,"Penumbra, Inc.",active,35101010,LSEG GICS (current),,70975L107,PEN,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+TVTX.O,"Travere Therapeutics, Inc.",active,35201010,LSEG GICS (current),,89422G107,TVTX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+VTRS.O,Viatris Inc.,active,35202010,LSEG GICS (current),,92556V106,VTRS,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+BHVN.K,Biohaven Ltd.,active,35201010,LSEG GICS (current),,,BHVN,NYSE Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CORT.O,Corcept Therapeutics Incorporated,active,35202010,LSEG GICS (current),,218352102,CORT,NASDAQ Capital Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+BMRN.O,BioMarin Pharmaceutical Inc.,active,35201010,LSEG GICS (current),,09061G101,BMRN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BAX,Baxter International Inc.,active,35101010,LSEG GICS (current),,071813109,BAX,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+EHC,Encompass Health Corporation,active,35102020,LSEG GICS (current),,29261A100,EHC,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+UHS,"Universal Health Services, Inc.",active,35102020,LSEG GICS (current),,913903100,UHS,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+BTSG.O,Brightspring Health Services Inc,active,35102015,LSEG GICS (current),,10950A106,BTSG,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+ITGR.K,Integer Holdings Corp,active,35101010,LSEG GICS (current),,45826H109,ITGR,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+MDGL.O,"Madrigal Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,558868105,MDGL,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PURR.O,Hyperliquid Strategies Inc,active,35201010,LSEG GICS (current),,44916Y106,PURR,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+EXEL.O,Exelixis Inc,active,35201010,LSEG GICS (current),,30161Q104,EXEL,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ELVN.O,"Enliven Therapeutics, Inc.",active,35202010,LSEG GICS (current),,29337E102,ELVN,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+PRAX.O,"Praxis Precision Medicines, Inc.",active,35201010,LSEG GICS (current),,74006W207,PRAX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CELC.O,Celcuity Inc.,active,35201010,LSEG GICS (current),,15102K100,CELC,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ELAN.K,Elanco Animal Health Incorporated,active,35202010,LSEG GICS (current),,28414H103,ELAN,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+AMRX.O,"Amneal Pharmaceuticals, Inc",active,35202010,LSEG GICS (current),,03168L105,AMRX,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+KNSA.O,"Kiniksa Pharmaceuticals International, PLC",active,35201010,LSEG GICS (current),,,KNSA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ORKA.O,"Oruka Therapeutics, Inc.",active,35201010,LSEG GICS (current),,687604108,ORKA,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PTGX.O,"Protagonist Therapeutics, Inc.",active,35201010,LSEG GICS (current),,74366E102,PTGX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+HSIC.O,"Henry Schein, Inc.",active,35102010,LSEG GICS (current),,806407102,HSIC,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Distributors,services,35102010,35102010,yahoo
+BNTX.O,Biontech SE,active,35201010,LSEG GICS (current),,09075V102,BNTX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+LNTH.O,"Lantheus Holdings, Inc.",active,35101020,LSEG GICS (current),,516544103,LNTH,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+HQY.O,"HealthEquity, Inc.",active,35102030,LSEG GICS (current),,42226A107,HQY,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+SOLV.K,Solventum Corporation,active,35101020,LSEG GICS (current),,83444M101,SOLV,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+VKTX.O,"Viking Therapeutics, Inc.",active,35201010,LSEG GICS (current),,92686J106,VKTX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+KRYS.O,"Krystal Biotech, Inc.",active,35201010,LSEG GICS (current),,501147102,KRYS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+IBRX.O,"ImmunityBio, Inc.",active,35201010,LSEG GICS (current),,45256X103,IBRX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+XNCR.O,"Xencor, Inc.",active,35201010,LSEG GICS (current),,98401F105,XNCR,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+TFX,Teleflex Incorporated,active,35101010,LSEG GICS (current),,879369106,TFX,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+KYMR.O,"Kymera Therapeutics, Inc.",active,35201010,LSEG GICS (current),,501575104,KYMR,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RCUS.K,"Arcus Biosciences, Inc.",active,35201010,LSEG GICS (current),,03969F109,RCUS,NYSE Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+HTFL.O,"Heartflow, Inc",active,35103010,LSEG GICS (current),,42238D107,HTFL,NASDAQ Global Select Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+BIO,"Bio-Rad Laboratories, Inc.",active,35203010,LSEG GICS (current),,090572207,BIO,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+CAI.O,"Caris Life Sciences, Inc.",active,35201010,LSEG GICS (current),,142152107,CAI,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SRRK.O,Scholar Rock Holding Corporation,active,35201010,LSEG GICS (current),,80706P103,SRRK,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+HAE,Haemonetics Corp,active,35101020,LSEG GICS (current),,405024100,HAE,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+TGTX.O,"TG Therapeutics, Inc.",active,35201010,LSEG GICS (current),,88322Q108,TGTX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SYRE.O,Spyre Therapeutics Inc,active,35201010,LSEG GICS (current),,00773J202,SYRE,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+NVST.K,Envista Holdings Corporation,active,35101010,LSEG GICS (current),,29415F104,NVST,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+MANE.K,"Veradermics, Incorporated",active,35202010,LSEG GICS (current),,922967104,MANE,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+LGND.O,Ligand Pharmaceuticals Incorporated,active,35202010,LSEG GICS (current),,53220K504,LGND,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+DOCS.K,"Doximity, Inc.",active,35103010,LSEG GICS (current),,26622P107,DOCS,NYSE Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+GMED.K,"Globus Medical, Inc.",active,35101010,LSEG GICS (current),,379577208,GMED,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+RXRX.O,"Recursion Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,75629V104,RXRX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ARWR.O,"Arrowhead Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,04280A100,ARWR,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CHE,Chemed Corporation,active,35102015,LSEG GICS (current),,16359R103,CHE,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+CYTK.O,"Cytokinetics, Incorporated",active,35201010,LSEG GICS (current),,23282W605,CYTK,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+WGS.O,GeneDx Holdings Corp.,active,35102015,LSEG GICS (current),,81663L200,WGS,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+KOD.O,Kodiak Sciences Inc.,active,35201010,LSEG GICS (current),,50015M109,KOD,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CDNA.O,"CareDx, Inc.",active,35201010,LSEG GICS (current),,14167L103,CDNA,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+OPCH.O,Option Care Health Inc,active,35102015,LSEG GICS (current),,68404L201,OPCH,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+MMSI.O,Merit Medical Systems Inc,active,35101020,LSEG GICS (current),,589889104,MMSI,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+DNTH.O,"Dianthus Therapeutics, Inc.",active,35201010,LSEG GICS (current),,252828108,DNTH,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SMMT.O,Summit Therapeutics Inc.,active,35201010,LSEG GICS (current),,86627T108,SMMT,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ENSG.O,"The Ensign Group, Inc.",active,35102020,LSEG GICS (current),,29358P101,ENSG,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+NVAX.O,"Novavax, Inc.",active,35201010,LSEG GICS (current),,670002401,NVAX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DFTX.O,Definium Therapeutics Inc,active,35202010,LSEG GICS (current),,24477V105,DFTX,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ERAS.O,"Erasca, Inc.",active,35201010,LSEG GICS (current),,29479A108,ERAS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CRSP.O,CRISPR Therapeutics AG,active,35201010,LSEG GICS (current),,,CRSP,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+INDV.O,Indivior Pharmaceuticals Inc,active,35202010,LSEG GICS (current),,45579U109,INDV,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+NRIX.O,"Nurix Therapeutics, Inc.",active,35201010,LSEG GICS (current),,67080M103,NRIX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ALKS.O,Alkermes Plc,active,35201010,LSEG GICS (current),,,ALKS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SLS.O,Sellas Life Sciences Group Inc,active,35201010,LSEG GICS (current),,81642T209,SLS,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ARQT.O,"Arcutis Biotherapeutics, Inc.",active,35201010,LSEG GICS (current),,03969K108,ARQT,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+HRMY.O,"Harmony Biosciences Holdings, Inc.",active,35202010,LSEG GICS (current),,413197104,HRMY,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+COGT.O,"Cogent Biosciences, Inc.",active,35201010,LSEG GICS (current),,19240Q201,COGT,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AXGN.O,"AxoGen, Inc.",active,35101010,LSEG GICS (current),,05463X106,AXGN,NASDAQ Capital Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+AMN,"AMN Healthcare Services, Inc.",active,35102015,LSEG GICS (current),,001744101,AMN,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+VCYT.O,"Veracyte, Inc.",active,35201010,LSEG GICS (current),,92337F107,VCYT,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+IRTC.O,"iRhythm Holdings, Inc",active,35101010,LSEG GICS (current),,450056106,IRTC,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+TARS.O,"Tarsus Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,87650L103,TARS,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+VERA.O,"Vera Therapeutics, Inc.",active,35201010,LSEG GICS (current),,92337R101,VERA,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CON,Concentra Group Holdings Parent Inc,active,35102020,LSEG GICS (current),,20603L102,CON,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+TMDX.O,"TransMedics Group, Inc.",active,35101010,LSEG GICS (current),,89377M109,TMDX,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+PTCT.O,"PTC Therapeutics, Inc.",active,35201010,LSEG GICS (current),,69366J200,PTCT,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RARE.O,Ultragenyx Pharmaceutical Inc.,active,35201010,LSEG GICS (current),,90400D108,RARE,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BKD,Brookdale Senior Living Inc,active,35102020,LSEG GICS (current),,112463104,BKD,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+AVTX.O,"Avalo Therapeutics, Inc.",active,35201010,LSEG GICS (current),,05338F306,AVTX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MIRM.O,"Mirum Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,604749101,MIRM,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+STOK.O,"Stoke Therapeutics, Inc.",active,35201010,LSEG GICS (current),,86150R107,STOK,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+EWTX.O,"Edgewise Therapeutics, Inc.",active,35202010,LSEG GICS (current),,28036F105,EWTX,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+CGON.O,"CG Oncology, Inc.",active,35201010,LSEG GICS (current),,156944100,CGON,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BLLN.O,"BillionToOne, Inc.",active,35102015,LSEG GICS (current),,090168105,BLLN,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+LFST.O,"LifeStance Health Group, Inc.",active,35102015,LSEG GICS (current),,53228F101,LFST,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+ACHC.O,"Acadia Healthcare Company, Inc.",active,35102020,LSEG GICS (current),,00404A109,ACHC,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+TNDM.O,"Tandem Diabetes Care, Inc.",active,35101010,LSEG GICS (current),,875372203,TNDM,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+PACS.K,"PACS Group, Inc.",active,35102020,LSEG GICS (current),,69380Q107,PACS,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+VSTM.O,Verastem Inc,active,35201010,LSEG GICS (current),,92337C203,VSTM,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+WAY.O,Waystar Holding Corp.,active,35103010,LSEG GICS (current),,946784105,WAY,NASDAQ Global Select Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+ABCL.O,AbCellera Biologics Inc.,active,35203010,LSEG GICS (current),,00288U106,ABCL,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+VRDN.O,"Viridian Therapeutics, Inc.",active,35201010,LSEG GICS (current),,92790C104,VRDN,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+INSP.K,"Inspire Medical Systems, Inc.",active,35101010,LSEG GICS (current),,457730109,INSP,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+CYPH.O,Cypherpunk Technologies Inc,active,35201010,LSEG GICS (current),,52187K200,CYPH,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ABSI.O,Absci Corp,active,35201010,LSEG GICS (current),,00091E109,ABSI,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ADPT.O,Adaptive Biotechnologies Corporation,active,35203010,LSEG GICS (current),,00650F109,ADPT,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+SUPN.O,"Supernus Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,868459108,SUPN,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+BCRX.O,"BioCryst Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,09058V103,BCRX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RYTM.O,"Rhythm Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,76243J105,RYTM,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+FTRE.O,Fortrea Holdings Inc,active,35203010,LSEG GICS (current),,34965K107,FTRE,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+BEAM.O,Beam Therapeutics Inc.,active,35201010,LSEG GICS (current),,07373V105,BEAM,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RDNT.O,"RadNet, Inc.",active,35102015,LSEG GICS (current),,750491102,RDNT,NASDAQ Global Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+SHC.O,Sotera Health Company,active,35203010,LSEG GICS (current),,83601L102,SHC,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+NHC,National Healthcare Corp,active,35102020,LSEG GICS (current),,635906100,NHC,NYSE American Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+AVBP.O,"ArriVent BioPharma, Inc.",active,35201010,LSEG GICS (current),,04272N102,AVBP,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ICUI.O,"ICU Medical, Inc.",active,35101020,LSEG GICS (current),,44930G107,ICUI,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+NTLA.O,"Intellia Therapeutics, Inc.",active,35201010,LSEG GICS (current),,45826J105,NTLA,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ATRC.O,"AtriCure, Inc.",active,35101010,LSEG GICS (current),,04963C209,ATRC,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+XRAY.O,DENTSPLY SIRONA Inc.,active,35101020,LSEG GICS (current),,24906P109,XRAY,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+LIVN.O,LivaNova PLC,active,35101010,LSEG GICS (current),,,LIVN,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+NAUT.O,"Nautilus Biotechnology, Inc.",active,35203010,LSEG GICS (current),,63909J108,NAUT,NASDAQ Capital Market Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+SNDX.O,"Syndax Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,87164F105,SNDX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PBLS.O,Parabilis Medicines Inc,active,35201010,LSEG GICS (current),,698955101,PBLS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AMLX.O,"Amylyx Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,03237H101,AMLX,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+DYN.O,"Dyne Therapeutics, Inc.",active,35201010,LSEG GICS (current),,26818M108,DYN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RAPP.O,"Rapport Therapeutics, Inc.",active,35202010,LSEG GICS (current),,75383L102,RAPP,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+NAMS.O,NewAmsterdam Pharma Company N.V.,active,35201010,LSEG GICS (current),,,NAMS,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ESTA.O,Establishment Labs Holdings Inc.,active,35101020,LSEG GICS (current),,,ESTA,NASDAQ Capital Market Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+LEGN.O,Legend Biotech Corporation,active,35201010,LSEG GICS (current),,52490G102,LEGN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SDGR.O,Schrodinger Inc,active,35103010,LSEG GICS (current),,80810D103,SDGR,NASDAQ Global Select Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+XENE.O,Xenon Pharmaceuticals Inc.,active,35201010,LSEG GICS (current),,98420N105,XENE,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ALHC.O,"Alignment Healthcare, Inc.",active,35102030,LSEG GICS (current),,01625V104,ALHC,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+RLAY.O,"Relay Therapeutics, Inc.",active,35201010,LSEG GICS (current),,75943R102,RLAY,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BFLY.K,"Butterfly Network, Inc.",active,35101010,LSEG GICS (current),,124155102,BFLY,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+AZTA.O,"Azenta, Inc.",active,35203010,LSEG GICS (current),,114340102,AZTA,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+ATEC.O,"Alphatec Holdings, Inc.",active,35101010,LSEG GICS (current),,02081G201,ATEC,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+TRAX.O,First Tracks Biotherapeutics Inc,active,35201010,LSEG GICS (current),,337185102,TRAX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+NEO.O,"NeoGenomics, Inc.",active,35102015,LSEG GICS (current),,64049M209,NEO,NASDAQ Capital Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+AGIO.O,"Agios Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,00847X104,AGIO,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+IMVT.O,"Immunovant, Inc.",active,35201010,LSEG GICS (current),,45258J102,IMVT,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+REPL.O,"Replimune Group, Inc.",active,35201010,LSEG GICS (current),,76029N106,REPL,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+NEOG.O,Neogen Corporation,active,35101020,LSEG GICS (current),,640491106,NEOG,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+SRPT.O,"Sarepta Therapeutics, Inc.",active,35201010,LSEG GICS (current),,803607100,SRPT,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+IDYA.O,"IDEAYA Biosciences, Inc.",active,35201010,LSEG GICS (current),,45166A102,IDYA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PSNL.O,"Personalis, Inc.",active,35203010,LSEG GICS (current),,71535D106,PSNL,NASDAQ Global Market Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+PCRX.O,"Pacira BioSciences, Inc.",active,35202010,LSEG GICS (current),,695127100,PCRX,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+PRGO.K,Perrigo Company PLC,active,35202010,LSEG GICS (current),,,PRGO,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ZYME.O,Zymeworks Inc.,active,35201010,LSEG GICS (current),,98985Y108,ZYME,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+QURE.O,uniQure N.V.,active,35201010,LSEG GICS (current),,,QURE,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MBX.O,"MBX Biosciences, Inc.",active,35202010,LSEG GICS (current),,55287L101,MBX,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ENOV.K,Enovis Corporation,active,35101010,LSEG GICS (current),,194014502,ENOV,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+QDEL.O,QuidelOrtho Corp,active,35101010,LSEG GICS (current),,219798105,QDEL,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+ORIC.O,"ORIC Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,68622P109,ORIC,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MLYS.O,"Mineralys Therapeutics, Inc.",active,35201010,LSEG GICS (current),,603170101,MLYS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PGEN.O,"Precigen, Inc.",active,35201010,LSEG GICS (current),,74017N105,PGEN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MLTX.O,MoonLake Immunotherapeutics,active,35201010,LSEG GICS (current),,61559X104,MLTX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PACB.O,"Pacific Biosciences of California, Inc.",active,35203010,LSEG GICS (current),,69404D108,PACB,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+NUTX.O,Nutex Health Inc,active,35102020,LSEG GICS (current),,67079U306,NUTX,NASDAQ Capital Market Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+URGN.O,UroGen Pharma Ltd.,active,35201010,LSEG GICS (current),,,URGN,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PBH,Prestige Consumer Healthcare Inc.,active,35202010,LSEG GICS (current),,74112D101,PBH,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+OGN,Organon & Co.,active,35202010,LSEG GICS (current),,68622V106,OGN,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+UFPT.O,UFP Technologies Inc,active,35101020,LSEG GICS (current),,902673102,UFPT,NASDAQ Capital Market Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+ADMA.O,"ADMA Biologics, Inc.",active,35201010,LSEG GICS (current),,000899104,ADMA,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BBNX.O,"Beta Bionics, Inc.",active,35101010,LSEG GICS (current),,08659B102,BBNX,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+IMNM.O,"Immunome, Inc.",active,35201010,LSEG GICS (current),,45257U108,IMNM,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CLDX.O,"Celldex Therapeutics, Inc.",active,35201010,LSEG GICS (current),,15117B202,CLDX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ACAD.O,Acadia Pharmaceuticals Inc.,active,35201010,LSEG GICS (current),,004225108,ACAD,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AVAH.O,Aveanna Healthcare Holdings Inc,active,35102015,LSEG GICS (current),,05356F105,AVAH,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+INBX.O,Inhibrx Biosciences Inc,active,35201010,LSEG GICS (current),,45720N103,INBX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+NVCR.O,NovoCure Limited,active,35101010,LSEG GICS (current),,,NVCR,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+NKTR.O,Nektar Therapeutics,active,35201010,LSEG GICS (current),,640268306,NKTR,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ZURA.O,Zura Bio Ltd,active,35201010,LSEG GICS (current),,,ZURA,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CERT.O,"Certara, Inc.",active,35103010,LSEG GICS (current),,15687V109,CERT,NASDAQ Global Select Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+ALMR.O,Alamar Biosciences Inc,active,35203010,LSEG GICS (current),,010911105,ALMR,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+VCEL.O,Vericel Corporation,active,35201010,LSEG GICS (current),,92346J108,VCEL,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ANIP.O,"ANI Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,00182C103,ANIP,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ADUS.O,Addus Homecare Corp,active,35102015,LSEG GICS (current),,006739106,ADUS,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+MAZE.O,"Maze Therapeutics, Inc.",active,35202010,LSEG GICS (current),,578784100,MAZE,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+TRVI.O,"Trevi Therapeutics, Inc.",active,35202010,LSEG GICS (current),,89532M101,TRVI,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+PVLA.O,Palvella Therapeutics Inc,active,35201010,LSEG GICS (current),,697947109,PVLA,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ANAB.O,"AnaptysBio, Inc.",active,35201010,LSEG GICS (current),,032724106,ANAB,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DNLI.O,Denali Therapeutics Inc.,active,35201010,LSEG GICS (current),,24823R105,DNLI,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DNA,"Ginkgo Bioworks Holdings, Inc.",active,35203010,LSEG GICS (current),,37611X209,DNA,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+OMCL.O,Omnicell Inc,active,35101010,LSEG GICS (current),,68213N109,OMCL,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+NUVB.K,Nuvation Bio Inc.,active,35202010,LSEG GICS (current),,67080N101,NUVB,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+PRME.O,"Prime Medicine, Inc.",active,35201010,LSEG GICS (current),,74168J101,PRME,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MD,Pediatrix Medical Group Inc,active,35102015,LSEG GICS (current),,58502B106,MD,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+PGNY.O,"Progyny, Inc.",active,35102030,LSEG GICS (current),,74340E103,PGNY,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+TDOC.K,Teladoc Health Inc,active,35103010,LSEG GICS (current),,87918A105,TDOC,NYSE Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+CNMD.K,Conmed Corp,active,35101010,LSEG GICS (current),,207410101,CNMD,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+PRVA.O,Privia Health Group Inc,active,35102015,LSEG GICS (current),,74276R102,PRVA,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+PLSE.O,"Pulse Biosciences, Inc.",active,35101010,LSEG GICS (current),,74587B101,PLSE,NASDAQ Capital Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+CMPS.O,Compass Pathways PLC,active,35201010,LSEG GICS (current),,20451W101,CMPS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MYGN.O,"Myriad Genetics, Inc.",active,35201010,LSEG GICS (current),,62855J104,MYGN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ETON.O,Eton Pharmaceuticals Inc,active,35202010,LSEG GICS (current),,29772L108,ETON,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+MRVI.O,"Maravai Lifesciences Holdings, Inc.",active,35203010,LSEG GICS (current),,56600D107,MRVI,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+XERS.O,"Xeris Biopharma Holdings, Inc.",active,35202010,LSEG GICS (current),,98422E103,XERS,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+LMAT.O,"LeMaitre Vascular, Inc.",active,35101010,LSEG GICS (current),,525558201,LMAT,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+CLYM.O,Climb Bio Inc,active,35201010,LSEG GICS (current),,28658R106,CLYM,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+HROW.O,"Harrow, Inc.",active,35202010,LSEG GICS (current),,415858109,HROW,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+VIR.O,"Vir Biotechnology, Inc.",active,35201010,LSEG GICS (current),,92764N102,VIR,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+IART.O,Integra LifeSciences Holdings Corporation,active,35101010,LSEG GICS (current),,457985208,IART,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+BLTE.O,"Belite Bio, Inc",active,35202010,LSEG GICS (current),,07782B104,BLTE,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+PRCT.O,PROCEPT BioRobotics Corporation,active,35101010,LSEG GICS (current),,74276L105,PRCT,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+SRZN.O,"Surrozen, Inc.",active,35201010,LSEG GICS (current),,86889P208,SRZN,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GPCR.O,Structure Therapeutics Inc.,active,35202010,LSEG GICS (current),,86366E106,GPCR,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+AGL,"agilon health, inc.",active,35102015,LSEG GICS (current),,00857U206,AGL,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+OMDA.O,"Omada Health, Inc.",active,35102015,LSEG GICS (current),,68170A108,OMDA,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+FDMT.O,4D Molecular Therapeutics Inc,active,35201010,LSEG GICS (current),,35104E100,FDMT,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+KMTS.O,"Kestra Medical Technologies, Ltd.",active,35101010,LSEG GICS (current),,,KMTS,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+CAPR.O,"Capricor Therapeutics, Inc.",active,35201010,LSEG GICS (current),,14070B309,CAPR,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CBLL.O,"CeriBell, Inc.",active,35101010,LSEG GICS (current),,15678C102,CBLL,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+QSI.O,Quantum-Si Inc,active,35203010,LSEG GICS (current),,74765K105,QSI,NASDAQ Global Market Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+TYRA.O,"Tyra Biosciences, Inc.",active,35201010,LSEG GICS (current),,90240B106,TYRA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SVRA.O,Savara Inc.,active,35201010,LSEG GICS (current),,805111101,SVRA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CLOV.O,"Clover Health Investments, Corp.",active,35102030,LSEG GICS (current),,18914F103,CLOV,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Managed Health Care,services,35102030,35102030,yahoo
+OCUL.O,"Ocular Therapeutix, Inc.",active,35202010,LSEG GICS (current),,67576A100,OCUL,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+VOR.O,Vor Biopharma Inc.,active,35201010,LSEG GICS (current),,929033207,VOR,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+IMCR.O,Immunocore Holdings PLC,active,35201010,LSEG GICS (current),,45258D105,IMCR,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SNDA.K,"Sonida Senior Living, Inc.",active,35102020,LSEG GICS (current),,140475203,SNDA,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+BCAX.O,Bicara Therapeutics Inc,active,35201010,LSEG GICS (current),,055477103,BCAX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+KLRA.O,Kailera Therapeutics Inc,active,35201010,LSEG GICS (current),,482931102,KLRA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+COLL.O,"Collegium Pharmaceutical, Inc.",active,35202010,LSEG GICS (current),,19459J104,COLL,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+OMER.O,Omeros Corporation,active,35202010,LSEG GICS (current),,682143102,OMER,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ACRS.O,"Aclaris Therapeutics, Inc.",active,35202010,LSEG GICS (current),,00461U105,ACRS,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+TKNO.O,"Alpha Teknova, Inc.",active,35203010,LSEG GICS (current),,02080L102,TKNO,NASDAQ Global Market Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+COAG.O,Hemab Therapeutics Holdings Inc,active,35201010,LSEG GICS (current),,423494103,COAG,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+TRLV.K,Trulieve Cannabis Corp ( Delaware ),active,35202010,LSEG GICS (current),,89790E106,TRLV,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+VREX.O,Varex Imaging Corporation,active,35101010,LSEG GICS (current),,92214X106,VREX,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+PHAT.O,"Phathom Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,71722W107,PHAT,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+INVA.O,"Innoviva, Inc.",active,35202010,LSEG GICS (current),,45781M101,INVA,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ANNX.O,"Annexon, Inc.",active,35201010,LSEG GICS (current),,03589W102,ANNX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+KURA.O,"Kura Oncology, Inc.",active,35201010,LSEG GICS (current),,50127T109,KURA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GLUE.O,"Monte Rosa Therapeutics, Inc.",active,35201010,LSEG GICS (current),,61225M102,GLUE,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PHVS.O,Pharvaris N.V.,active,35202010,LSEG GICS (current),,,PHVS,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ARDX.O,"Ardelyx, Inc.",active,35201010,LSEG GICS (current),,039697107,ARDX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PNTG.O,"The Pennant Group, Inc.",active,35102015,LSEG GICS (current),,70805E109,PNTG,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+ZBIO.O,"Zenas BioPharma, Inc.",active,35201010,LSEG GICS (current),,98937L105,ZBIO,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AUPH.O,Aurinia Pharmaceuticals Inc.,active,35201010,LSEG GICS (current),,05156V102,AUPH,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ANRO.K,"Alto Neuroscience, Inc.",active,35202010,LSEG GICS (current),,02157Q109,ANRO,NYSE Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+OLMA.O,"Olema Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,68062P106,OLMA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+STAA.O,STAAR Surgical Company,active,35101020,LSEG GICS (current),,852312305,STAA,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+ALLO.O,"Allogene Therapeutics, Inc.",active,35201010,LSEG GICS (current),,019770106,ALLO,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CYRX.O,"Cryoport, Inc.",active,35203010,LSEG GICS (current),,229050307,CYRX,NASDAQ Capital Market Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+GRDN.K,"Guardian Pharmacy Services, Inc.",active,35102015,LSEG GICS (current),,40145W101,GRDN,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+TSHA.O,"Taysha Gene Therapies, Inc.",active,35201010,LSEG GICS (current),,877619106,TSHA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CRVL.O,CorVel Corporation,active,35102015,LSEG GICS (current),,221006109,CRVL,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+SIBN.O,"SI-BONE, Inc.",active,35101010,LSEG GICS (current),,825704109,SIBN,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+TLRY.O,Tilray Brands Inc,active,35202010,LSEG GICS (current),,88688T209,TLRY,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+AVLN.O,Avalyn Pharma Inc,active,35202010,LSEG GICS (current),,05348Y105,AVLN,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+SEPN.O,"Septerna, Inc.",active,35202010,LSEG GICS (current),,81734D104,SEPN,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+AHCO.O,AdaptHealth Corp.,active,35102010,LSEG GICS (current),,00653Q102,AHCO,NASDAQ Capital Market Consolidated,,Health Care Providers & Services,Health Care Distributors,services,35102010,35102010,yahoo
+ALMS.O,Alumis Inc.,active,35202010,LSEG GICS (current),,022307102,ALMS,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+SGMT.O,Sagimet Biosciences Inc.,active,35201010,LSEG GICS (current),,786700104,SGMT,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+USPH.K,US Physical Therapy Inc,active,35102020,LSEG GICS (current),,90337L108,USPH,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+CRVS.O,"Corvus Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,221015100,CRVS,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DMRA.O,Damora Therapeutics Inc,active,35201010,LSEG GICS (current),,,DMRA,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GERN.O,Geron Corporation,active,35201010,LSEG GICS (current),,374163103,GERN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CCCC.O,"C4 Therapeutics, Inc.",active,35201010,LSEG GICS (current),,12529R107,CCCC,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MLAB.O,"Mesa Laboratories, Inc.",active,35203010,LSEG GICS (current),,59064R109,MLAB,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+AORT.K,"Artivion, Inc.",active,35101010,LSEG GICS (current),,228903100,AORT,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+WVE.O,"Wave Life Sciences, Inc.",active,35202010,LSEG GICS (current),,94352A104,WVE,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+CSTL.O,"Castle Biosciences, Inc.",active,35102015,LSEG GICS (current),,14843C105,CSTL,NASDAQ Global Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+IRMD.O,IRADIMED CORPORATION,active,35101010,LSEG GICS (current),,46266A109,IRMD,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+JBIO.O,"Jade Biosciences, Inc.",active,35201010,LSEG GICS (current),,008064206,JBIO,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+IMMX.O,"Immix Biopharma, Inc.",active,35201010,LSEG GICS (current),,45258H106,IMMX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+LBRX.O,LB Pharmaceuticals Inc,active,35202010,LSEG GICS (current),,50180M108,LBRX,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+SCTX.O,Scribe Therapeutics Inc,active,35201010,LSEG GICS (current),,811033109,SCTX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ABUS.O,Arbutus Biopharma Corp,active,35201010,LSEG GICS (current),,03879J100,ABUS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+KIDS.O,OrthoPediatrics Corp,active,35101020,LSEG GICS (current),,68752L100,KIDS,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+MNKD.O,MannKind Corporation,active,35201010,LSEG GICS (current),,56400P706,MNKD,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RCEL.O,AVITA Medical Inc,active,35201010,LSEG GICS (current),,05380C102,RCEL,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AMPH.O,"Amphastar Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,03209R103,AMPH,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ASTH.O,"Astrana Health, Inc.",active,35102015,LSEG GICS (current),,03763A207,ASTH,NASDAQ Capital Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+JANX.O,"Janux Therapeutics, Inc.",active,35201010,LSEG GICS (current),,47103J105,JANX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PHR,"Phreesia, Inc.",active,35103010,LSEG GICS (current),,71944F106,PHR,NYSE Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+CTMX.O,"CytomX Therapeutics, Inc.",active,35201010,LSEG GICS (current),,23284F105,CTMX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+STVN.K,Stevanato Group SpA,active,35203010,LSEG GICS (current),,,STVN,NYSE Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+STLN.O,"Starling Oncology, Inc.",active,35102020,LSEG GICS (current),,68236X100,STLN,NASDAQ Capital Market Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+ACHV.O,"Achieve Life Sciences, Inc.",active,35201010,LSEG GICS (current),,004468500,ACHV,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+NGNE.O,Neurogene Inc.,active,35201010,LSEG GICS (current),,64135M105,NGNE,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CRMD.O,CorMedix Inc.,active,35202010,LSEG GICS (current),,21900C308,CRMD,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+GHRS.O,GH Research PLC,active,35202010,LSEG GICS (current),,,GHRS,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+RIGL.O,"Rigel Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,766559702,RIGL,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CADL.O,Candel Therapeutics Inc,active,35201010,LSEG GICS (current),,137404109,CADL,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AVR.O,Anteris Technologies Global Corp,active,35101010,LSEG GICS (current),,03675P102,AVR,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+BLCO.K,Bausch + Lomb Corp,active,35101020,LSEG GICS (current),,071705107,BLCO,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+OABI.O,OmniAb Inc,active,35203010,LSEG GICS (current),,68218J103,OABI,NASDAQ Global Market Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+RGNX.O,REGENXBIO Inc.,active,35201010,LSEG GICS (current),,75901B107,RGNX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ZVRA.O,"Zevra Therapeutics, Inc.",active,35202010,LSEG GICS (current),,488445206,ZVRA,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+CTEV.K,Claritev Corp,active,35103010,LSEG GICS (current),,62548M209,CTEV,NYSE Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+IMTX.O,Immatics N.V.,active,35201010,LSEG GICS (current),,,IMTX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ALT.O,"Altimmune, Inc.",active,35201010,LSEG GICS (current),,02155H200,ALT,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MNPR.O,Monopar Therapeutics Inc.,active,35201010,LSEG GICS (current),,61023L207,MNPR,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+INMD.O,InMode Ltd.,active,35101010,LSEG GICS (current),,,INMD,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+ANGO.O,"AngioDynamics, Inc.",active,35101010,LSEG GICS (current),,03475V101,ANGO,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+RLMD.O,Relmada Therapeutics Inc,active,35202010,LSEG GICS (current),,75955J402,RLMD,NASDAQ Capital Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+CGEM.O,"Cullinan Therapeutics, Inc.",active,35201010,LSEG GICS (current),,230031106,CGEM,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+FTH.O,"Faeth Therapeutics, Inc",active,35201010,LSEG GICS (current),,81728A207,FTH,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SLDB.O,Solid Biosciences Inc,active,35201010,LSEG GICS (current),,83422E204,SLDB,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BVS.O,Bioventus Inc.,active,35101020,LSEG GICS (current),,09075A108,BVS,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+MDXG.O,"MiMedx Group, Inc.",active,35201010,LSEG GICS (current),,602496101,MDXG,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+FRNM.O,"Freenome, Inc.",active,35201010,LSEG GICS (current),,35661P100,FRNM,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+EVH,"Evolent Health, Inc.",active,35103010,LSEG GICS (current),,30050B101,EVH,NYSE Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+KRSA.O,"Korsana Biosciences, Inc.",active,35201010,LSEG GICS (current),,23255M303,KRSA,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AQST.O,"Aquestive Therapeutics, Inc.",active,35202010,LSEG GICS (current),,03843E104,AQST,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ARCT.O,Arcturus Therapeutics Holdings Inc,active,35201010,LSEG GICS (current),,03969T109,ARCT,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GENB.O,Generate Biomedicines Inc,active,35201010,LSEG GICS (current),,370920100,GENB,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+HSTM.O,"HealthStream, Inc.",active,35103010,LSEG GICS (current),,42222N103,HSTM,NASDAQ Global Select Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+IAM.O,"Iambic Therapeutics, Inc.",active,35201010,LSEG GICS (current),,45076A101,IAM,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PAHC.O,Phibro Animal Health Corp,active,35202010,LSEG GICS (current),,71742Q106,PAHC,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+KARD.O,Kardigan Inc,active,35202010,LSEG GICS (current),,485925101,KARD,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+CTKB.O,"Cytek Biosciences, Inc.",active,35203010,LSEG GICS (current),,23285D109,CTKB,NASDAQ Global Select Consolidated,,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,35203010,35203010,yahoo
+EBS,Emergent BioSolutions Inc.,active,35201010,LSEG GICS (current),,29089Q105,EBS,NYSE Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+MGTX.O,MeiraGTx Holdings PLC,active,35201010,LSEG GICS (current),,,MGTX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+EMBC.O,Embecta Corp.,active,35101020,LSEG GICS (current),,29082K105,EMBC,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+CTNM.O,"Contineum Therapeutics, Inc.",active,35202010,LSEG GICS (current),,21217B100,CTNM,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+SPRY.O,"ARS Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,82835W108,SPRY,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AURA.O,"Aura Biosciences, Inc.",active,35201010,LSEG GICS (current),,05153U107,AURA,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RZLT.O,"Rezolute, Inc.",active,35201010,LSEG GICS (current),,76200L309,RZLT,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SANA.O,"Sana Biotechnology, Inc.",active,35201010,LSEG GICS (current),,799566104,SANA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+STTK.O,Shattuck Labs Inc,active,35201010,LSEG GICS (current),,82024L103,STTK,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+FLGT.O,"Fulgent Genetics, Inc.",active,35102015,LSEG GICS (current),,359664109,FLGT,NASDAQ Global Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+ARVN.O,"Arvinas, Inc.",active,35202010,LSEG GICS (current),,04335A105,ARVN,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+APMD.O,Apnimed Inc,active,35202010,LSEG GICS (current),,03770Y107,APMD,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ALEC.O,"Alector, Inc.",active,35201010,LSEG GICS (current),,014442107,ALEC,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CERS.O,Cerus Corp,active,35101020,LSEG GICS (current),,157085101,CERS,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+OVID.O,Ovid Therapeutics Inc.,active,35201010,LSEG GICS (current),,690469101,OVID,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+INNV.O,InnovAge Holding Corp,active,35102015,LSEG GICS (current),,45784A104,INNV,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+SENS.O,Senseonics Holdings Inc,active,35101010,LSEG GICS (current),,81727U303,SENS,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+EOLS.O,Evolus Inc,active,35202010,LSEG GICS (current),,30052C107,EOLS,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+IRWD.O,"Ironwood Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,46333X108,IRWD,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CTY.O,"City Therapeutics, Inc.",active,35201010,LSEG GICS (current),,178782108,CTY,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GMRS.K,GMR Solutions Inc,active,35102015,LSEG GICS (current),,38013D106,GMRS,NYSE Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+LMRI.O,"Lumexa Imaging Holdings, Inc.",active,35102015,LSEG GICS (current),,550249106,LMRI,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+ATTO.O,Attovia Therapeutics Inc,active,35201010,LSEG GICS (current),,04987L102,ATTO,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+KYTX.O,"Kyverna Therapeutics, Inc.",active,35201010,LSEG GICS (current),,501976104,KYTX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DCTH.O,Delcath Systems Inc,active,35101010,LSEG GICS (current),,24661P807,DCTH,NASDAQ Capital Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+PRTA.O,Prothena Corporation PLC,active,35201010,LSEG GICS (current),,,PRTA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ADRX.O,"ADARx Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,00654F105,ADRX,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AKTS.O,Aktis Oncology Inc,active,35201010,LSEG GICS (current),,01021M104,AKTS,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+IRLA.O,IRulya Therapeutics Inc,active,35201010,LSEG GICS (current),,22053A305,IRLA,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PBYI.O,Puma Biotechnology Inc,active,35201010,LSEG GICS (current),,74587V107,PBYI,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+EDIT.O,"Editas Medicine, Inc.",active,35201010,LSEG GICS (current),,28106W103,EDIT,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PRE.O,Prenetics Global Ltd,active,35102015,LSEG GICS (current),,,PRE,NASDAQ Global Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+OPK.O,"OPKO Health, Inc.",active,35102015,LSEG GICS (current),,68375N103,OPK,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+OBX.O,"Obsidian Therapeutics, Inc",active,35201010,LSEG GICS (current),,67448A106,OBX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ODTX.O,Odyssey Therapeutics Inc,active,35201010,LSEG GICS (current),,67613T104,ODTX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ARDT.K,Ardent Health Inc,active,35102020,LSEG GICS (current),,03980N107,ARDT,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+TECX.O,"Tectonic Therapeutic, Inc.",active,35201010,LSEG GICS (current),,878972108,TECX,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CYH,Community Health Systems Inc,active,35102020,LSEG GICS (current),,203668108,CYH,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+ASMB.O,Assembly Biosciences Inc,active,35201010,LSEG GICS (current),,045396207,ASMB,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GDRX.O,"GoodRx Holdings, Inc.",active,35103010,LSEG GICS (current),,38246G108,GDRX,NASDAQ Global Select Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+TCMD.O,"Tactile Systems Technology, Inc.",active,35101010,LSEG GICS (current),,87357P100,TCMD,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+CBIO.O,"Crescent Biopharma, Inc.",active,35201010,LSEG GICS (current),,,CBIO,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BRVE.O,"Braveheart Bio, Inc.",active,35202010,LSEG GICS (current),,10567X101,BRVE,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ENTA.O,Enanta Pharmaceuticals Inc,active,35201010,LSEG GICS (current),,29251M106,ENTA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SPTX.O,Seaport Therapeutics Inc,active,35202010,LSEG GICS (current),,81221K108,SPTX,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+OFIX.O,Orthofix Medical Inc.,active,35101010,LSEG GICS (current),,68752M108,OFIX,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+NVCT.O,Nuvectis Pharma Inc,active,35201010,LSEG GICS (current),,67080T108,NVCT,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ALVO.O,Alvotech SA,active,35201010,LSEG GICS (current),,,ALVO,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DSGN.O,"Design Therapeutics, Inc.",active,35201010,LSEG GICS (current),,25056L103,DSGN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SRTA.O,"Strata Critical Medical, Inc.",active,35102015,LSEG GICS (current),,092667104,SRTA,NASDAQ Capital Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+SOPH.O,SOPHiA GENETICS SA,active,35103010,LSEG GICS (current),,,SOPH,NASDAQ Global Select Consolidated,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+EIKN.O,"Eikon Therapeutics, Inc.",active,35201010,LSEG GICS (current),,282564103,EIKN,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+LXRX.O,"Lexicon Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,528872302,LXRX,NASDAQ Capital Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+MPLT.O,"MapLight Therapeutics, Inc.",active,35201010,LSEG GICS (current),,56565P103,MPLT,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AUTL.O,Autolus Therapeutics PLC,active,35201010,LSEG GICS (current),,05280R100,AUTL,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+RGC.O,Regencell Bioscience Holdings Ltd,active,35202010,LSEG GICS (current),,,RGC,NASDAQ Capital Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+SGP.O,"SpyGlass Pharma, Inc.",active,35202010,LSEG GICS (current),,85220G109,SGP,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+XFOR.O,"X4 Pharmaceuticals, Inc.",active,35201010,LSEG GICS (current),,98420X202,XFOR,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+LTGO.O,"Latigo Biotherapeutics, Inc.",active,35202010,LSEG GICS (current),,517954103,LTGO,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+MOBI.O,Mobia Medical Inc,active,35101010,LSEG GICS (current),,60705V103,MOBI,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+SGHT.O,"Sight Sciences, Inc.",active,35101010,LSEG GICS (current),,82657M105,SGHT,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+OCS.O,Oculis Holding AG,active,35202010,LSEG GICS (current),,,OCS,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+ANL.O,Adlai Nortye Group Ltd,active,35201010,LSEG GICS (current),,00704R109,ANL,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SMTI.O,Sanara MedTech Inc.,active,35101020,LSEG GICS (current),,79957L100,SMTI,NASDAQ Capital Market Consolidated,,Health Care Equipment & Supplies,Health Care Supplies,medtech,35101020,35101020,yahoo
+OBIO.O,Orchestra Biomed Holdings Inc,active,35101010,LSEG GICS (current),,68572M106,OBIO,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+SI,"Shoulder Innovations, Inc.",active,35101010,LSEG GICS (current),,82537J108,SI,NYSE Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+NRC.O,NRC Health,active,35102015,LSEG GICS (current),,637372202,NRC,NASDAQ Global Select Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+BLSM.O,BlossomHill Therapeutics Inc,active,35202010,LSEG GICS (current),,095130100,BLSM,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+SNDL.O,SNDL Inc,active,35202010,LSEG GICS (current),,83307B101,SNDL,NASDAQ Capital Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+CARL.O,"Carlsmed, Inc.",active,35101010,LSEG GICS (current),,14280C105,CARL,NASDAQ Global Select Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+AUNA.K,Auna SA,active,35102020,LSEG GICS (current),,,AUNA,NYSE Consolidated,,Health Care Providers & Services,Health Care Facilities,services,35102020,35102020,yahoo
+VMD.O,Viemed Healthcare Inc,active,35102015,LSEG GICS (current),,92663R105,VMD,NASDAQ Capital Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+ETRA.O,"Electra Therapeutics, Inc.",active,35201010,LSEG GICS (current),,284825106,ETRA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+PRLD.O,Prelude Therapeutics Incorporated,active,35201010,LSEG GICS (current),,74065P101,PRLD,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+DMAC.O,DiaMedica Therapeutics Inc,active,35201010,LSEG GICS (current),,25253X207,DMAC,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+ENTX.O,Entera Bio Ltd,active,35201010,LSEG GICS (current),,,ENTX,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+BNTC.O,Benitec Biopharma Inc,active,35201010,LSEG GICS (current),,08205P209,BNTC,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AVIR.O,"Atea Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,04683R106,AVIR,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+PROK.O,Prokidney Corp,active,35201010,LSEG GICS (current),,74291D104,PROK,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+INDP.O,Indaptus Therapeutics Inc,active,35201010,LSEG GICS (current),,45339J204,INDP,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+CV.O,CapsoVision Inc,active,35101010,LSEG GICS (current),,140935107,CV,NASDAQ Capital Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+SBC.O,SBC Medical Group Holdings Inc,active,35102015,LSEG GICS (current),,73245B107,SBC,NASDAQ Global Market Consolidated,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+FENC.O,Fennec Pharmaceuticals Inc.,active,35201010,LSEG GICS (current),,31447P100,FENC,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+TTRX.O,Turn Therapeutics Inc,active,35202010,LSEG GICS (current),,90021W105,TTRX,NASDAQ Global Market Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+NPCE.O,"NeuroPace, Inc.",active,35101010,LSEG GICS (current),,641288105,NPCE,NASDAQ Global Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+TRXB.O,"TRex Bio, Inc.",active,35201010,LSEG GICS (current),,89531N100,TRXB,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GYRE.O,"Gyre Therapeutics, Inc.",active,35201010,LSEG GICS (current),,403783103,GYRE,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+GALT.O,Galectin Therapeutics Inc,active,35201010,LSEG GICS (current),,363225202,GALT,NASDAQ Capital Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+YDES.O,YD Bio Ltd,active,35201010,LSEG GICS (current),,,YDES,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AGMB.O,Agomab Therapeutics NV,active,35202010,LSEG GICS (current),,00860C102,AGMB,NASDAQ Global Select Consolidated,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+KMDA.O,Kamada Ltd.,active,35201010,LSEG GICS (current),,,KMDA,NASDAQ Global Select Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+SSII.O,"SS Innovations International, Inc.",active,35101010,LSEG GICS (current),,05453U203,SSII,NASDAQ Capital Market Consolidated,,Health Care Equipment & Supplies,Health Care Equipment,medtech,35101010,35101010,yahoo
+SLBT.O,SL Science Holding Ltd,active,35201010,LSEG GICS (current),,,SLBT,NASDAQ Global Market Consolidated,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AHG.O,Akso Health Group,active,35102010,LSEG GICS (current),,98422P108,AHG,NASDAQ Capital Market Consolidated,,Health Care Providers & Services,Health Care Distributors,services,35102010,35102010,yahoo
+MDRX.PK,Veradigm Inc.,active,35103010,LSEG GICS (current),,01988P108,MDRX,US 'Other OTC' and Grey Market,,Health Care Technology,Health Care Technology,hctech,35103010,35103010,yahoo
+CYDY.PK,Cytodyn Inc,active,35201010,LSEG GICS (current),,23283M101,CYDY,US 'Other OTC' and Grey Market,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+AONC.PK,American Oncology Network Inc,active,35102015,LSEG GICS (current),,028719102,AONC,US 'Other OTC' and Grey Market,,Health Care Providers & Services,Health Care Services,services,35102015,35102015,yahoo
+SLNCF.PK,Silence Therapeutics PLC,active,35201010,LSEG GICS (current),,,SLNCF,US 'Other OTC' and Grey Market,,Biotechnology,Biotechnology,biotech,35201010,35201010,yahoo
+NIKA.PK,"Nika Pharmaceuticals, Inc.",active,35202010,LSEG GICS (current),,151341104,NIKA,US 'Other OTC' and Grey Market,,Pharmaceuticals,Pharmaceuticals,pharma,35202010,35202010,yahoo
+APPX.O^I08,APP Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-09-22,00202H108,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+ABMD.O^L22,ABIOMED Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-12-23,003654100,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+ABII.O^J10,Abraxis BioScience Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2010-10-18,00383Y102,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+XLRN.O^K21,Acceleron Pharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-11-23,00434H108,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ACCD.O^D25,Accolade Ord Shs,delisted,35102015,LSEG GICS (last known),2025-04-09,00437E102,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,Health Care Services,services,,,lseg
+ARXT.O^B08,Adams Resp Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-02-08,00635P107,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+EYE^B09,Advncd Med Opt Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2009-02-27,00763M108,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+AERI.O^K22,Aerie Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-11-22,00771V108,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+AFFX.O^D16,Affymetrix Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-04-01,00826T108,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+Aw^K06,Agilent Technologies Ord Shs When Distributed,delisted,35203010,LSEG GICS (last known),2006-11-01,00846U119,,NYSE Consolidated,Advanced Medical Equipment & Technology,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,,,lseg
+Aw^K14,Agilent Technologies Ord Shs When Distributed,delisted,35203010,LSEG GICS (last known),2014-11-03,00846U127,,NYSE Consolidated,Advanced Medical Equipment & Technology,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,,,lseg
+AGTI.K^E24,Agiliti Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2024-05-07,00848J104,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+AIMT.O^J20,Aimmune Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-10-14,00900T107,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+AIRM.O^D17,Air Methods Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-04-24,009128307,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+AKCA.O^J20,Akcea Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-10-13,00972L107,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+AKRO.O^L25,Akero Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2025-12-10,00973Y108,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+AMRI.O^I17,Albany Molecular Research Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-09-01,012423109,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ALR^J17,Alere Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-10-03,01449J105,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+ALXN.O^G21,Alexion Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-07-22,015351109,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+AGN^C15,Allergan Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-03-17,018490102,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+ALPN.O^E24,Alpine Immune Sciences Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2024-05-21,02083G100,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+AMED.O^H25,Amedisys Ord Shs,delisted,35102015,LSEG GICS (last known),2025-08-15,023436108,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,Health Care Services,services,,,lseg
+AMMD.O^F11,American Medical Systems Holdings Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-06-20,02744M108,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+AGP^L12,AMERIGROUP Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-12-24,03073T102,,NYSE Consolidated,Managed Healthcare,Unclassified,,unclassified,,,lseg
+FOLD.O^D26,Amicus Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2026-04-28,03152W109,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+AMSGB.O^G01,Amsurg Corp Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2001-07-13,03232P207,,NASDAQ Stock Exchange Global Market,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,none (LSEG backfill pending)
+AMSG.O^L16,Amsurg Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-12-02,03232P405,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+AMLN.O^H12,Amylin Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-08-09,032346108,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+ANAC.O^F16,Anacor Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-06-27,032420101,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ADRX.O^K06,Andrx Corp Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2006-11-11,034553107,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+APLS.O^E26,Apellis Pharmaceuticals Ord Shs,delisted,35201010,LSEG GICS (last known),2026-05-15,03753U106,,NASDAQ Global Select Consolidated,Pharmaceuticals,Biotechnology,Biotechnology,biotech,,,lseg
+APHA.O^E21,Aphria Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-05-03,03765K104,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+APGE.O^I26,Apogee Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2026-09-04,03770N101,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ACLX.O^D26,Arcellx Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2026-04-29,03940C100,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ARNA.O^C22,Arena Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-03-14,040047607,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ARIA.O^B17,ARIAD Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-02-17,04033A100,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ARQL.O^A20,ArQule Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-01-17,04269E107,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+ARRY.O^G19,Array BioPharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-07-31,04269X105,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+ARRO.O^J07,Arrow International Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-10-11,042764100,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+ATHN.O^B19,athenahealth Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-02-12,04685W103,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+BOLD.O^A20,Audentes Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-01-16,05070R104,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ASPX.O^E15,Auspex Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-05-06,05211J102,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+AVNR.O^A15,Avanir Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-01-14,05348P401,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+AVNS.K^G26,Avanos Medical Ord Shs,delisted,35101020,LSEG GICS (last known),2026-07-27,05350V106,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,Health Care Supplies,medtech,,,lseg
+AVXS.O^E18,AveXis Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2018-05-16,05366U100,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+RNAM.O^C26,Avidity Biosciences Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2026-03-02,05370A108,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+AXNX.O^K24,Axonics Ord Shs,delisted,35101010,LSEG GICS (last known),2024-11-18,05465P101,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,Health Care Equipment,medtech,,,lseg
+BCR^L17,C R Bard Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-12-29,067383109,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+BRL^L08,Barr Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-12-24,068306109,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+BOL^J07,Bausch & Lomb Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-10-29,071707103,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+BXLT.K^F16,Baxalta Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-06-03,07177M103,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+BEC^F11,Beckman Coulter Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-06-30,075811109,,NYSE Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+BGEN.O^K03,Biogen Inc Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2003-11-13,090597105,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+BMET.O^J07,Biomet Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-10-05,090613100,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+BEAT.O^B21,BioTelemetry Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-02-10,090672106,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+BIVV.O^C18,Bioverativ Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2018-03-09,09075E100,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+BPMC.O^G25,Blueprint Medicines Ord Shs,delisted,35201010,LSEG GICS (last known),2025-07-21,09627Y109,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+CBM^L19,Cambrex Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-12-04,132011107,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+CMD^F21,Cantel Medical Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-06-02,138098108,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+CFN^C15,CareFusion Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-03-17,14170T101,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+CTLT.K^L24,Catalent  Ord Shs,delisted,35202010,LSEG GICS (last known),2024-12-18,148806102,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,Pharmaceuticals,pharma,,,lseg
+CHSI.O^G12,Catalyst Health Solutions Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-07-03,14888B103,,NASDAQ Global Select Consolidated,Managed Healthcare,Unclassified,,unclassified,,,lseg
+CRA.O^E11,Celera Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-05-18,15100E106,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+CELG.O^K19,Celgene Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-11-21,151020104,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+CDEX.O^G05,Celldex Therap Ordinary Shares,delisted,35201010,LSEG GICS (last known),2005-07-20,15115J108,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+CEPH.O^J11,Cephalon Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-10-17,156708109,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+CPHD.O^K16,CEPHEID Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-11-08,15670R107,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+CERN.O^F22,Cerner Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-06-09,156782104,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+CERE.O^H24,Cerevel Therapeutics Holdings Ord Shs,delisted,35201010,LSEG GICS (last known),2024-08-02,15678U128,,NASDAQ Capital Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+CCXI.O^J22,ChemoCentryx Ord Shs,delisted,35201010,LSEG GICS (last known),2022-10-21,16383L106,,NASDAQ Global Select Consolidated,Pharmaceuticals,Biotechnology,Biotechnology,biotech,,,lseg
+KDNY.O^H23,Chinook Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2023-08-14,16961L106,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+CHIR.O^D06,Chiron Corp Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2006-04-20,170040109,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+CDTX.O^A26,Cidara Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2026-01-08,171757206,,NASDAQ Capital Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+COTV.K^H18,Cotiviti Holdings Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2018-08-27,22164K101,,NYSE Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+CVD^B15,Covance Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-02-19,222816100,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+CVET.O^J22,Covetrus Ord Shs,delisted,35102010,LSEG GICS (last known),2022-10-14,22304C100,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Providers & Services,Health Care Distributors,services,,,lseg
+CRNX.O^I26,Crinetics Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2026-09-02,22663K107,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+CBST.O^A15,Cubist Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-01-22,229678107,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+CBAY.O^C24,CymaBay Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2024-03-25,23257D103,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+CYTC.O^L07,CYTYC Corp Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-12-11,232946103,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+DADE.O^L07,Dade Bhd Holding Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-12-14,23342J206,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+DCPH.O^F24,Deciphera Pharmaceuticals Ord Shs,delisted,35201010,LSEG GICS (last known),2024-06-12,24344T101,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+DRNA.O^L21,Dicerna Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-12-29,253031108,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+DPLO.K^B20,Diplomat Pharmacy Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-02-10,25456K101,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+DYAX.O^A16,Dyax Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-01-25,26746E103,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+EQRX.O^K23,EQRx Ord Shs,delisted,35201010,LSEG GICS (last known),2023-11-10,26886C107,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+EVVV.O^G10,ev3 Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2010-07-22,26928A200,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+EIDX.O^A21,Eidos Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-01-27,28249H104,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ETNB.O^J25,89bio Ord Shs,delisted,35201010,LSEG GICS (last known),2025-10-31,282559103,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+EMS^E11,Emergency Medical Services Ord Shs Class A,delisted,,LSEG TRBC mapped to GICS industry,2011-05-26,29100P102,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+ELAB.O^G05,Eon Labs Inc Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2005-07-27,29412E100,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+EVHC.K^L16,Envision Healthcare Holdings Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-12-02,29413U103,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+EVHC.K^J18,Envision Healthcare Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2018-10-11,29414D100,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+EPZM.O^H22,Epizyme Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-08-15,29428V104,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+EXAS.O^C26,Exact Sciences Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2026-03-24,30063P105,,NASDAQ Capital Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+FEIC.O^I16,FEI Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-09-21,30241L109,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+FSH^K06,Fisher Scient Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2006-11-10,338032204,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+FRX^G14,Forest Laboratories Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2014-07-01,345838106,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+FTSV.O^D20,Forty Seven Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-04-08,34983P104,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+FMI.O^H18,Foundation Medicine Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2018-08-01,350465100,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+GPRO.O^H12,Gen Probe Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-08-02,36866T103,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+DNA^C09,Genentech Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2009-03-30,368710406,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+GHDX.O^K19,Genomic Health Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-11-11,37244C101,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+GENZ.O^D11,Genzyme Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-04-11,372917104,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+GBT.O^J22,Global Blood Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-10-06,37890U108,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+GDT^D06,Guidant Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2006-04-24,401698105,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+HCA^K06,HCA Ord Shs,delisted,35102020,LSEG GICS (last known),2006-11-20,404119109,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,Health Care Facilities,services,,,lseg
+HMA^A14,Health Management Associates Ord Shs Class A,delisted,,LSEG TRBC mapped to GICS industry,2014-01-27,421933102,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+HNT^C16,Health Net Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-03-24,42222G108,,NYSE Consolidated,Managed Healthcare,Unclassified,,unclassified,,,lseg
+HRC^L21,Hill Rom Holdings Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-12-13,431475102,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+HOLX.O^D26,Hologic Ord Shs,delisted,35101010,LSEG GICS (last known),2026-04-08,436440101,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Health Care Equipment & Supplies,Health Care Equipment,medtech,,,lseg
+HSP^I15,Hospira Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-09-03,441060100,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+HGSI.O^H12,Human Genome Sciences Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-08-06,444903108,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ICOS.O^B07,Icos Corp Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-02-07,449295104,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+RX^C10,IMS Health Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2010-03-01,449934108,,NYSE Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+IDIX.O^H14,Idenix Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2014-08-06,45166R204,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+IMCL.O^L08,Imclone Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-12-04,45245W109,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+PHGND.O^L02,IMCOR Pharmaceutical Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2002-12-23,45248E502,,NASDAQ Capital Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+BLUD.O^H11,Immucor Ord Shs,delisted,35101020,LSEG GICS (last known),2011-08-22,452526106,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,Health Care Supplies,medtech,,,lseg
+IMGN.O^B24,ImmunoGen Ord Shs,delisted,35201010,LSEG GICS (last known),2024-02-13,45253H101,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+IMMU.O^J20,Immunomedics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-10-26,452907108,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+IMDC.O^C06,Inamed Corp Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2006-03-23,453235103,,NASDAQ Global Market Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+NARI.O^B25,Inari Medical Ord Shs,delisted,35101010,LSEG GICS (last known),2025-02-20,45332Y109,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,Health Care Equipment,medtech,,,lseg
+INHX.O^B12,Inhibitex Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-02-14,45719T103,,NASDAQ Capital Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+ICPT.O^K23,Intercept Pharmaceuticals Ord Shs,delisted,35201010,LSEG GICS (last known),2023-11-09,45845P108,,NASDAQ Global Select Consolidated,Pharmaceuticals,Biotechnology,Biotechnology,biotech,,,lseg
+ITMN.O^I14,InterMune Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2014-09-30,45884X103,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ITCI.O^D25,Intra Cellular Therapies Ord Shs,delisted,35202010,LSEG GICS (last known),2025-04-03,46116X101,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,Pharmaceuticals,pharma,,,lseg
+IVX^B06,Ivax Corp Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2006-02-15,465823102,,NYSE American Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+ISEE.O^G23,IVERIC Bio Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2023-07-12,46583P102,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+JUNO.O^C18,Juno Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2018-03-07,48205A109,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+KRTX.O^C24,Karuna Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2024-03-19,48576A100,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+KCI^K11,Kinetic Concepts Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-11-07,49460W208,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+KG^C11,King Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-03-01,495582108,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+KITE.O^J17,Kite Pharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-10-04,49803L109,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+KOSP.O^L06,Kos Pharmaceut Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2006-12-22,500648100,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+KYPH.O^L07,Kyphon Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-12-11,501577100,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+LHCG.O^B23,LHC Group Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2023-02-23,50187A107,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+LIFE.O^B14,Life Technologies Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2014-02-04,53217V109,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+LPNT.O^K18,Lifepoint Health Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2018-11-19,53219L109,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+LNCR.O^H12,Lincare Holdings Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-08-14,532791100,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+LVGO.O^K20,Livongo Health Ord Shs,delisted,35103010,LSEG GICS (last known),2020-11-02,539183103,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Technology,Health Care Technology,hctech,,,lseg
+LBPH.O^L24,Longboard Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2024-12-03,54300N103,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+LDG^J08,Longs Drug Strs Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-10-31,543162101,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+LOXO.O^B19,Loxo Oncology Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-02-19,548862101,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+MOGN.O^B08,MGI Pharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-02-07,552880106,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MWIV.O^B15,MWI Veterinary Supply Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-02-25,55402X105,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MGL^J02,Magellan Hlth Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2002-10-10,559079108,,NYSE Consolidated,Managed Healthcare,Unclassified,,unclassified,,,lseg
+MGLN.O^A22,Magellan Health Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-01-05,559079207,,NASDAQ Global Select Consolidated,Managed Healthcare,Unclassified,,unclassified,,,lseg
+HCR^L07,Manor Care Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-12-24,564055101,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+MEDX.O^I09,Medarex Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2009-09-11,583916101,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MDCO.O^A20,Medicines Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-01-07,584688105,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MRX^L12,Medicis Pharmaceutical Ord Shs Class A,delisted,,LSEG TRBC mapped to GICS industry,2012-12-11,584690309,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MDVN.O^I16,Medivation Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-09-29,58501N101,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+MNT^A09,Mentor Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2009-01-26,587188103,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+MTSR.O^K25,Metsera Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2025-11-14,59267L107,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+MME^B04,Mid Atlantic Med Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2004-02-11,59523C107,,NYSE Consolidated,Managed Healthcare,Unclassified,,unclassified,,,lseg
+MLNM.O^E08,Millennium Pharm Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-05-27,599902103,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MIL^G10,Millipore Corp Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2010-07-15,601073109,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MRTX.O^A24,Mirati Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2024-01-24,60468T105,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+MNTA.O^J20,Momenta Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-10-02,60877T100,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+MORF.O^H24,Morphic Holding Ord Shs,delisted,35201010,LSEG GICS (last known),2024-08-19,61775R105,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+MYOG.O^K06,Myogen Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2006-11-24,62856E104,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MYOK.O^K20,Myokardia Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-11-18,62857M105,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+NPSP.O^B15,NPS Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-02-24,62936P103,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+NVRO.K^D25,Nevro Ord Shs,delisted,35101010,LSEG GICS (last known),2025-04-03,64157F103,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,Health Care Equipment,medtech,,,lseg
+NRPH.O^D07,New River Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-04-27,648468205,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+NXGN.O^K23,NextGen Healthcare Ord Shs,delisted,35103010,LSEG GICS (last known),2023-11-10,65343C102,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Health Care Technology,Health Care Technology,hctech,,,lseg
+NDZ^H14,Nordion Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2014-08-07,65563C105,,NYSE Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+NUVA.O^I23,NuVasive Ord Shs,delisted,35101010,LSEG GICS (last known),2023-09-05,670704105,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,Health Care Equipment,medtech,,,lseg
+NXTM.O^B19,NxStage Medical Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-02-22,67072V103,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+OSIP.O^F10,OSI Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2010-06-18,671040103,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+OSH^E23,Oak Street Health Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2023-05-02,67181A107,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+ONEM.O^B23,1Life Healthcare Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2023-02-23,68269G107,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+ONXX.O^J13,ONYX Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2013-10-02,683399109,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+PDLI.O^A21,PDL BioPharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-01-07,69329Y104,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+PRAH.O^G21,PRA Health Sciences Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-07-02,69354M108,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+PPD.O^L21,PPD Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-12-09,69355F102,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+PRX^J12,Par Pharmaceutical Companies Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-10-01,69888P106,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+PRXL.O^J17,PAREXEL International Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-10-02,699462107,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+PDCO.O^D25,Patterson Companies Ord Shs,delisted,35102010,LSEG GICS (last known),2025-04-21,703395103,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Providers & Services,Health Care Distributors,services,,,lseg
+PCYC.O^E15,Pharmacyclics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-05-27,716933106,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+PPDI.O^L11,Pharmaceutical Product Development Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-12-06,717124101,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+MCT^K01,Pharmacia Corp Common Stock,delisted,35202010,LSEG GICS (last known),2001-11-30,71713U201,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,Pharmaceuticals,pharma,,,none (LSEG backfill pending)
+VRUS.O^A12,Pharmasset Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-01-18,71715N106,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+PTLA.O^G20,Portola Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-07-06,737010108,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+PINC.O^K25,Premier Ord Shs Class A,delisted,,LSEG TRBC mapped to GICS industry,2025-11-26,74051N102,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+PRNB.O^I20,Principia Biopharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-09-29,74257L108,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+RXDX.O^F23,Prometheus Biosciences Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2023-06-20,74349U108,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+PRVB.O^D23,Provention Bio Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2023-04-28,74374N102,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+QCOR.O^H14,Questcor Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2014-08-15,74835Y101,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+RARX.O^D20,Ra Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-04-03,74933V108,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+RDUS.O^H22,Radius Health Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-08-16,750469207,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+RYZB.O^B24,RayzeBio Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2024-02-27,75525N107,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+RETA.O^I23,Reata Pharmaceuticals Ord Shs Class A,delisted,35202010,LSEG GICS (last known),2023-09-27,75615P103,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,Pharmaceuticals,pharma,,,lseg
+RCPT.O^H15,Receptos Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-08-28,756207106,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+RCI^C06,Renal Care Gp Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2006-03-31,759930100,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+RESP.O^C08,Respironics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-03-24,761230101,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+RCM.O^K24,R1 RCM Ord Shs,delisted,35102015,LSEG GICS (last known),2024-11-20,77634L105,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,Health Care Services,services,,,lseg
+SAGE.O^H25,SAGE Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2025-08-01,78667J108,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+STJ^A17,St Jude Medical Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-01-05,790849103,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+SLXP.O^D15,Salix Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-04-02,795435106,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+SNYt^I04,SANOFI AVENTIS,delisted,35202010,LSEG GICS (last known),2004-09-30,80105N204,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,Pharmaceuticals,pharma,,,lseg
+SNTS.O^A14,Santarus Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2014-01-03,802817304,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+SGP^K09,Schering-Plough Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2009-11-04,806605101,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+SGEN.O^L23,Seagen Ord Shs,delisted,35201010,LSEG GICS (last known),2023-12-15,81181C104,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+SEM^G26,Select Medical Holdings Ord Shs,delisted,35102020,LSEG GICS (last known),2026-07-01,81619Q105,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,Health Care Facilities,services,,,lseg
+SEPR.O^J09,Sepracor Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2009-10-30,817315104,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+SWAV.O^F24,Shockwave Medical Ord Shs,delisted,35101010,LSEG GICS (last known),2024-06-03,82489T104,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,Health Care Equipment,medtech,,,lseg
+SCRI.O^A04,SICOR Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2004-01-22,825846108,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+SGFY.K^C23,Signify Health Ord Shs Class A,delisted,,LSEG TRBC mapped to GICS industry,2023-03-29,82671G100,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+SILK.O^I24,Silk Road Medical Ord Shs,delisted,35101010,LSEG GICS (last known),2024-09-18,82710M100,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,Health Care Equipment,medtech,,,lseg
+SIRO.O^C16,Sirona Dental Systems Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2016-03-01,82966C103,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+SLNO.O^E26,Soleno Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2026-05-19,834203309,,NASDAQ Capital Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+SLGC.O^A24,SomaLogic Ord Shs Class A,delisted,,LSEG TRBC mapped to GICS industry,2024-01-08,83444K105,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ONCE.O^L19,Spark Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-12-18,84652J103,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+SWTX.O^G25,SpringWorks Therapeutics Ord Shs,delisted,35201010,LSEG GICS (last known),2025-07-02,85205L107,,NASDAQ Global Select Consolidated,Pharmaceuticals,Biotechnology,Biotechnology,biotech,,,lseg
+STE^K15,Steris Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-11-03,859152100,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+SCAI.O^C17,Surgical Care Affiliates Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-03-27,86881L106,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+GEVA.O^F15,Synageva BioPharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-06-24,87159A103,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+SYNH.O^I23,Syneos Health Ord Shs Class A,delisted,35203010,LSEG GICS (last known),2023-09-29,87166B102,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Life Sciences Tools & Services,Life Sciences Tools & Services,tools,,,lseg
+THOR.O^A20,Synthorx Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-01-24,87167A103,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+TMH^B17,Team Health Holdings Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-02-07,87817A107,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+TERN.O^E26,Terns Pharmaceuticals Ord Shs,delisted,35202010,LSEG GICS (last known),2026-05-06,880881107,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Pharmaceuticals,Pharmaceuticals,pharma,,,lseg
+TSRO.O^A19,TESARO Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2019-01-23,881569107,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+TVTY.O^F22,Tivity Health Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-06-29,88870R102,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+TBIO.O^I21,Translate Bio Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-09-15,89374L104,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+TRI^G07,Triad Hospitals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2007-07-26,89579K109,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+TPTX.O^H22,Turning Point Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-08-18,90041T108,,NASDAQ Global Select Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+WOOF.O^I17,VCA Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-09-13,918194101,,NASDAQ Global Select Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,lseg
+VWR.O^K17,VWR Corp Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-11-22,91843L103,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+VRX^I10,Valeant Pharmaceuticals International Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2010-09-28,91911X104,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+VAR^D21,Varian Medical Systems Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-04-15,92220P105,,NYSE Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+VMSI.O^B08,Ventana Med System Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2008-02-29,92276H106,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+VIE.O^C21,Viela Bio Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-03-16,926613100,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+VPHM.O^A14,ViroPharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2014-01-27,928241108,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+WCG^A20,Wellcare Healthcare Plans Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-01-24,94946T106,,NYSE Consolidated,Managed Healthcare,Unclassified,,unclassified,,,lseg
+WLP^L04,Wellpoint Health Common Stock,delisted,,LSEG TRBC mapped to GICS industry,2004-12-01,94973H108,,NYSE Consolidated,Healthcare Facilities & Services,Health Care Providers & Services,,services,,,none (LSEG backfill pending)
+WYE^J09,Wyeth Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2009-10-16,983024100,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+YMAB.O^I25,Y mAbs Therapeutics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2025-09-17,984241109,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+ZLTQ.O^E17,Zeltiq Aesthetics Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-05-01,98933Q108,,NASDAQ Global Select Consolidated,Advanced Medical Equipment & Technology,Unclassified,,unclassified,,,lseg
+ZGNX.O^C22,Zogenix Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-03-08,98978L204,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ZSPH.O^L15,ZS Pharma Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-12-18,98979G105,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+ZOLL.O^D12,Zoll Medical Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2012-04-30,989922109,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+CXRX.OQ^F18,ADVANZ PHARMA Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2018-06-08,,,NASDAQ Stock Exchange Global Select Market,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+ACL^D11,Alcon Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2011-04-11,,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+AGN^E20,Allergan Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-05-11,,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+AVDL.O^B26,Avadel Pharmaceuticals Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2026-02-13,,,NASDAQ Global Market Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+BHVN.K^J22,Biohaven Pharmaceutical Holding Company Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-10-04,,,NYSE Consolidated,Biotechnology & Medical Research,Biotechnology,,biotech,,,lseg
+CBPO.O^D21,China Biologic Products Holdings Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2021-04-21,,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+COV^A15,Covidien Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2015-01-27,,,NYSE Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+CVAC.O^A26,Curevac Ord Shs,delisted,35201010,LSEG GICS (last known),2026-01-07,,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+HZNP.O^J23,Horizon Therapeutics Public Ord Shs,delisted,35201010,LSEG GICS (last known),2023-10-09,,,NASDAQ Global Select Consolidated,Pharmaceuticals,Biotechnology,Biotechnology,biotech,,,lseg
+MNK.N^H23,Mallinckrodt Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2023-08-29,,,New York Stock Exchange,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MNK.N^J20,Mallinckrodt Pub Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-10-13,,,New York Stock Exchange,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+MRUS.O^L25,Merus Ord Shs,delisted,35201010,LSEG GICS (last known),2025-12-31,,,NASDAQ Global Market Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+MYOV.K^C23,Myovant Sciences Ord Shs,delisted,35201010,LSEG GICS (last known),2023-03-10,,,NYSE Consolidated,Biotechnology & Medical Research,Biotechnology,Biotechnology,biotech,,,lseg
+OCDX.O^E22,Ortho Clinical Diagnostics Holdings Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2022-05-27,,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg
+PTHN.K^I17,Patheon Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2017-09-05,,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+TARO.K^F24,Taro Pharmaceutical Industries Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2024-06-24,,,NYSE Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+WCRX.O^J13,Warner Chilcott Ord Shs Class A,delisted,,LSEG TRBC mapped to GICS industry,2013-10-01,,,NASDAQ Global Select Consolidated,Pharmaceuticals,Pharmaceuticals,,pharma,,,lseg
+WMGI.O^K20,Wright Medical Group Ord Shs,delisted,,LSEG TRBC mapped to GICS industry,2020-11-12,,,NASDAQ Global Select Consolidated,"Medical Equipment, Supplies & Distribution",Health Care Equipment & Supplies,,medtech,,,lseg

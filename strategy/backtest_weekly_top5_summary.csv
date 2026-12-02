@@ -1,0 +1,15 @@
+,Train 2002-2018,Test 2019-Sep 2026,Full
+gross ann. return %,2.3515,8.8974,4.3985
+gross ann. vol %,14.9335,23.7641,18.1614
+gross Sharpe,0.1575,0.3744,0.2422
+gross max DD %,-48.3757,-56.1398,-56.1398
+net ann. return %,-4.7066,1.3023,-2.8275
+net ann. vol %,14.9627,23.8182,18.1998
+net Sharpe,-0.3146,0.0547,-0.1554
+net max DD %,-102.2222,-80.4419,-131.0691
+costs %/yr,7.0581,7.5951,7.226
+one-way turnover per rebalance (x long notional),0.9319,0.9926,0.9511
+avg pairs per side,4.0409,4.1961,4.0895
+net FF5 alpha %/yr,-5.2106,0.5254,-3.6502
+alpha t (NW),-1.4082,0.0695,-1.052
+beta Mkt-RF,0.0697,0.0781,0.0783

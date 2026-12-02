@@ -1,0 +1,85 @@
+{
+ "dataset": "french/apxj_ff5_m",
+ "updated": "2026-10-28T21:49:59+00:00",
+ "rows": 435,
+ "series": {
+  "Mkt-RF": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Asia_Pacific_ex_Japan_5_Factors_CSV.zip:Mkt-RF",
+   "fields": [
+    "Mkt-RF"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_5_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T21:49:59+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  },
+  "SMB": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Asia_Pacific_ex_Japan_5_Factors_CSV.zip:SMB",
+   "fields": [
+    "SMB"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_5_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T21:49:59+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  },
+  "HML": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Asia_Pacific_ex_Japan_5_Factors_CSV.zip:HML",
+   "fields": [
+    "HML"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_5_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T21:49:59+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  },
+  "RMW": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Asia_Pacific_ex_Japan_5_Factors_CSV.zip:RMW",
+   "fields": [
+    "RMW"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_5_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T21:49:59+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  },
+  "CMA": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Asia_Pacific_ex_Japan_5_Factors_CSV.zip:CMA",
+   "fields": [
+    "CMA"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_5_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T21:49:59+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  },
+  "RF": {
+   "source": "Kenneth R. French Data Library",
+   "id": "Asia_Pacific_ex_Japan_5_Factors_CSV.zip:RF",
+   "fields": [
+    "RF"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_5_Factors_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T21:49:59+00:00",
+   "first": "1990-07-31",
+   "last": "2026-09-30",
+   "rows": 435
+  }
+ }
+}

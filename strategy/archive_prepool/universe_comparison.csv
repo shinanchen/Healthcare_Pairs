@@ -1,0 +1,9 @@
+universe,rule,period,gross_ret,gross_sharpe,net_ret,net_sharpe,vol,costs,turnover,alpha_t
+All 6 GICS industries,Ranking,Train,1.967,0.133,-5.101,-0.343,14.854,7.069,48.591,-1.506
+All 6 GICS industries,Ranking,Test,5.732,0.231,-1.78,-0.072,24.84,7.512,51.699,-0.337
+All 6 GICS industries,Threshold,Train,0.337,0.063,-1.382,-0.256,5.391,1.719,11.855,-1.075
+All 6 GICS industries,Threshold,Test,2.44,0.302,0.453,0.056,8.074,1.986,13.726,0.067
+4 ETF buckets,Ranking,Train,2.844,0.195,-3.978,-0.272,14.603,6.822,46.848,-1.24
+4 ETF buckets,Ranking,Test,10.978,0.405,3.337,0.123,27.146,7.64,52.633,0.301
+4 ETF buckets,Threshold,Train,0.895,0.175,-0.734,-0.143,5.129,1.629,11.228,-0.693
+4 ETF buckets,Threshold,Test,0.853,0.103,-1.099,-0.133,8.243,1.952,13.498,-0.536

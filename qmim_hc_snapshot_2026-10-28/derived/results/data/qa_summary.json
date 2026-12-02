@@ -1,0 +1,47 @@
+{
+ "n_securities": 759,
+ "with_daily_prices": 756,
+ "delisted_without_prices": 3,
+ "median_pct_missing_in_life": 1.61,
+ "ids_gt_2pct_missing": 345,
+ "stale_runs_ge5": 1781,
+ "ids_with_stale_runs": 135,
+ "outliers": 2433,
+ "outliers_abs_gt_50pct": 1191,
+ "splits_checked": 259,
+ "splits_looking_unadjusted": 2,
+ "dividends_checked": 5387,
+ "dividend_median_abs_err_bp": 0.20493298018431447,
+ "dividend_p95_abs_err_bp": 1.7635420191839597,
+ "lseg_vs_yahoo_daily": [
+  {
+   "id": "JNJ.N",
+   "n": 6151,
+   "corr": 0.99975,
+   "mad_bp": 0.2,
+   "p99_bp": 3.5
+  },
+  {
+   "id": "MDT.N",
+   "n": 6151,
+   "corr": 0.99987,
+   "mad_bp": 0.15,
+   "p99_bp": 1.9
+  }
+ ],
+ "rates_cross_check": {
+  "dq_usd_sofr vs router_usd.sofr": {
+   "n": 2137,
+   "mae_bp": 0.0,
+   "p95_bp": 0.0,
+   "mean_bp": 0.0
+  },
+  "dq_usd_gc_repo_on vs router_usd.sofr": {
+   "n": 2139,
+   "mae_bp": 4.57,
+   "p95_bp": 9.0,
+   "mean_bp": 4.34
+  }
+ },
+ "gics_pit_check": "LSEG GICS with SDate 2008-12-31 / 2016-12-30 identical to current for all active names (SDate appears ignored): no point-in-time GICS history from this source"
+}

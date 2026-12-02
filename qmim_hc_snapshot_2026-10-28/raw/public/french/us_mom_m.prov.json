@@ -1,0 +1,20 @@
+{
+ "dataset": "french/us_mom_m",
+ "updated": "2026-10-28T19:59:45+00:00",
+ "rows": 1197,
+ "series": {
+  "Mom": {
+   "source": "Kenneth R. French Data Library",
+   "id": "F-F_Momentum_Factor_CSV.zip:Mom",
+   "fields": [
+    "Mom"
+   ],
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip",
+   "units": "decimal monthly return",
+   "pulled_at": "2026-10-28T19:59:45+00:00",
+   "first": "1927-01-31",
+   "last": "2026-09-30",
+   "rows": 1197
+  }
+ }
+}

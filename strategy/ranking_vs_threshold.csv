@@ -1,0 +1,5 @@
+rule,period,gross_ret_pct,gross_vol_pct,gross_sharpe,gross_maxdd_pct,net_ret_pct,net_vol_pct,net_sharpe,net_maxdd_pct,costs_pct_yr,turnover_x_per_yr,avg_gross_exposure,breakeven_bp,net_alpha_pct,alpha_t
+Ranking,Train 2002-2018,2.351,14.934,0.157,-48.376,-4.707,14.963,-0.315,-102.222,7.058,48.517,2.0,4.847,-5.211,-1.408
+Ranking,Test 2019-2026,8.897,23.764,0.374,-56.14,1.302,23.818,0.055,-80.442,7.595,52.291,2.0,17.015,0.525,0.069
+Threshold,Train 2002-2018,0.299,5.386,0.055,-23.419,-1.421,5.395,-0.263,-37.211,1.719,11.854,0.398,2.52,-1.474,-1.098
+Threshold,Test 2019-2026,2.739,8.062,0.34,-16.94,0.753,8.062,0.093,-21.853,1.986,13.724,0.431,19.961,0.48,0.189

@@ -1,0 +1,7 @@
+"section","status","delivered","remaining_gap","confidence"
+"A9","PARTIAL","Named addition announcements only; one source conflict quarantined","Complete additions/deletions; event-date GICS; implemented membership history","Low"
+"A10","PARTIAL","Historical ordinary net-USD factsheet; separate benchmark reproductions","Current and original prior year-end holdings/volatility factsheets","Medium"
+"A11","PARTIAL","Issuer product terms and dated listings; annual tracking gaps","Latest KID/factsheet; exact current benchmark; TD/TE; fund lending applicability","Medium"
+"A12","PARTIAL","Historical CME product confirmation; FSTH code; fund-reported expiry","Multipliers; tick rules; exchange calendar; ADV; OI; basis","Low"
+"A13","PARTIAL","Selected company events and patent/LOE registers; four primary MA notices","Verified top40 completeness; full2023onward events; original third IRA release","Medium"
+"A14","PARTIAL","Original strategy/vendor observations plus separate secondary reports","Original major-desk healthcare exposure levels; borrow fees","Low"

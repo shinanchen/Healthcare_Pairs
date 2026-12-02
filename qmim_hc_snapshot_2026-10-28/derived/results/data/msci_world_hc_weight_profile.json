@@ -1,0 +1,18 @@
+{
+ "MIWO0HC00NUS_2015-12-31": {
+  "n": 127,
+  "sum_pct": 100.0,
+  "max_pct": 6.51,
+  "top10_pct": 37.68,
+  "n_below_0.1pct": 18,
+  "hhi": 0.0231
+ },
+ "dMIWO0HC00NUS_now": {
+  "n": 114,
+  "sum_pct": 101.27,
+  "max_pct": 11.59,
+  "top10_pct": 48.39,
+  "n_below_0.1pct": 13,
+  "hhi": 0.0353
+ }
+}

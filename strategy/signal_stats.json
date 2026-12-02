@@ -1,0 +1,73 @@
+{
+ "funnel_avg_per_batch": {
+  "cand": {
+   "test": 4010.0,
+   "train": 1004.0
+  },
+  "usable": {
+   "test": 3636.0,
+   "train": 868.0
+  },
+  "hl": {
+   "test": 2500.0,
+   "train": 630.0
+  },
+  "hl_adf": {
+   "test": 232.0,
+   "train": 61.0
+  },
+  "sel": {
+   "test": 20.0,
+   "train": 18.0
+  }
+ },
+ "share_usable_with_hl_5_63": {
+  "test": 0.688,
+  "train": 0.726
+ },
+ "share_usable_passing_all": {
+  "test": 0.064,
+  "train": 0.07
+ },
+ "share_hl_ok_passing_adf": {
+  "test": 0.093,
+  "train": 0.096
+ },
+ "usable_median_half_life": {
+  "test": 39.3,
+  "train": 35.7
+ },
+ "selected_half_life_q": {
+  "0.25": 7.2,
+  "0.5": 8.8,
+  "0.75": 11.1
+ },
+ "selected_adf_p_median": 0.0042219166045368,
+ "selected_adf_stat_median": -3.69,
+ "selected_industry_share": {
+  "Health Care Equipment & Supplies": 0.27,
+  "Health Care Providers & Services": 0.266,
+  "Biotechnology": 0.215,
+  "Pharmaceuticals": 0.158,
+  "Life Sciences Tools & Services": 0.09
+ },
+ "n_selected_total": 943,
+ "n_batches": 50,
+ "entry_abs_z_q": {
+  "0.1": 0.25,
+  "0.25": 0.56,
+  "0.5": 0.95,
+  "0.75": 1.42,
+  "0.9": 1.9
+ },
+ "share_entries_abs_z_ge_2": 0.082,
+ "share_entries_abs_z_lt_1": 0.524,
+ "holding_weeks_q": {
+  "0.25": 1.0,
+  "0.5": 2.0,
+  "0.75": 5.0
+ },
+ "holding_weeks_mean": 4.26,
+ "n_stints": 2531,
+ "avg_abs_z_last_week_in_book": 1.31
+}

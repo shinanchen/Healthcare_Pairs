@@ -1,0 +1,18 @@
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+
+# Licensed vendor data: do not redistribute (see qmim_hc_snapshot_*/raw/README.md)
+qmim_hc_snapshot_*/raw/gs/
+qmim_hc_snapshot_*/raw/lseg/
+qmim_hc_snapshot_*/raw/jpm/
+
+# Large regenerable spread panels (over GitHub's 100 MB limit); rebuild with strategy/build/step2_spreads.py
+spreads.parquet
+
+# Local reproduction output
+qmim_hc_snapshot_*/outputs/

@@ -1,0 +1,23 @@
+# QMIM HC pairs - project environment (.venv), CPython 3.12.16 arm64 (python-build-standalone 20261026)
+# Starter stack pinned exactly; full transitive pins in requirements-lock.txt.
+# Extensions later only (not installed): pykalman, pyfolio-reloaded, quantstats.
+# Not core deps: vectorbt (Commons Clause), backtrader (GPL-3, stale), ArbitrageLab, unlicensed repos;
+# zipline-reloaded / pyfolio-reloaded exclude pandas 3 - keep pandas pinned at 2.3.x if added.
+pandas==2.3.3
+numpy==2.3.5
+pyarrow==26.0.0
+statsmodels==0.15.0
+scipy==1.18.1
+scikit-learn==1.9.1
+cvxpy==1.9.3
+bt==1.4.1
+ffn==1.4.1
+empyrical-reloaded==0.7.1
+pandas-datareader==0.11.1
+edgartools==5.62.1
+matplotlib==3.11.2
+PyYAML==6.0.3
+requests==2.34.2
+yfinance==1.7.0
+openpyxl==3.1.5
+pytest==9.2.0

@@ -1,0 +1,14 @@
+{
+ "dq_usd_sofr vs router_usd.sofr": {
+  "n": 2137,
+  "mae_bp": 0.0,
+  "p95_bp": 0.0,
+  "mean_bp": 0.0
+ },
+ "dq_usd_gc_repo_on vs router_usd.sofr": {
+  "n": 2139,
+  "mae_bp": 4.57,
+  "p95_bp": 9.0,
+  "mean_bp": 4.34
+ }
+}
