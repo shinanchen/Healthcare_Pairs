@@ -1,0 +1,30 @@
+{
+  "calendar_rows": 6726,
+  "stock_columns": 756,
+  "mapped_yahoo_columns": 498,
+  "original_missing_cells": 2974490,
+  "repaired_cells": 27837,
+  "repaired_sessions": 91,
+  "remaining_missing_cells": 2946653,
+  "observed_cells_changed": 0,
+  "first_repaired_date": "2010-11-26",
+  "last_repaired_date": "2026-09-08",
+  "max_repaired_cells_per_session": 493,
+  "repaired_cells_with_previous_raw_return_missing": 3,
+  "minimum_repaired_return": -0.799999992052714,
+  "maximum_repaired_return": 3.9438204113363486,
+  "return_formula": "adjusted_close(current FF5 session) / adjusted_close(previous FF5 session) - 1",
+  "units": "decimal total returns inferred from source dividend/split-adjusted close",
+  "future_conditions": false,
+  "price_imputation": false,
+  "return_size_cutoff": null,
+  "development": {
+    "repaired_cells": 8844,
+    "repaired_sessions": 44
+  },
+  "followup": {
+    "repaired_cells": 18993,
+    "repaired_sessions": 47
+  },
+  "repaired_cells_with_observed_native_predecessor_close": 0
+}

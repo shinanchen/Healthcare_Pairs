@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-03T01:16:33.705194+00:00",
+  "config_sha256": "f29c598598e8dc7bde2a29a569f57e8ad2cab880b5398cd1dfa7cf4cae06c9da",
+  "input_manifest_sha256": "9813c2b96b53c80c936b92181d6dba728d8d1d1f9ac1dba546a7cb86d88066e8",
+  "factor_code_sha256": "c4d32f0642a791513bac5e68eac3f7cad4f11c5e4aaf8076e174d5836092286c",
+  "FF5_sha256": "ab7301525d1c2e6095cb546f289ecbba01eea91a425043f7536e2f9653d15945",
+  "FF7_sha256": "d9ba3fcd97fd4480c51d1970f8c7ee7e0adcdd82982aad8d2790e924ed7b6849",
+  "source_calendar_correction": true,
+  "correction_freeze_sha256": "4cab445bc72669f147192014e8bf1bf3fd59c4a617dfb31a55d7373a708749ee",
+  "actual_return_input_sha256": "193314b3e9ba519aa7f7dcb081d324666d6dda9c5493b664617dd4d72a5ae605",
+  "actual_return_input_path": "results/calendar_corrected/returns_repaired.parquet"
+}

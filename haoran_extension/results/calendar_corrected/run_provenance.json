@@ -1,0 +1,36 @@
+{
+  "completed_utc": "2026-12-03T01:18:05.374212+00:00",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "config_sha256": "f29c598598e8dc7bde2a29a569f57e8ad2cab880b5398cd1dfa7cf4cae06c9da",
+  "input_manifest_sha256": "9813c2b96b53c80c936b92181d6dba728d8d1d1f9ac1dba546a7cb86d88066e8",
+  "code_sha256": {
+    "src/backtest.py": "d1f60be3d2bffb9e93ea6027c8f0b48dbd6da517bad5e24ffbfb7af94c93bb84",
+    "src/evaluation.py": "6e64fb6c814c373bdf579021fe9645bb881bdf77b3a60fdfb86455bb738937bd",
+    "src/factor_model.py": "c4d32f0642a791513bac5e68eac3f7cad4f11c5e4aaf8076e174d5836092286c",
+    "src/figures.py": "e46eec6249b99e3ba2515bdaa7d3baa64d29b35e52df18ea6a3138ccbecc3116"
+  },
+  "books": [
+    "buffer_FF5_unit",
+    "buffer_FF7_unit",
+    "threshold_FF5_unit",
+    "threshold_FF7_unit",
+    "buffer_FF5_risk63",
+    "buffer_FF7_risk63",
+    "buffer_FF5_delay_two_closes",
+    "buffer_FF7_delay_two_closes",
+    "buffer_FF5_double_half_spread",
+    "buffer_FF7_double_half_spread",
+    "buffer_FF5_hard_borrow",
+    "buffer_FF7_hard_borrow",
+    "buffer_FF5_combined",
+    "buffer_FF7_combined"
+  ],
+  "source_calendar_correction": true,
+  "correction_freeze_sha256": "4cab445bc72669f147192014e8bf1bf3fd59c4a617dfb31a55d7373a708749ee",
+  "actual_return_input_sha256": "193314b3e9ba519aa7f7dcb081d324666d6dda9c5493b664617dd4d72a5ae605",
+  "actual_return_input_path": "results/calendar_corrected/returns_repaired.parquet",
+  "runner_sha256": "b5e7f9a36d4f7822e8d7fb296409b8645a0edf232039459c58034c1064e84ce8",
+  "correction_runner_sha256": "14bc8629cae16bcd0e77f7a39c6dbbdc8deb5a0793712fb41917dae1b4cbb0c7"
+}

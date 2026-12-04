@@ -1,0 +1,115 @@
+{
+  "factor_inputs": {
+    "input_units": "decimal",
+    "internal_units": "decimal daily total/excess returns as defined per column",
+    "mapping": {
+      "pharma": "Drugs",
+      "biotech": "Drugs",
+      "medtech": "MedEq",
+      "tools": "MedEq",
+      "services": "Hlth",
+      "hctech": "Hlth"
+    },
+    "unmapped_ids": [
+      "AFFX.O^D16",
+      "AGP^L12",
+      "ATHN.O^B19",
+      "BEC^F11",
+      "CHSI.O^G12",
+      "CPHD.O^K16",
+      "CERN.O^F22",
+      "COTV.K^H18",
+      "CYTC.O^L07",
+      "EVVV.O^G10",
+      "FEIC.O^I16",
+      "GPRO.O^H12",
+      "HNT^C16",
+      "MGL^J02",
+      "MGLN.O^A22",
+      "MDVN.O^I16",
+      "MME^B04",
+      "NDZ^H14",
+      "PDLI.O^A21",
+      "PINC.O^K25",
+      "RESP.O^C08",
+      "SIRO.O^C16",
+      "VAR^D21",
+      "WCG^A20",
+      "ZLTQ.O^E17"
+    ],
+    "proxy_caveat": "French industry portfolios are not point-in-time GICS portfolios.",
+    "factor_rows": 6726,
+    "missing_extended_rows_by_proxy": {
+      "Drugs": 0,
+      "MedEq": 0,
+      "Hlth": 0
+    }
+  },
+  "mapped_stock_count": 731,
+  "unmapped_return_ids": [
+    "AFFX.O^D16",
+    "AGP^L12",
+    "ATHN.O^B19",
+    "BEC^F11",
+    "CERN.O^F22",
+    "CHSI.O^G12",
+    "COTV.K^H18",
+    "CPHD.O^K16",
+    "CYTC.O^L07",
+    "EVVV.O^G10",
+    "FEIC.O^I16",
+    "GPRO.O^H12",
+    "HNT^C16",
+    "MDVN.O^I16",
+    "MGLN.O^A22",
+    "MGL^J02",
+    "MME^B04",
+    "NDZ^H14",
+    "PDLI.O^A21",
+    "PINC.O^K25",
+    "RESP.O^C08",
+    "SIRO.O^C16",
+    "VAR^D21",
+    "WCG^A20",
+    "ZLTQ.O^E17"
+  ],
+  "dates": {
+    "first": "2000-01-03",
+    "last": "2026-09-30",
+    "count": 6726
+  },
+  "common_observed_cells": 2064427,
+  "config": {
+    "window": 252,
+    "min_periods": 126,
+    "base_shrink": 0.3,
+    "extra_shrink": 0.3,
+    "max_condition_number": 10000000000.0,
+    "require_full_clock_window": true
+  },
+  "alpha_subtracted": false,
+  "eligibility_used": "at beta estimation date, then beta and shrink target lagged one session",
+  "arm_diagnostics": {
+    "baseline": {
+      "candidate_windows": 1991540,
+      "valid_windows": 1991540,
+      "singular_windows": 0,
+      "base_empty_pool_dates": 499,
+      "residual_cells_before_matching": 1962188,
+      "residual_cells_after_matching": 1962188
+    },
+    "extension": {
+      "candidate_windows": 1991540,
+      "valid_windows": 1991540,
+      "singular_windows": 0,
+      "base_empty_pool_dates": 499,
+      "extra_Drugs_empty_pool_dates": 499,
+      "extra_MedEq_empty_pool_dates": 499,
+      "extra_Hlth_empty_pool_dates": 499,
+      "residual_cells_before_matching": 1962188,
+      "residual_cells_after_matching": 1962188
+    }
+  },
+  "matched_valid_cells": 1962188,
+  "matched_nan_masks_equal": true
+}

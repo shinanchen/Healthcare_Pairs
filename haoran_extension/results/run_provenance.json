@@ -1,0 +1,29 @@
+{
+  "completed_utc": "2026-12-03T01:04:18.831925+00:00",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "config_sha256": "f29c598598e8dc7bde2a29a569f57e8ad2cab880b5398cd1dfa7cf4cae06c9da",
+  "input_manifest_sha256": "9813c2b96b53c80c936b92181d6dba728d8d1d1f9ac1dba546a7cb86d88066e8",
+  "code_sha256": {
+    "src/backtest.py": "d1f60be3d2bffb9e93ea6027c8f0b48dbd6da517bad5e24ffbfb7af94c93bb84",
+    "src/evaluation.py": "6e64fb6c814c373bdf579021fe9645bb881bdf77b3a60fdfb86455bb738937bd",
+    "src/factor_model.py": "c4d32f0642a791513bac5e68eac3f7cad4f11c5e4aaf8076e174d5836092286c"
+  },
+  "books": [
+    "buffer_FF5_unit",
+    "buffer_FF7_unit",
+    "threshold_FF5_unit",
+    "threshold_FF7_unit",
+    "buffer_FF5_risk63",
+    "buffer_FF7_risk63",
+    "buffer_FF5_delay_two_closes",
+    "buffer_FF7_delay_two_closes",
+    "buffer_FF5_double_half_spread",
+    "buffer_FF7_double_half_spread",
+    "buffer_FF5_hard_borrow",
+    "buffer_FF7_hard_borrow",
+    "buffer_FF5_combined",
+    "buffer_FF7_combined"
+  ]
+}
