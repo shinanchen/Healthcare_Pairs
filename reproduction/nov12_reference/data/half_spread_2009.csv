@@ -1,0 +1,12 @@
+hc_group,size,year,median_half_spread_bp,stocks
+biotech,large,2009,2.415148079951666,4
+biotech,small_mid,2009,4.597231445063258,3
+hctech,small_mid,2009,4.90436488474732,1
+medtech,large,2009,3.7990974408933553,8
+medtech,small_mid,2009,4.832346862483915,10
+pharma,large,2009,4.647744106062309,7
+pharma,small_mid,2009,5.484499397053366,2
+services,large,2009,4.17778478503274,7
+services,small_mid,2009,5.433396390843084,13
+tools,large,2009,4.385965755995166,3
+tools,small_mid,2009,5.08285609383603,7

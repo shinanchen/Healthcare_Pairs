@@ -1,0 +1,13 @@
+formation_date,2009-12-31
+formation_window,2009-01-02 .. 2009-12-31
+trading_window,2010-01-04 .. 2010-06-30
+eligible_core_names,80
+eligible_by_group,"{'services': 20, 'pharma': 19, 'medtech': 19, 'biotech': 12, 'tools': 9, 'hctech': 1}"
+candidate_pairs,634
+passing_filters,64
+selected,20
+selected_by_group,"{'pharma': 8, 'medtech': 7, 'services': 2, 'biotech': 2, 'tools': 1}"
+distinct_stocks,28
+weekly_decisions,26
+one_way_cost_bp_median,29.0
+half_spread_source,larger of GS TREOD measured spread and grid floor
