@@ -1,0 +1,522 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "corrected output count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_combined/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_combined/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_combined/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_combined/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_delay_two_closes/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_delay_two_closes/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_delay_two_closes/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_delay_two_closes/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_double_half_spread/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_double_half_spread/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_double_half_spread/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_double_half_spread/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_hard_borrow/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_hard_borrow/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_hard_borrow/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_hard_borrow/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_risk63/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_risk63/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_risk63/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_risk63/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_unit/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_unit/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_unit/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_unit/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_combined/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_combined/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_combined/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_combined/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_delay_two_closes/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_delay_two_closes/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_delay_two_closes/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_delay_two_closes/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_double_half_spread/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_double_half_spread/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_double_half_spread/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_double_half_spread/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_hard_borrow/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_hard_borrow/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_hard_borrow/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_hard_borrow/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_risk63/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_risk63/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_risk63/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_risk63/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_unit/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_unit/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_unit/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_unit/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF5_unit/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF5_unit/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF5_unit/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF5_unit/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF7_unit/development count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF7_unit/development net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF7_unit/followup count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF7_unit/followup net statistics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_combined daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_delay_two_closes daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_double_half_spread daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_hard_borrow daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_risk63 daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_unit daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_combined daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_delay_two_closes daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_double_half_spread daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_hard_borrow daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_risk63 daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_unit daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF5_unit daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "threshold_FF7_unit daily accounting",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "followup date match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "followup horizon",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paired mean from daily ledger",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "PPT headline rounding",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paired interval contains zero",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "raw sign reversal",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_unit PPT mean",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_unit PPT mean",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_double_half_spread PPT mean",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_double_half_spread PPT mean",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF5_combined PPT mean",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "buffer_FF7_combined PPT mean",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FF7 biotech contribution",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FF5 contribution sum",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FF7 contribution sum",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "731 columns",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "matched residual masks",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "valid cells",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "repair original calendar/columns",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "all observed returns preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "repair mask equals added cells",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "repair counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "three report hashes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "run actual repaired hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "run code hashes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "pre_results_freeze.json frozen entries",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "calendar_repair_freeze.json frozen entries",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "corrected run references the calendar freeze",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "fresh_checks": "Read-only saved-output reconciliation; no factor fit, backtest, or bootstrap rerun",
+  "summary_rows_checked": 28,
+  "daily_books_checked": 14,
+  "max_annual_net_mean_error": 9.8879238130678e-17,
+  "max_annual_net_vol_error": 8.326672684688674e-17,
+  "max_daily_accounting_error": 9.020562075079397e-16,
+  "followup_net_means_percent": {
+    "FF5": 3.0610354950282748,
+    "FF7": 8.095335513787662
+  },
+  "followup_paired_delta_pp": 5.0343000187593825,
+  "paired_95ci_pp": [
+    -5.95714108755169,
+    15.96988094443346
+  ],
+  "raw_paired_delta_pp": -5.58042459238395,
+  "biotech_ff7_contribution_pp": 6.09045335735499,
+  "frozen_entries_checked": {
+    "pre_results_freeze.json": 15,
+    "calendar_repair_freeze.json": 25
+  },
+  "archived_test_status": "tests_final.txt records 35 passed; tests_data_repair.txt records 5 passed before amendment freeze; this utility does not rerun the test suite"
+}

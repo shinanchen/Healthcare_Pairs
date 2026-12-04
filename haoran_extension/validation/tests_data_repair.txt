@@ -1,0 +1,5 @@
+Focused source-calendar repair tests, executed before correction freeze.
+Command: .venv/bin/python -m pytest -q tests/test_data_repair.py
+Observed result: 5 passed, 1 warning in 0.64s.
+Warning: runtime anyio pytest plugin references a pytest alias scheduled for
+removal; this does not affect the repair tests or their results.

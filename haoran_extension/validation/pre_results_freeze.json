@@ -1,0 +1,23 @@
+{
+  "freeze_utc": "2026-12-03T00:59:45.464787+00:00",
+  "stage": "Before real residual estimation or new performance calculation",
+  "configuration_locked": true,
+  "historical_results_already_seen": true,
+  "sha256": {
+    "config.json": "f29c598598e8dc7bde2a29a569f57e8ad2cab880b5398cd1dfa7cf4cae06c9da",
+    "docs/EXPERIMENT_PROTOCOL.md": "c60a07053731be0a191c73f2921e8d7677c9b9638beb312e80c7840c2dad7f49",
+    "prepare_inputs.py": "81fff68207ea6d12ea2183e3a5d48c83c0f8084364020fdc44f455a73d07513e",
+    "src/factor_model.py": "c4d32f0642a791513bac5e68eac3f7cad4f11c5e4aaf8076e174d5836092286c",
+    "src/backtest.py": "d1f60be3d2bffb9e93ea6027c8f0b48dbd6da517bad5e24ffbfb7af94c93bb84",
+    "inputs/manifest.json": "9813c2b96b53c80c936b92181d6dba728d8d1d1f9ac1dba546a7cb86d88066e8",
+    "inputs/benchmarks.parquet": "2b3ce3f5caac41404e80fc767c9c6de1904e5508d1ab88f2a19f3c3c64dd75c2",
+    "inputs/ff5.parquet": "6c01a1722a7e015782d24ac9a2037cc0078f1db87a18955ae92204784ed48d9c",
+    "inputs/futures.parquet": "88b3e7b0dd86b934eda05d1683134c4c4399546254e6e00e126813a7ab03fa9c",
+    "inputs/ind12.parquet": "8f96656d4106f68f462d7b5da4512d29eb6700d92ad8e4033f5fee00df199c3e",
+    "inputs/ind49.parquet": "4c06196d1c685900814ac2129c2c1d56b5ae99fc76d6b855c24a014e16350342",
+    "inputs/rates.parquet": "c33a7467bbf4068784626ffc4b41ee83f796b5700df867e868644250aee333d0",
+    "inputs/returns.parquet": "5e4a05d3b2ba96e6e39c1e3388342f752f147608c451e877e8120f86e171a79c",
+    "inputs/security_master.parquet": "2d2795445c110a4e0decebac723a6429906eda1717b18b77eb55031b5ca699cf",
+    "inputs/universe.parquet": "aef67561b02fd2415a722e80f785058f7de9f3c81cc2c104f95f7d9f07bf8913"
+  }
+}

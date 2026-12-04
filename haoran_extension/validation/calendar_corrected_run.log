@@ -1,0 +1,72 @@
+[01:16:08 UTC] Running separately frozen source-calendar correction, original 14-book specification
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/factor_model.py:315: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  elig = elig.reindex(elig.index.union(dates)).ffill().reindex(dates).fillna(False).astype(bool)
+[01:16:11 UTC] baseline: fitted 1/731 stocks
+[01:16:12 UTC] baseline: fitted 101/731 stocks
+[01:16:13 UTC] baseline: fitted 201/731 stocks
+[01:16:14 UTC] baseline: fitted 301/731 stocks
+[01:16:15 UTC] baseline: fitted 401/731 stocks
+[01:16:16 UTC] baseline: fitted 501/731 stocks
+[01:16:17 UTC] baseline: fitted 601/731 stocks
+[01:16:17 UTC] baseline: fitted 701/731 stocks
+[01:16:18 UTC] baseline: fitted 731/731 stocks
+[01:16:19 UTC] extension: fitted 1/731 stocks
+[01:16:21 UTC] extension: fitted 101/731 stocks
+[01:16:23 UTC] extension: fitted 201/731 stocks
+[01:16:25 UTC] extension: fitted 301/731 stocks
+[01:16:26 UTC] extension: fitted 401/731 stocks
+[01:16:28 UTC] extension: fitted 501/731 stocks
+[01:16:29 UTC] extension: fitted 601/731 stocks
+[01:16:30 UTC] extension: fitted 701/731 stocks
+[01:16:31 UTC] extension: fitted 731/731 stocks
+[01:16:33 UTC] Matched residuals saved: (6726, 731), 1,962,188 valid cells
+[01:16:34 UTC] Running buffer_FF5_unit
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:16:41 UTC] Completed buffer_FF5_unit: 50 formations; storing before any result comparison
+[01:16:41 UTC] Running buffer_FF7_unit
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:16:48 UTC] Completed buffer_FF7_unit: 50 formations; storing before any result comparison
+[01:16:48 UTC] Running threshold_FF5_unit
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:16:53 UTC] Running threshold_FF7_unit
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:16:59 UTC] Running executed holding sizes for buffer_FF5_risk63
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:05 UTC] Running executed holding sizes for buffer_FF7_risk63
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:11 UTC] Running predeclared stress buffer_FF5_delay_two_closes
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:17 UTC] Running predeclared stress buffer_FF7_delay_two_closes
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:23 UTC] Running predeclared stress buffer_FF5_double_half_spread
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:29 UTC] Running predeclared stress buffer_FF7_double_half_spread
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:35 UTC] Running predeclared stress buffer_FF5_hard_borrow
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:40 UTC] Running predeclared stress buffer_FF7_hard_borrow
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:46 UTC] Running predeclared stress buffer_FF5_combined
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:52 UTC] Running predeclared stress buffer_FF7_combined
+/workspace/scratch/aaa21205bd92/extension_final/Haoran_FF5Plus2_Extension/src/backtest.py:476: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  resid = resid.where(shared_eligible_mask.reindex(index=resid.index, columns=resid.columns).fillna(False))
+[01:17:59 UTC] Paired bootstrap: buffer unit, development
+[01:18:00 UTC] Paired bootstrap: buffer unit, followup
+[01:18:01 UTC] Paired bootstrap: buffer risk63, development
+[01:18:02 UTC] Paired bootstrap: buffer risk63, followup
+[01:18:02 UTC] All fixed summary tables written
+[01:18:05 UTC] Corrected 14-book experiment complete; original raw-input results preserved

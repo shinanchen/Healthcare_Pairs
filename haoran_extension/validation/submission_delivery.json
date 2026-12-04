@@ -1,0 +1,27 @@
+{
+  "package": "Haoran_Extension_Final_Package",
+  "release_date": "2026-12-04",
+  "research_results_unchanged": true,
+  "numerical_tests_passed": 35,
+  "corrected_daily_books_reconciled": 14,
+  "summary_rows_reconciled": 28,
+  "scientific_freeze_entries_verified": 40,
+  "full_experiment_rerun_for_this_packaging_update": false,
+  "own_slide_count": 2,
+  "reflection_words": 208,
+  "reflection_words_including_title_and_name": 214,
+  "reflection_max_words": 250,
+  "presentation_positions_in_current_merged_deck": {
+    "main": 10,
+    "appendix": 16
+  },
+  "updated_materials": [
+    "README and handoff",
+    "current two-slide PPT and PDF",
+    "current speaker notes",
+    "individual reflection",
+    "portable results verifier"
+  ],
+  "historical_presentation_records": "validation/archive_20261203",
+  "checks_passed": true
+}
