@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-03T01:15:47.966584+00:00",
+  "source_label": "Supplied repository original Yahoo adjusted-close panel",
+  "source_relative_path": "qmim_hc_snapshot_2026-10-28/raw/public/yahoo/adj_close.parquet",
+  "source_sha256": "1f03608da278eacb3a54d5a229daf9756424d60b1f324aae7f6cd42e5cd98a26",
+  "original_input_manifest_sha256": "9813c2b96b53c80c936b92181d6dba728d8d1d1f9ac1dba546a7cb86d88066e8",
+  "files": {
+    "adjusted": {
+      "path": "inputs/yahoo_adj_close_sessions.parquet",
+      "sha256": "fd359ddeaf5d05bcc6c2a9c0fdc5e2acf808e2d90f0b06ebc4fbd889bd3454f2"
+    },
+    "flags": {
+      "path": "inputs/yahoo_calendar_flags.parquet",
+      "sha256": "1d293ae728382a048f0c5110e0353104330c6b1f301edaa21415e4640a3b54f9"
+    },
+    "mapping": {
+      "path": "inputs/yahoo_source_map.csv",
+      "sha256": "72dc21da5c11770ebc0688b89924d5812a435d3b3a52bae5369031478b0f4686"
+    },
+    "corrected_returns": {
+      "path": "results/calendar_corrected/returns_repaired.parquet",
+      "sha256": "193314b3e9ba519aa7f7dcb081d324666d6dda9c5493b664617dd4d72a5ae605"
+    },
+    "repair_mask": {
+      "path": "results/calendar_corrected/repair_flags.parquet",
+      "sha256": "b3e39ea69af083c43f1c1d2b5ba40c781d640485e62533684e253b81cb066b8f"
+    }
+  },
+  "native_predecessor_rule": "Immediately preceding original native row; never a future row"
+}
