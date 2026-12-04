@@ -1,0 +1,6 @@
+# Frozen numerical/test environment used for the delivered research run.
+numpy==2.3.5
+pandas==2.2.3
+pyarrow==26.0.1
+matplotlib==3.10.8
+pytest==9.2.0

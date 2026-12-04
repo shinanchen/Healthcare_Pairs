@@ -1,0 +1,50 @@
+{
+  "experiment_id": "haoran_ff5plus2_20261203_v1",
+  "information_status": "Retrospective follow-up; 2019-2026 period was examined in prior team research",
+  "development_start": "2002-01-01",
+  "development_end": "2018-12-31",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2026-09-30",
+  "factor": {
+    "window": 252,
+    "min_periods": 126,
+    "base_shrink": 0.3,
+    "extra_shrink": 0.3,
+    "max_condition_number": 10000000000.0,
+    "require_full_clock_window": true
+  },
+  "proxy_mapping": {"pharma": "Drugs", "biotech": "Drugs", "medtech": "MedEq", "tools": "MedEq", "services": "Hlth", "hctech": "Hlth"},
+  "factor_formula": {"healthcare": "FF12 Hlth minus (Mkt-RF + RF)", "industry": "mapped FF49 total industry return minus FF12 Hlth"},
+  "residual_formula": "r_t - RF_t - beta_(t-1)' f_t; intercept fitted, not subtracted",
+  "returns_input": "raw supplied total returns, no total-return gap imputation, horizon clipped 2026-09-30",
+  "universe_timing": "latest recorded calendar month-end snapshot on or before formation trading date",
+  "large_cap_mcap_usd": 10000000000,
+  "backtest": {
+    "formation_days": 252, "min_obs": 200,
+    "n_pairs": 20, "max_per_stock": 2, "max_per_group": 8,
+    "df_critical": -2.86, "half_life_min": 5.0, "half_life_max": 63.0,
+    "formation_roundtrip_cost": 0.0056, "cost_hurdle_multiple": 2.0, "spread_move_sd": 1.5,
+    "buffer_slots": 10, "buffer_k": 10, "threshold_slots": 20,
+    "entry_z": 2.0, "exit_z": 0.5, "stop_z": 4.0,
+    "missing_run": 5, "execution_lag": 1,
+    "half_spread_large_bp": 5.0, "half_spread_small_mid_bp": 10.0,
+    "impact_large_bp": 9.0, "impact_small_mid_bp": 19.0,
+    "spread_multiplier": 1.0, "borrow_bp_pa": 30.0,
+    "borrow_day_count": 365.0,
+    "trade_start": "2002-01-01", "trade_end": "2026-09-30"
+  },
+  "primary_rule": "buffer",
+  "secondary_rule": "threshold",
+  "capital_convention": "fixed reference C; target 1 long + 1 short at all slots occupied before stock netting; no compounding",
+  "risk_matching": {"window": 63, "min_periods": 63, "target": 0.035, "max_scale": 1.0, "lag_sessions": 1, "signal": "unit gross P&L", "insufficient_history_scale": 0.0},
+  "stress_scenarios": {
+    "delay_two_closes": {"execution_lag": 2},
+    "double_half_spread": {"spread_multiplier": 2.0},
+    "hard_borrow": {"borrow_biotech_bp_pa": 300.0, "borrow_other_bp_pa": 100.0},
+    "combined": {"execution_lag": 2, "spread_multiplier": 2.0, "borrow_biotech_bp_pa": 300.0, "borrow_other_bp_pa": 100.0}
+  },
+  "stress_scope": "both factor arms, buffer rule, unit capital; fixed baseline formation hurdle and same factor inputs",
+  "funding_sensitivity": {"rate": "GC repo source percent p.a. divided by 100, prior known observation", "funding_spread": 0.01, "rebate_haircut": 0.005, "day_basis": 365},
+  "statistics": {"bootstrap_draws": 10000, "mean_block_days": 21, "seed": 20261203, "interval": 0.95, "nw_lags": "floor(4*(T/100)^(2/9))", "primary_comparison": "paired FF7-minus-FF5 net annual mean and Sharpe differences, unit buffer", "secondary_comparison": "paired differences after causal 63-day holding-size adjustment"},
+  "no_optimization": "No hyperparameter, proxy, or date tuning after observing this experiment. Implementation corrections are separately logged."
+}
