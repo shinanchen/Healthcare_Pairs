@@ -19,6 +19,10 @@ Every table is compared with the frozen copy in `derived/results/`. Output goes 
 including `verification_report.csv`. The command ends with `REPRODUCED OK` (exit code 0); exit code 2 means a hash or
 a table differs.
 
+In the shared GitHub repository the licensed raw vendor files (`raw/gs`, `raw/jpm`, `raw/lseg`) are not included
+(see `.gitignore`). Step 3 lists them as skipped rather than failing: the derived panels built from them are still
+hash-checked and every table is recomputed, so the command still ends with `REPRODUCED OK` without vendor access.
+
 All research parameters live in `config.yaml`: universe screens, dates, factor models, Newey-West rule, rolling and
 residual windows, the TE budget and the cost / borrow assumption grids (`costs`). To try a variant, copy it and run
 `.venv/bin/python -m qmim.reproduce --demo . --config my.yaml` (outputs in `outputs/demo_runs/<timestamp>/`; the

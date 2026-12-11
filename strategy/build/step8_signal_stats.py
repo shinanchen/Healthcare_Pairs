@@ -22,7 +22,7 @@ out["usable_median_half_life"] = u.groupby("split").half_life.median().round(1).
 s = d[d.selected_rank.notna()]
 out["selected_half_life_q"] = s.half_life.quantile([.25, .5, .75]).round(1).to_dict()
 out["selected_adf_p_median"] = float(s.adf_p.median())
-out["selected_adf_stat_median"] = float(s.adf_stat.median().round(2))
+out["selected_adf_stat_median"] = round(float(s.adf_stat.median()), 2)
 out["selected_industry_share"] = s.industry.value_counts(normalize=True).round(3).to_dict()
 out["n_selected_total"] = int(len(s)); out["n_batches"] = int(d.formation_id.nunique())
 # weekly book: stints

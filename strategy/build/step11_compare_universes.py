@@ -26,4 +26,4 @@ print("\nselected bucket share:", s.industry.value_counts(normalize=True).round(
 print("selected per batch avg train/test:", s.groupby(["split", "formation_id"]).size().groupby("split").mean().round(1).to_dict())
 g = d.groupby(["split", "formation_id"]).agg(cand=("pair_id", "size"), passed=("passed", "sum")).groupby("split").mean().round(0)
 print(g.to_dict())
-print("half-life median selected:", s.half_life.median().round(1))
+print("half-life median selected:", round(float(s.half_life.median()), 1))
