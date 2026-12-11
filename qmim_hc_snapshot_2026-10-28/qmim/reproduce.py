@@ -440,12 +440,18 @@ def build_snapshot(date: str | None = None, include_licensed_raw: bool = True, m
     return snap
 
 
-def verify_hashes(snap: Path) -> list[dict]:
+def verify_hashes(snap: Path, skipped: list[str] | None = None) -> list[dict]:
+    """Missing files tagged raw-licensed (GS / JPM / LSEG raw, not redistributed in the shared repository) are
+    appended to `skipped` instead of being reported as problems; every derived panel built from them is still
+    hash-checked and recomputed."""
     m = yaml.safe_load((snap / "manifest.yaml").read_text())
     bad = []
     for f in m["files"]:
         p = snap / f["path"]
         if not p.exists():
+            if skipped is not None and str(f.get("license") or "").startswith("raw-licensed"):
+                skipped.append(f["path"])
+                continue
             bad.append({"path": f["path"], "problem": "missing"})
         elif sha256(p) != f["sha256"]:
             bad.append({"path": f["path"], "problem": "hash mismatch"})
@@ -469,8 +475,12 @@ def _compare(a: pd.DataFrame, b: pd.DataFrame, rtol=1e-7, atol=1e-10) -> str | N
 def from_snapshot(snap: Path) -> int:
     snap = snap.resolve()
     print("verifying hashes ...")
-    bad = verify_hashes(snap)
+    skipped: list[str] = []
+    bad = verify_hashes(snap, skipped)
     print("hashes:", "all OK" if not bad else bad[:10])
+    if skipped:
+        print(f"note: {len(skipped)} licensed raw files (raw/gs, raw/jpm, raw/lseg) are not in this copy and were "
+              "skipped; the derived panels built from them are checked above")
     tmp = Path(tempfile.mkdtemp(prefix="qmim_repro_"))
     try:
         (tmp / "processed").symlink_to(snap / "derived" / "processed")

@@ -14152,8 +14152,8 @@ files:
   - weight_pct
   - our_weight_pct
 - path: REPRODUCE.md
-  bytes: 3623
-  sha256: a14c0f52615e63d15b8482fde2204d587085f43da5021aec4adac627c672f5df
+  bytes: 4189
+  sha256: bfedd951c7716b488b119bf32d2331d9f61fc6187ee31cbe2f642b7e56676d8b
   kind: code / docs
   license: project code (QMIM)
   vendor: '-'
@@ -14379,14 +14379,14 @@ files:
   license: project code (QMIM)
   vendor: '-'
 - path: qmim/models/ff.py
-  bytes: 11191
-  sha256: 94d6ca89a4d0b92270e3a74eeba58f79b50feecb45610e42821ebafb236408d6
+  bytes: 11962
+  sha256: 7e4bfbdc41ca707ef4192d89e7f74d9ae832276cf18ddf84d75695219471208e
   kind: code / docs
   license: project code (QMIM)
   vendor: '-'
 - path: qmim/reproduce.py
-  bytes: 35985
-  sha256: 37bf7447969b61466ef41948dfa1be9c1231c35a93b5cdd050b44588a2b04ee7
+  bytes: 36686
+  sha256: cc192bf4c952d61160a95ad963a751b9866fa0f0e6b1a86a1ee409a61f19c7da
   kind: code / docs
   license: project code (QMIM)
   vendor: '-'
@@ -14457,8 +14457,8 @@ files:
   license: project code (QMIM)
   vendor: '-'
 - path: tests/test_ff.py
-  bytes: 2552
-  sha256: 897b5f6dd0a71961cf36e02ec44ece117cd44e6c942b7d3bb12da62d98cfb241
+  bytes: 3592
+  sha256: 2d23baa47005c06a1700b8ad660ed5b98998a795da149bc2cf01bed46750a3f7
   kind: code / docs
   license: project code (QMIM)
   vendor: '-'

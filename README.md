@@ -100,6 +100,41 @@ python -m qmim.reproduce --from-snapshot .
 
 This is the documented snapshot verification and data-layer workflow, not a guarantee that every original licensed input is present in this repository. Consult the manifest and obtain authorized access if required. Strategy build scripts and saved results are under `strategy/`; consult the changelog before comparing versions.
 
+### Strategy build
+
+Uses the snapshot environment above (`qmim_hc_snapshot_2026-10-28/.venv`). Run from `strategy/build/`; outputs
+overwrite the committed files in `strategy/`, `spread_outputs_v2/` and `spread_outputs_v3_etf_buckets/`, so use a
+fresh clone if you want to diff against them. Steps 1–2 take about 30 s and 90 s; the rest take seconds.
+
+```bash
+cd strategy/build
+PY=../../qmim_hc_snapshot_2026-10-28/.venv/bin/python
+$PY step1_residuals.py      # holiday-fixed returns + FF5 residuals (eligible-universe shrinkage)
+$PY step2_spreads.py        # GICS-industry pairs -> spread_outputs_v2/
+$PY step3_backtest.py       # weekly signed 5+5 ranking book
+$PY step3b_threshold.py     # threshold book
+```
+
+ETF-bucket universe (4 buckets), same scripts with three environment variables:
+
+```bash
+export SPREAD_DIR=spread_outputs_v3_etf_buckets SFX=_etfbuckets \
+  INDUSTRIES="Biotechnology|Health Care Equipment & Supplies|Health Care Providers & Services|Life Sciences Tools & Services"
+$PY step2_spreads.py && $PY step3_backtest.py && $PY step3b_threshold.py
+unset SPREAD_DIR SFX INDUSTRIES
+```
+
+Then the statistics, deck numbers and charts:
+
+```bash
+for s in step4_stats step5_plot step6_deck_numbers step7_deck_charts step8_signal_stats \
+         step9_compare step10_threshold_charts step11_compare_universes; do $PY $s.py; done
+```
+
+The `spreads.parquet` panels (over 100 MB) are not committed; step 2 rebuilds them. A December 2026 rerun from a
+clean environment reproduced every committed backtest CSV, `deck_numbers.json`, `signal_stats.json` and chart
+byte-for-byte, except `cost_sensitivity.csv`, which differs only by floating-point rounding (~1e-15).
+
 ### FF5+2 extension
 
 From the repository root:
